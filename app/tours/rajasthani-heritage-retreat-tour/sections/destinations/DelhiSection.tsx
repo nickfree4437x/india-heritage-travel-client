@@ -20,7 +20,7 @@ export default function DelhiSection() {
       <div className="w-full rounded-md overflow-hidden shadow-md -mb-2 md:mb-0">
         <Image
           src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779528158/delhi_r9ay8y.jpg"
-          alt="Old Delhi heritage landmarks and cultural attractions in Delhi, India"
+          alt="Historic landmarks and cultural heritage of Delhi, India"
           width={1200}
           height={800}
           className="w-full h-auto max-h-[500px] object-cover"

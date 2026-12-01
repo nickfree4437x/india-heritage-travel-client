@@ -95,7 +95,7 @@ export default function ReviewsSection() {
         {/* ===== HEADER ===== */}
         <div className="text-center mb-12 sm:mb-16 px-2">
           <h2 className="text-[20px] sm:text-[24px] md:text-[28px] font-semibold tracking-wide mb-2 leading-snug md:whitespace-nowrap text-[#8b6a3d]">
-            Our Travellers' Heritage Tour Experiences
+            Our Traveller's Heritage Tour Experiences
           </h2>
 
           <p className="text-[12.5px] sm:text-[13.5px] md:text-[14px] font-light leading-relaxed tracking-wide max-w-[580px] mx-auto text-[#8b6a3d]">

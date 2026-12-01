@@ -9,7 +9,7 @@ export default function HeroSection() {
       <div className="absolute inset-0 scale-[1.08] animate-[zoomHero_20s_ease-out_forwards]">
         <Image
           src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779547787/Pushkar_k4ugcf.png"
-          alt="Pushkar Camel Fair Tour India featuring camel trading, cultural celebrations, folk traditions, and Rajasthan heritage"
+          alt="Pushkar Camel Fair in Rajasthan, India"
           fill
           priority
           className="object-cover object-center will-change-transform"

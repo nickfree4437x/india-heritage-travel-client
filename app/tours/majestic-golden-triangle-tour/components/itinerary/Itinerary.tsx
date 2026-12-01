@@ -46,7 +46,7 @@ export default function Itinerary() {
             <div className="relative h-[240px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
               <Image
                 src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1782223873/delhi_edqeg6.jpg"
-                alt="Delhi sightseeing tour featuring India Gate Red Fort Qutub Minar and historic landmarks"
+                alt="Historic landmarks and architecture in Delhi, India"
                 fill
                 className="object-cover object-center"
               />
@@ -94,7 +94,7 @@ export default function Itinerary() {
               <div className="relative h-[240px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
                 <Image
                   src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779525897/agra_n4lvva.webp"
-                  alt="Agra Taj Mahal tour showcasing Mughal architecture and historic landmarks in India"
+                  alt="Taj Mahal and Mughal architecture in Agra, India"
                   fill
                   className="object-cover object-center"
                 />
@@ -142,7 +142,7 @@ export default function Itinerary() {
                 <div className="relative h-[220px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
                   <Image
                     src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779525948/jaipur_ls5iys.png"
-                    alt="Jaipur Pink City tour featuring Amber Fort Hawa Mahal and Rajasthan heritage attractions"
+                    alt="Amber Fort and royal architecture in Jaipur, Rajasthan"
                     fill
                     className="object-cover object-center"
                   />
@@ -193,7 +193,7 @@ export default function Itinerary() {
                 <div className="relative h-[220px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
                   <Image
                     src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779525977/delhi2_a4reej.jpg"
-                    alt="Delhi sightseeing and cultural experiences during the Golden Triangle Tour"
+                    alt="Historic streets and cultural landmarks of Delhi"
                     fill
                     className="object-cover object-center"
                   />
@@ -229,7 +229,7 @@ export default function Itinerary() {
               <div className="relative h-[220px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
                 <Image
                   src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779526015/farewal_quhndt.jpg"
-                  alt="Departure from India after Golden Triangle Tour covering Delhi Agra and Jaipur"
+                  alt="Airport departure after a Golden Triangle tour of India"
                   fill
                   className="object-cover object-center"
                 />

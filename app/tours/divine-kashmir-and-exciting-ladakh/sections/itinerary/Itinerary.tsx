@@ -53,7 +53,7 @@ export default function Itinerary() {
                 <div className="relative h-[240px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
                   <Image
                     src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779540301/i1_fdmygi.jpg"
-                    alt="Sonamarg Kashmir featuring snow-capped Himalayan mountains and scenic alpine meadows"
+                    alt="Snow-capped Himalayan mountains and alpine meadows in Sonamarg"
                     fill
                     className="object-cover"
                   />
@@ -100,7 +100,7 @@ export default function Itinerary() {
                 <div className="relative h-[240px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
                   <Image
                     src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779540354/i2_bn8y5y.jpg"
-                    alt="Gulmarg Kashmir with snow-covered mountains gondola rides and scenic valleys"
+                    alt="Snow-covered mountains and scenic valleys in Gulmarg, Kashmir"
                     fill
                     className="object-cover"
                   />
@@ -149,7 +149,7 @@ export default function Itinerary() {
                 <div className="relative h-[240px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
                   <Image
                     src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779540394/i3_htn50n.jpg"
-                    alt="Pahalgam Kashmir featuring Lidder Valley pine forests and Himalayan landscapes"
+                    alt="Lidder Valley and pine-covered Himalayan landscapes in Pahalgam"
                     fill
                     className="object-cover"
                   />
@@ -186,7 +186,7 @@ export default function Itinerary() {
                 <div className="relative h-[240px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
                   <Image
                     src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779540443/i4_ipmu3o.jpg"
-                    alt="Srinagar houseboat experience on Dal Lake with scenic mountain views in Kashmir"
+                    alt="Traditional houseboat on Dal Lake in Srinagar, Kashmir"
                     fill
                     className="object-cover"
                   />
@@ -218,7 +218,7 @@ export default function Itinerary() {
                 <div className="relative h-[240px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
                   <Image
                     src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779540484/i5_qm6iyq.webp"
-                    alt="Kargil Ladakh mountain landscapes and historic Himalayan valley views"
+                    alt="Mountain landscapes and valleys surrounding Kargil, Ladakh"
                     fill
                     className="object-cover"
                   />
@@ -259,7 +259,7 @@ export default function Itinerary() {
                 <div className="relative h-[240px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
                   <Image
                     src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779540751/andre-furtado-44qiS--O0uQ-unsplash_kk6fwu.jpg"
-                    alt="Leh Ladakh featuring Buddhist monasteries rugged mountains and high-altitude landscapes"
+                    alt="Buddhist monasteries and rugged Himalayan mountains in Leh, Ladakh"
                     fill
                     className="object-cover"
                   />
@@ -337,7 +337,7 @@ export default function Itinerary() {
                 <div className="relative h-[240px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
                   <Image
                     src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779540617/i8_hcxytq.jpg"
-                    alt="Pangong Lake Ladakh with crystal-clear blue waters and dramatic mountain landscapes"
+                    alt="Blue waters of Pangong Lake surrounded by Himalayan mountains"
                     fill
                     className="object-cover"
                   />
@@ -368,7 +368,7 @@ export default function Itinerary() {
                 <div className="relative h-[240px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
                   <Image
                     src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779540617/i8_hcxytq.jpg"
-                    alt="Hemis Monastery near Leh Ladakh showcasing Buddhist heritage and mountain views"
+                    alt="Hemis Monastery and Buddhist heritage in Ladakh"
                     fill
                     className="object-cover"
                   />
@@ -396,7 +396,7 @@ export default function Itinerary() {
                 <div className="relative h-[240px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
                   <Image
                     src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779526015/farewal_quhndt.jpg"
-                    alt="Departure from Ladakh after Kashmir and Himalayan adventure tour in India"
+                    alt="Airport departure after a Kashmir and Ladakh tour"
                     fill
                     className="object-cover"
                   />

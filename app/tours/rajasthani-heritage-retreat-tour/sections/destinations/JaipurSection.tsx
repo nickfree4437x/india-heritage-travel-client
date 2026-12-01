@@ -20,7 +20,7 @@ export default function JaipurSection() {
       <div className="w-full rounded-md overflow-hidden shadow-md -mb-2 md:mb-0">
         <Image
           src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779528205/jaipur_zt77vw.jpg"
-          alt="Amber Fort and royal heritage of Jaipur, Rajasthan"
+          alt="Amber Fort and royal architecture in Jaipur, Rajasthan"
           width={1200}
           height={800}
           className="w-full h-auto max-h-[500px] object-cover"

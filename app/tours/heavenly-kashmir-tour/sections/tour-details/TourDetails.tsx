@@ -14,21 +14,21 @@ export default function TourDetails() {
       title: "Srinagar - Heaven on Earth",
       desc: "Famous as the summer capital of Jammu & Kashmir, Srinagar lies in the Kashmir Valley along the Jhelum River. The city is known for its beautiful lakes, traditional houseboats, Mughal gardens, Kashmiri handicrafts, and local dried fruits, making it an essential part of a Kashmir tour package.",
       img: "https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779541846/srinagar_ihyux4.jpg",
-      alt: "Srinagar Kashmir featuring Dal Lake houseboats Mughal gardens and scenic mountain views",
+      alt: "Dal Lake houseboats and Mughal gardens in Srinagar, Kashmir",
     },
     {
       id: "gulmarg",
       title: "Gulmarg - Meadow of Flowers",
       desc: "Gulmarg is a picturesque town in Jammu & Kashmir which is famous for its natural beauty & one spot destination for winters. It is often known as “Meadow of flowers” because of its vibrant summer meadows. It is Asia’s top skiing destination which offers pristine slope & also one of the highest cable cars in the world Gulmarg Gondola. It also has highest green golf course in the world which transforms it into golfing paradise.",
       img: "https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779541884/gulmarg_oe2swx.jpg",
-      alt: "Gulmarg Kashmir with snow-covered mountains gondola rides and alpine meadows",
+      alt: "Snow-covered mountains and alpine meadows in Gulmarg, Kashmir",
     },
     {
       id: "pahalgam",
       title: "Pahalgam - The Valley of Shepherds",
       desc: "Pahalgam, also known as ‘The Valley of Shephards’ is a popular hill station. This town is situated on the banks of Lidder River at an altitude of 7,200 ft. Phalgam is a beautiful valley which is located at the streams flowing from Sheshnag Lake & the Lidder River. The area of Pahalgam is surrounded by thick wooded pine forests, snow-clad-Himalayan Mountains & amazing vistas of meadows.",
       img: "https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779541920/pahalgam_uwgrf7.jpg",
-      alt: "Pahalgam Kashmir featuring Lidder Valley pine forests and breathtaking Himalayan landscapes",
+      alt: "Lidder Valley and pine-covered Himalayan landscapes in Pahalgam",
     },
   ];
 

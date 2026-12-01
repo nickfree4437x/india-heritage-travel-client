@@ -408,7 +408,7 @@ export default function ItinerarySection() {
               <div className="rounded-md overflow-hidden shadow-sm">
                 <Image
                   src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779547998/map_w7xiae.webp"
-                  alt="Route Map"
+                  alt="Rajasthan Holi festival tour route map"
                   width={700}
                   height={850}
                   priority
@@ -423,7 +423,7 @@ export default function ItinerarySection() {
             <div className="rounded-md overflow-hidden shadow-sm max-w-md mx-auto">
               <Image
                 src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779547998/map_w7xiae.webp"
-                alt="Route Map"
+                alt="Rajasthan Holi festival tour route map"
                 width={600}
                 height={700}
                 priority

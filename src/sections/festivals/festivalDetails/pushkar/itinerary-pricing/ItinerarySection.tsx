@@ -306,7 +306,7 @@ export default function ItinerarySection() {
               <div className="rounded-md overflow-hidden shadow-sm">
                 <Image
                   src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779550319/map_zdvjlu.webp"
-                  alt="Route Map"
+                  alt="Rajasthan heritage tour route map"
                   width={600}
                   height={700}
                   priority
@@ -321,7 +321,7 @@ export default function ItinerarySection() {
             <div className="rounded-md overflow-hidden shadow-sm max-w-md mx-auto">
               <Image
                 src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779550319/map_zdvjlu.webp"
-                alt="Route Map"
+                alt="Rajasthan heritage tour route map"
                 width={600}
                 height={700}
                 priority

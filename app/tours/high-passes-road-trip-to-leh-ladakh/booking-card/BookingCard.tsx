@@ -27,7 +27,7 @@ export default function BookingCard() {
       <div className="rounded-md overflow-hidden">
         <Image
           src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779543141/map_b6wzbq.png"
-          alt="Leh Ladakh tour route map featuring high mountain passes Pangong Lake Nubra Valley and Himalayan destinations"
+          alt="Leh Ladakh tour route map showing Pangong Lake and Nubra Valley"
           width={400}
           height={250}
           className="w-full object-cover"

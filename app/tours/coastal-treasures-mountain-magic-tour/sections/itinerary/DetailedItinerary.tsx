@@ -39,7 +39,7 @@ export default function DetailedItinerary() {
                 <div className="relative h-[240px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
                   <Image
                     src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779529506/i1_srytmy.png"
-                    alt="Fort Kochi heritage landmarks and waterfront views in Cochin Kerala"
+                    alt="Airport departure after a South India tour"
                     fill
                     className="object-cover"
                   />
@@ -79,7 +79,7 @@ export default function DetailedItinerary() {
                 <div className="relative h-[240px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
                   <Image
                     src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779529537/i2_ca59ye.jpg"
-                    alt="Alleppey Kerala backwaters and traditional houseboat during a South India tour"
+                    alt="Traditional houseboat cruising through Alleppey backwaters"
                     fill
                     className="object-cover"
                   />
@@ -124,7 +124,7 @@ export default function DetailedItinerary() {
                 <div className="relative h-[240px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
                   <Image
                     src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779529565/i3_r9nukc.jpg"
-                    alt="Thekkady wildlife sanctuary and spice plantations in Kerala India"
+                    alt="Periyar wildlife sanctuary and spice plantations in Thekkady"
                     fill
                     className="object-cover"
                   />
@@ -172,7 +172,7 @@ export default function DetailedItinerary() {
                 <div className="relative h-[240px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
                   <Image
                     src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779529506/i1_srytmy.png"
-                    alt="Munnar tea plantations scenic valleys and mountain landscapes in Kerala"
+                    alt="Munnar tea plantations and scenic hills in Kerala"
                     fill
                     className="object-cover"
                   />
@@ -212,7 +212,7 @@ export default function DetailedItinerary() {
                 <div className="relative h-[240px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
                   <Image
                     src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779529635/i5_hqpbk6.jpg"
-                    alt="Mumbai city sightseeing featuring Gateway of India and historic landmarks"
+                    alt="Mumbai landmarks including the Gateway of India"
                     fill
                     className="object-cover"
                   />

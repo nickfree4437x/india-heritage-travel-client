@@ -27,7 +27,7 @@ export default function BookingCard() {
       <div className="rounded-md overflow-hidden">
         <Image
           src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779537182/map_dkqfxg.png"
-          alt="South India heritage tour route map featuring temples, cultural landmarks and heritage destinations"
+          alt="South India heritage tour route map showing major destinations"
           width={400}
           height={250}
           className="w-full object-cover"

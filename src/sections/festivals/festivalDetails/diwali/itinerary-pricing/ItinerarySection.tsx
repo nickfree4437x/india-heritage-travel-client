@@ -461,7 +461,7 @@ export default function ItinerarySection() {
               <div className="rounded-md overflow-hidden shadow-sm">
                 <Image
                   src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779549023/Mystical-North-India-Discovery.b4-1_glawag.png"
-                  alt="Route Map"
+                  alt="Rajasthan and North India tour route map"
                   width={600}
                   height={700}
                   priority
@@ -476,7 +476,7 @@ export default function ItinerarySection() {
             <div className="rounded-md overflow-hidden shadow-sm max-w-md mx-auto">
               <Image
                 src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779549023/Mystical-North-India-Discovery.b4-1_glawag.png"
-                alt="Route Map"
+                alt="Rajasthan and North India tour route map"
                 width={600}
                 height={700}
                 priority

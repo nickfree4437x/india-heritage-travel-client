@@ -48,7 +48,7 @@ export default function FestivalCard({
         {/* ===== IMAGE ===== */}
         <Image
           src={image}
-          alt={`${title} | India Heritage Travel`}
+          alt={`${title} | festival celebration in India`}
           fill
           sizes="(max-width: 768px) 100vw, 420px"
           className="

@@ -240,7 +240,7 @@ export default function ItinerarySection() {
               <div className="rounded-md overflow-hidden shadow-sm">
                 <Image
                   src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779550527/map_qcsu6o.webp"
-                  alt="Route Map"
+                  alt="Kumbh Mela tour route map in India"
                   width={600}
                   height={700}
                   priority
@@ -255,7 +255,7 @@ export default function ItinerarySection() {
             <div className="rounded-md overflow-hidden shadow-sm max-w-md mx-auto">
               <Image
                 src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779550527/map_qcsu6o.webp"
-                alt="Route Map"
+                alt="Kumbh Mela tour route map in India"
                 width={600}
                 height={700}
                 priority

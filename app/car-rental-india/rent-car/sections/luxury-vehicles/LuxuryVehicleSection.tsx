@@ -113,7 +113,7 @@ export default function VehicleSection() {
               <div className="relative w-full h-[250px] rounded-md overflow-hidden">
                 <Image
                   src={v.image}
-                  alt={`${v.name} chauffeur driven luxury sedan for travel in India`}
+                  alt={`${v.name} chauffeur-driven sedan for travel in India`}
                   fill
                   className="object-cover transition-transform duration-700 p-2"
                 />

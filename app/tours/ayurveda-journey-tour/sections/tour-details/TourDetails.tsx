@@ -10,14 +10,14 @@ export default function TourDetails() {
       title: "Mumbai",
       desc: "Mumbai, often referred to as Bombay, is the heartbeat of India's urban landscape. This bustling metropolis on the western coast offers a captivating blend of diverse cultures, iconic landmarks, and vibrant local experiences. During your Ayurveda wellness journey, Mumbai provides an engaging introduction to India's culture and modern urban life before continuing to Kerala.",
       img: "https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779546553/mumbai_osonyi.jpg",
-      alt: "Mumbai sightseeing destination during Ayurveda wellness tour in India featuring cultural landmarks and local experiences"
+      alt: "Mumbai city landmarks and cultural attractions"
     },
     {
       id: "cochin",
       title: "Cochin",
       desc: "Cochin, often hailed as the Queen of the Arabian Sea, is a bustling commercial hub steeped in a rich trading legacy spanning over six centuries. Here, the echoes of Arabian, Dutch, Phoenician, Portuguese, Chinese, and British influences are woven into the city’s vibrant tapestry. As the financial, commercial, and industrial heart of Kerala, Cochin invites you to immerse yourself in its captivating blend of history and commerce.",
       img: "https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779546590/cochin_vnetvq.jpg",
-      alt: "Cochin Kerala heritage destination with historic waterfront and cultural attractions during Ayurveda wellness tour"
+      alt: "Cochin heritage waterfront and historic attractions in Kerala"
     },
     {
       id: "alleppey",
@@ -25,14 +25,14 @@ export default function TourDetails() {
       desc: `In the coastal town of Alleppey, a world of unforgettable experiences unfolds. From idyllic houseboat stays to basking on pristine beaches, the options for creating lasting memories are abundant, especially for first-time visitors.
              Nestled amid lush greenery, where coconut trees gracefully bow over the serene waters, Alleppey’s backwaters offer a unique journey. These tranquil channels are navigated by a variety of traditional boats, most notably the iconic Kerala River boats, promising an enchanting exploration like no other.`,
       img: "https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779546783/alleppey_bfbu73.jpg",
-      alt: "Alleppey Kerala backwaters with traditional houseboats and scenic waterways during wellness tour in India"
+      alt: "Alleppey backwaters and traditional Kerala houseboats"
     },
     {
       id: "thekkedy",
       title: "Thekkedy",
       desc: "In Thekkady, prepare for a sensory feast that includes the majestic presence of elephants, fragrant spice plantations, and picturesque hills. The Periyar forest, a true national treasure, cradles within it the most vibrant array of flora and fauna found anywhere on Earth, including captivating migratory species that grace these lands. Your journey here promises an immersive encounter with the awe-inspiring wonders of nature.",
       img: "https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779546833/thekkady_sasmjp.jpg",
-      alt: "Thekkady Kerala wildlife sanctuary and spice plantation experience during Ayurveda wellness tour"
+      alt: "Thekkady wildlife sanctuary and spice plantations"
     },
     {
       id: "munnar",
@@ -40,7 +40,7 @@ export default function TourDetails() {
       desc: `Munnar, the cherished hill-station of Kerala, rests gracefully at an elevation of 1600 meters amidst the Western Ghats. Often referred to as the “Kashmir of South India”, it’s a place of sheer natural splendor.
             Perched along the banks of three pristine rivers – Madupetti, Nallathanni, and Periavaru, Munnar also boasts of natural bird sanctuaries and vast tea plantations. Prepare to be enchanted by the alpine wonders of this picturesque destination.`,
       img: "https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779546878/munnar_rwbq3q.jpg",
-      alt: "Munnar tea plantations and scenic hill station landscapes in Kerala during Ayurveda wellness tour in India"
+      alt: "Munnar tea plantations and scenic Kerala hills"
     },
   ];
 

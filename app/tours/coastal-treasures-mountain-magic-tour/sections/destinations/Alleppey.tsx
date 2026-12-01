@@ -44,7 +44,7 @@ export default function Alleppey() {
       ">
         <Image
           src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779529254/alleppey_uqguvc.jpg"
-          alt="Alleppey Kerala backwaters and traditional houseboats during a South India tour"
+          alt="Alleppey backwaters and traditional Kerala houseboats"
           width={1200}
           height={800}
           className="w-full h-auto max-h-[500px] object-cover"

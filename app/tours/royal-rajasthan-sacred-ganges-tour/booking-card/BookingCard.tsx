@@ -27,7 +27,7 @@ export default function BookingCard() {
       <div className="rounded-md overflow-hidden">
         <Image
           src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779531381/map_nc9xhj.png"
-          alt="Rajasthan and Varanasi tour route map featuring royal heritage and sacred Ganges destinations"
+          alt="Rajasthan and Varanasi tour route map showing major destinations"
           width={400}
           height={250}
           className="w-full object-cover"

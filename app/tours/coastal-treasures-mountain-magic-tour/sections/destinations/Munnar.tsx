@@ -23,7 +23,7 @@ export default function Munnar() {
       <div className="w-full rounded-md overflow-hidden shadow-md -mb-2 md:mb-0">
         <Image
           src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779529356/munnar_lrkkjk.jpg"
-          alt="Munnar tea plantations and scenic hill landscapes in Kerala during a South India tour"
+          alt="Munnar tea plantations and scenic hills in Kerala"
           width={1200}
           height={800}
           className="w-full h-auto max-h-[500px] object-cover"

@@ -13,7 +13,7 @@ export default function ContactHero() {
       <div className="absolute inset-0 hidden scale-[1.08] animate-[zoomHero_20s_ease-out_forwards] md:block">
         <Image
           src="https://res.cloudinary.com/dja5yspwr/image/upload/v1785949838/photo-1501144600699-729d204d332b_wrz9dv.avif"
-          alt="Travel scene featured on the India Heritage Travel contact page"
+          alt="India Heritage Travel contact page background"
           fill
           priority
           quality={80}
@@ -26,7 +26,7 @@ export default function ContactHero() {
       <div className="absolute inset-0 -ml-24 block scale-[1.08] animate-[zoomHero_20s_ease-out_forwards] md:hidden">
         <Image
           src="https://res.cloudinary.com/dja5yspwr/image/upload/v1786000613/IMG_7307_bs5cw5.jpg"
-          alt="Travel scene featured on the India Heritage Travel contact page"
+          alt="India Heritage Travel contact page background"
           fill
           priority
           quality={80}

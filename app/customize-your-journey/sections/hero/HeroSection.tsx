@@ -9,7 +9,7 @@ export default function Hero() {
       <div className="absolute inset-0 scale-[1.08] animate-[zoomHero_20s_ease-out_forwards]">
         <Image
           src="https://res.cloudinary.com/dja5yspwr/image/upload/v1785756499/pexels-tarun-kumar-1107177648-27096901_fuqadc.jpg"
-          alt="Custom India tour planning with personalized itineraries and luxury travel experiences"
+          alt="Tailor-made India tour planning with personalized travel itineraries"
           fill
           priority
           className="object-cover object-center will-change-transform"

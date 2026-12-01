@@ -45,7 +45,7 @@ export default function Itinerary() {
                 <div className="relative h-[240px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
                 <Image
                   src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779531926/delhi_muhygz.jpg"
-                  alt="Old Delhi heritage landmarks in Royal Rajasthan and Sacred Ganges Tour by India Heritage Travel"
+                  alt="Historic landmarks and heritage architecture in Delhi"
                   fill
                   className="object-cover"
                 />
@@ -82,7 +82,7 @@ export default function Itinerary() {
                 <div className="relative h-[240px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
                 <Image
                   src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779531962/mandawa_xptybe.jpg"
-                  alt="Mandawa heritage havelis in Royal Rajasthan and Sacred Ganges Tour by India Heritage Travel"
+                  alt="Fresco-painted havelis and heritage architecture in Mandawa"
                   fill
                   className="object-cover"
                 />
@@ -129,7 +129,7 @@ export default function Itinerary() {
                 <div className="relative h-[240px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
                 <Image
                   src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779531996/bikaner_glgyle.jpg"
-                  alt="Bikaner heritage forts in Royal Rajasthan and Sacred Ganges Tour by India Heritage Travel"
+                  alt="Junagarh Fort and historic architecture in Bikaner"
                   fill
                   className="object-cover"
                 />
@@ -171,7 +171,7 @@ export default function Itinerary() {
                 <div className="relative h-[240px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
                 <Image
                   src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779532034/jaisalmer_zbptft.png"
-                  alt="Jaisalmer golden sand dunes in Royal Rajasthan and Sacred Ganges Tour by India Heritage Travel"
+                  alt="Golden sand dunes and desert landscapes in Jaisalmer"
                   fill
                   className="object-cover"
                 />
@@ -211,7 +211,7 @@ export default function Itinerary() {
                 <div className="relative h-[240px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
                 <Image
                   src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779532068/jodhpur_fqs6pg.jpg"
-                  alt="Jodhpur blue houses in Royal Rajasthan and Sacred Ganges Tour by India Heritage Travel"
+                  alt="Blue-painted houses and historic architecture in Jodhpur"
                   fill
                   className="object-cover"
                 />
@@ -247,7 +247,7 @@ export default function Itinerary() {
                 <div className="relative h-[240px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
                 <Image
                   src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779532117/udaipur_vdouwe.png"
-                  alt="Udaipur lakes in Royal Rajasthan and Sacred Ganges Tour by India Heritage Travel"
+                  alt="Lake Pichola and royal palaces in Udaipur"
                   fill
                   className="object-cover"
                 />
@@ -286,7 +286,7 @@ export default function Itinerary() {
                 <div className="relative h-[240px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
                 <Image
                   src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779532177/pushkar_ocaweh.png"
-                  alt="Pushkar lakes in Royal Rajasthan and Sacred Ganges Tour by India Heritage Travel"
+                  alt="Pushkar Lake and surrounding ghats in Rajasthan"
                   fill
                   className="object-cover"
                 />
@@ -326,7 +326,7 @@ export default function Itinerary() {
                 <div className="relative h-[240px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
                 <Image
                   src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779532217/jaipur_r8eymf.png"
-                  alt="Jaipur heritage landmarks in Royal Rajasthan and Sacred Ganges Tour by India Heritage Travel"
+                  alt="Historic forts and royal architecture in Jaipur"
                   fill
                   className="object-cover"
                 />
@@ -366,7 +366,7 @@ export default function Itinerary() {
                 <div className="relative h-[240px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
                 <Image
                   src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779532273/agra_deoidu.png"
-                  alt="Agra heritage landmarks in Royal Rajasthan and Sacred Ganges Tour by India Heritage Travel"
+                  alt="Taj Mahal and Mughal architecture in Agra"
                   fill
                   className="object-cover"
                 />
@@ -406,7 +406,7 @@ export default function Itinerary() {
                 <div className="relative h-[240px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
                 <Image
                   src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779532314/orchha_mavmyj.jpg"
-                  alt="Orchha heritage landmarks in Royal Rajasthan and Sacred Ganges Tour by India Heritage Travel"
+                  alt="	Historic palaces and cenotaphs in Orchha, Madhya Pradesh"
                   fill
                   className="object-cover"
                 />
@@ -446,7 +446,7 @@ export default function Itinerary() {
                 <div className="relative h-[240px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
                 <Image
                   src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779532345/khajuraho_sepbtl.jpg"
-                  alt="Khajuraho heritage temples in Royal Rajasthan and Sacred Ganges Tour by India Heritage Travel"
+                  alt="	Khajuraho temples with intricate stone carvings"
                   fill
                   className="object-cover"
                 />
@@ -486,7 +486,7 @@ export default function Itinerary() {
                 <div className="relative h-[240px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
                 <Image
                   src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779532383/varanasi_fs6c1e.png"
-                  alt="Varanasi riverside in Royal Rajasthan and Sacred Ganges Tour by India Heritage Travel"
+                  alt="Ganga Ghats and riverside scenery in Varanasi"
                   fill
                   className="object-cover"
                 />
@@ -526,7 +526,7 @@ export default function Itinerary() {
                 <div className="relative h-[240px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
                 <Image
                   src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779532426/delhi2_daljj6.jpg"
-                  alt="Delhi cultural landmarks in Royal Rajasthan and Sacred Ganges Tour by India Heritage Travel"
+                  alt="Historic streets and cultural landmarks of Delhi"
                   fill
                   className="object-cover"
                 />
@@ -557,7 +557,7 @@ export default function Itinerary() {
                 <div className="relative h-[240px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
                 <Image
                   src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779526015/farewal_quhndt.jpg"
-                  alt="Farewell departure after Royal Rajasthan and Sacred Ganges Tour in India"
+                  alt="Airport departure after a Rajasthan and North India tour"
                   fill
                   className="object-cover"
                 />

@@ -27,7 +27,7 @@ export default function BookingCard() {
       <div className="rounded-md overflow-hidden">
         <Image
           src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779546031/map_cqtksv.png"
-          alt="Ayurveda wellness tour route map in India featuring major healing and wellness destinations"
+          alt="Ayurveda wellness tour route map of India"
           width={400}
           height={250}
           className="w-full object-cover"

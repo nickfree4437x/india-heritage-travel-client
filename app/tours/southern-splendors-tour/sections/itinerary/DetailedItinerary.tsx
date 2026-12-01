@@ -35,7 +35,7 @@ export default function Itinerary() {
                 <div className="relative h-[240px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
                   <Image
                     src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779537248/i1_ooyqi1.png"
-                    alt="Gateway of India in Mumbai featured in Southern Splendors Culture and Nature Trail Tour by India Heritage Travel"
+                    alt="Gateway of India and Mumbai waterfront"
                     fill
                     className="object-cover"
                   />
@@ -73,7 +73,7 @@ export default function Itinerary() {
                 <div className="relative h-[240px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
                   <Image
                     src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779537285/i2_j0u0eo.png"
-                    alt="St Francis Church in Cochin featured in Southern Splendors Culture and Nature Trail Tour by India Heritage Travel"
+                    alt="St Francis Church and historic architecture in Fort Kochi"
                     fill
                     className="object-cover"
                   />
@@ -114,7 +114,7 @@ export default function Itinerary() {
                 <div className="relative h-[240px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
                   <Image
                     src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779537318/i3_yr3krk.webp"
-                    alt="Alleppey backwater cruise featured in Southern Splendors Culture and Nature Trail Tour by India Heritage Travel"
+                    alt="Traditional houseboat cruising through Alleppey backwaters"
                     fill
                     className="object-cover"
                   />
@@ -158,7 +158,7 @@ export default function Itinerary() {
                 <div className="relative h-[240px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
                   <Image
                     src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779537355/i4_pgdqtt.webp"
-                    alt="Periyar National Park in Thekkady featured in Southern Splendors Culture and Nature Trail Tour by India Heritage Travel"
+                    alt="Periyar National Park and surrounding forest landscape"
                     fill
                     className="object-cover"
                   />
@@ -201,7 +201,7 @@ export default function Itinerary() {
                 <div className="relative h-[240px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
                   <Image
                     src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779537476/i5_perjuy.webp"
-                    alt="Munnar Tea Plantation featured in Southern Splendors Culture and Nature Trail Tour by India Heritage Travel"
+                    alt="Tea plantations and green hills in Munnar, Kerala"
                     fill
                     className="object-cover"
                   />
@@ -238,7 +238,7 @@ export default function Itinerary() {
                 <div className="relative h-[240px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
                   <Image
                     src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779537520/i6_hgcft1.webp"
-                    alt="Ooty hill station featured in Southern Splendors Culture and Nature Trail Tour by India Heritage Travel"
+                    alt="Scenic Nilgiri hills and landscapes in Ooty, Tamil Nadu"
                     fill
                     className="object-cover"
                   />
@@ -274,7 +274,7 @@ export default function Itinerary() {
                 <div className="relative h-[240px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
                   <Image
                     src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779537561/i7_cscwav.webp"
-                    alt="Mysore Palace featured in Southern Splendors Culture and Nature Trail Tour by India Heritage Travel"
+                    alt="	Mysore Palace and royal architecture in Karnataka"
                     fill
                     className="object-cover"
                   />
@@ -309,7 +309,7 @@ export default function Itinerary() {
                 <div className="relative h-[240px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
                   <Image
                     src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779537597/i8_u7yq7q.webp"
-                    alt="Hassan cityscape featured in Southern Splendors Culture and Nature Trail Tour by India Heritage Travel"
+                    alt="Historic Hoysala temple architecture in Hassan, Karnataka"
                     fill
                     className="object-cover"
                   />
@@ -347,7 +347,7 @@ export default function Itinerary() {
                 <div className="relative h-[240px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
                   <Image
                     src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779537633/i9_wvcnna.webp"
-                    alt="Hampi ruins featured in Southern Splendors Culture and Nature Trail Tour by India Heritage Travel"
+                    alt="Ancient Vijayanagara ruins and stone monuments in Hampi"
                     fill
                     className="object-cover"
                   />
@@ -385,7 +385,7 @@ export default function Itinerary() {
                 <div className="relative h-[240px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
                   <Image
                     src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779537668/i10_xsbphm.webp"
-                    alt="Gateway of India in Mumbai featured in Southern Splendors Culture and Nature Trail Tour by India Heritage Travel"
+                    alt="Gateway of India in Mumbai, Maharashtra"
                     fill
                     className="object-cover"
                   />
@@ -413,7 +413,7 @@ export default function Itinerary() {
                 <div className="relative h-[240px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
                   <Image
                     src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779526015/farewal_quhndt.jpg"
-                    alt="Southern Splendors Culture and Nature Trail Tour farewell departure by India Heritage Travel"
+                    alt="Airport departure after a South India heritage tour"
                     fill
                     className="object-cover"
                   />

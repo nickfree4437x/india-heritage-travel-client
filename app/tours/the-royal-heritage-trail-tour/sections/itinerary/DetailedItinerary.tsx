@@ -39,7 +39,7 @@ export default function ItinerarySection() {
             <div className="relative h-[240px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
               <Image
                 src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779534607/i1_rigv8k.png"
-                alt="Delhi"
+                alt="Delhi heritage sightseeing tour"
                 fill
                 className="object-cover"
               />
@@ -75,7 +75,7 @@ export default function ItinerarySection() {
             <div className="relative h-[240px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
               <Image
                 src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779534648/i2_f3agz1.png"
-                alt="Mandawa"
+                alt="Mandawa heritage havelis and fresco paintings"
                 fill
                 className="object-cover"
               />
@@ -117,7 +117,7 @@ export default function ItinerarySection() {
             <div className="relative h-[240px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
               <Image
                 src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779534679/i3_fpk4tw.jpg"
-                alt="Bikaner"
+                alt="Jaipur Pink City heritage sightseeing"
                 fill
                 className="object-cover"
               />
@@ -157,7 +157,7 @@ export default function ItinerarySection() {
               <div className="relative h-[240px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
                <Image
                   src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779534727/i4_hi0nnz.png"
-                  alt="Jaisalmer"
+                  alt="Agra Taj Mahal and heritage tour"
                   fill
                   className="object-cover"
                />
@@ -194,7 +194,7 @@ export default function ItinerarySection() {
               <div className="relative h-[240px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
               <Image
                   src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779534776/i5_hdkpef.png"
-                  alt="Delhi"
+                  alt="Delhi local markets and cultural attractions"
                   fill
                   className="object-cover"
               />
@@ -220,7 +220,7 @@ export default function ItinerarySection() {
               <div className="relative h-[240px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
                 <Image
                   src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779526015/farewal_quhndt.jpg"
-                  alt="Farewell"
+                  alt="India heritage tour departure from Delhi"
                   fill
                   className="object-cover"
                 />

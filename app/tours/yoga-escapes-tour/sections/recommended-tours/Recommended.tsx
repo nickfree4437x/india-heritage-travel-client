@@ -9,7 +9,7 @@ const tours = [
     title: "Ayurveda Wellness Tour India",
     desc: "Ayurveda, a natural health system, originated more than 3,000 years ago in India.",
     image: "https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779545537/recom_x6z095.webp",
-    alt: "Ayurveda wellness tour in India featuring holistic healing and rejuvenation experiences",
+    alt: "Ayurveda wellness and healing tour in India",
     slug: "/tours/ayurveda-journey-tour",
   },
 ];

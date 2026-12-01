@@ -10,7 +10,7 @@ const tours = [
     desc: "Yoga is an ancient and intricate practice deeply rooted in Indian philosophy. It originally served as a spiritual discipline but has evolved into a popular approach for enhancing physical and mental well-being.",
     image: "https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779546495/recom_b3tnbe.jpg",
     slug: "/tours/yoga-escapes-tour",
-    alt: "Yoga wellness retreat in India featuring meditation, rejuvenation and holistic healing experiences",
+    alt: "Yoga and meditation retreat in India",
   },
 ];
 

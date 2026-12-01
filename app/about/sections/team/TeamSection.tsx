@@ -12,37 +12,37 @@ const teamMembers = [
     name: "Piyush Singh",
     role: "FOUNDER & TRAVEL CURATOR",
     image: "https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779618257/profile_fankpm.jpg",
-    alt: "Piyush Singh founder and travel curator at India Heritage Travel",
+    alt: "Piyush Singh, Founder and Travel Curator at India Heritage Travel",
   },
   {
     name: "Isha",
     role: "CO-FOUNDER & EXPERIENCE CURATOR",
     image: "https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779625609/isha_boa8bm.jpg",
-    alt: "Isha co-founder and travel experience mentor at India Heritage Travel",
+    alt: "Isha, Co-Founder and Experience Curator at India Heritage Travel",
   },
   {
     name: "Monu Sharma",
     role: "STRATEGIST",
     image: "https://res.cloudinary.com/dja5yspwr/image/upload/v1785650050/WhatsApp_Image_2026-08-01_at_12.56.22_AM_qwxgrt.jpg",
-    alt: "Monu Sharma creative and design expert at India Heritage Travel",
+    alt: "Monu Sharma, Strategist at India Heritage Travel",
   },
   {
     name: "Bharat Singh",
     role: "TRAVEL MANAGER",
     image: "https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779625901/WhatsApp_Image_2026-05-23_at_6.23.56_PM_kk3vfk.jpg",
-    alt: "Bharat Singh operations and property manager at India Heritage Travel",
+    alt: "Bharat Singh, Travel Manager at India Heritage Travel",
   },
   {
     name: "Ajay",
     role: "PHOTOGRAPHER & VISUAL STORYTELLER",
     image: "https://res.cloudinary.com/dhfsyt4x9/image/upload/v1781258066/WhatsApp_Image_2026-06-12_at_2.14.54_PM_doxtd4.jpg",
-    alt: "Ajay photographer and visual storyteller at India Heritage Travel",
+    alt: "Ajay, Photographer and Visual Storyteller at India Heritage Travel",
   },
   {
     name: "Vishal",
     role: "DIGITAL STRATEGIST",
     image: "https://res.cloudinary.com/dja5yspwr/image/upload/v1785755733/IMG_20260803_164058.jpg_1_kyrw4b.jpg",
-    alt: "Vishal managing transport operations and digital presence at India Heritage Travel",
+    alt: "Vishal, Digital Strategist at India Heritage Travel",
   },
 ];
 

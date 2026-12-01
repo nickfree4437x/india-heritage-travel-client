@@ -25,7 +25,7 @@ export default function PushkarSection() {
       <div className="w-full rounded-md overflow-hidden shadow-md -mb-2 md:mb-0">
         <Image
           src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779528390/pushkar_dfkyko.jpg"
-          alt="Pushkar Lake and Brahma Temple with spiritual heritage in Rajasthan"
+          alt="Pushkar Lake and Brahma Temple in Rajasthan"
           width={1200}
           height={800}
           className="w-full h-auto max-h-[500px] object-cover"

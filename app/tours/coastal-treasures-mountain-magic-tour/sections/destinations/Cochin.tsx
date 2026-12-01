@@ -42,7 +42,7 @@ export default function Cochin() {
       ">
         <Image
           src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779529289/cochin_yxbp74.jpg"
-          alt="Cochin Kerala waterfront featuring historic Fort Kochi landmarks and scenic backwater views"
+          alt="Historic Fort Kochi waterfront in Kerala"
           width={1200}
           height={800}
           className="w-full h-auto max-h-[500px] object-cover"

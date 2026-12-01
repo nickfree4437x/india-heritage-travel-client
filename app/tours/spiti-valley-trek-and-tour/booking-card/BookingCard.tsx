@@ -27,7 +27,7 @@ export default function BookingCard() {
       <div className="rounded-md overflow-hidden">
         <Image
           src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779542106/map_dbu3gu.png"
-          alt="Spiti Valley tour route map featuring Himalayan villages, monasteries and mountain landscapes"
+          alt="Spiti Valley tour route map showing major destinations"
           width={400}
           height={250}
           className="w-full object-cover"

@@ -10,7 +10,7 @@ export default function Hero() {
       <div className="absolute inset-0 scale-[1.08] animate-[zoomHero_20s_ease-out_forwards]">
         <Image
           src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779539943/tour2_wqd4x6.webp"
-          alt="Rajasthan and Varanasi tour package featuring royal forts palaces desert landscapes and sacred Ganges"
+          alt="Royal heritage and scenic landscapes of Rajasthan and Varanasi"
           fill
           priority
           className="object-cover object-center will-change-transform"

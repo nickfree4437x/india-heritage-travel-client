@@ -43,7 +43,7 @@ export default function Itinerary() {
                 <div className="relative h-[240px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
                   <Image
                     src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779536653/i1_slqnjw.png"
-                    alt="Fort Kochi heritage attractions in South India Heritage Tour Package by India Heritage Travel"
+                    alt="Historic Fort Kochi waterfront and heritage architecture in Kerala"
                     fill
                     className="object-cover"
                   />
@@ -85,7 +85,7 @@ export default function Itinerary() {
                 <div className="relative h-[240px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
                   <Image
                     src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779536689/i2_phxoqj.png"
-                    alt="Alleppey houseboat cruise on Kerala backwaters in South India Heritage Tour Package by India Heritage Travel"
+                    alt="Traditional houseboat cruising through Alleppey backwaters"
                     fill
                     className="object-cover"
                   />
@@ -130,7 +130,7 @@ export default function Itinerary() {
                 <div className="relative h-[240px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
                   <Image
                     src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779536725/i3_czgnbm.png"
-                    alt="Thekkady wildlife and nature in South India Heritage Tour Package by India Heritage Travel"
+                    alt="Wildlife and lush green landscapes in Thekkady, Kerala"
                     fill
                     className="object-cover"
                   />
@@ -180,7 +180,7 @@ export default function Itinerary() {
                 <div className="relative h-[240px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
                   <Image
                     src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779536766/i4_kiqcdz.png"
-                    alt="Munnar tea plantations in South India Heritage Tour Package by India Heritage Travel"
+                    alt="Tea plantations and scenic hills in Munnar, Kerala"
                     fill
                     className="object-cover"
                   />
@@ -215,7 +215,7 @@ export default function Itinerary() {
                 <div className="relative h-[240px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
                   <Image
                     src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779536802/i5_srmuj7.png"
-                    alt="Madurai Meenakshi Amman Temple in South India Heritage Tour Package by India Heritage Travel"
+                    alt="Meenakshi Amman Temple in Madurai, Tamil Nadu"
                     fill
                     className="object-cover"
                   />
@@ -256,7 +256,7 @@ export default function Itinerary() {
                 <div className="relative h-[240px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
                   <Image
                     src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779536839/i6_nxz1ap.png"
-                    alt="Thanjavur Airavatesvara Temple in South India Heritage Tour Package by India Heritage Travel"
+                    alt="Airavatesvara Temple in Thanjavur, Tamil Nadu"
                     fill
                     className="object-cover"
                   />
@@ -291,7 +291,7 @@ export default function Itinerary() {
                 <div className="relative h-[240px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
                   <Image
                     src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779536879/i7_ocu1y5.png"
-                    alt="Pondicherry French Quarter in South India Heritage Tour Package by India Heritage Travel"
+                    alt="French colonial architecture in Pondicherry"
                     fill
                     className="object-cover"
                   />
@@ -332,7 +332,7 @@ export default function Itinerary() {
                 <div className="relative h-[240px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
                   <Image
                     src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779536918/i8_v4vver.png"
-                    alt="Mahabalipuram ancient monuments in South India Heritage Tour Package by India Heritage Travel"
+                    alt="Ancient stone monuments and temple architecture in Mahabalipuram"
                     fill
                     className="object-cover"
                   />
@@ -373,7 +373,7 @@ export default function Itinerary() {
                 <div className="relative h-[240px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
                   <Image
                     src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779536956/i9_papjom.png"
-                    alt="Mumbai tourist attractions in South India Heritage Tour Package by India Heritage Travel"
+                    alt="Gateway of India and historic landmarks in Mumbai"
                     fill
                     className="object-cover"
                   />
@@ -401,7 +401,7 @@ export default function Itinerary() {
                 <div className="relative h-[240px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
                   <Image
                     src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779526015/farewal_quhndt.jpg"
-                    alt="Farewell departure after South India Heritage Tour Package in India"
+                    alt="Airport departure after a South India heritage tour"
                     fill
                     className="object-cover"
                   />

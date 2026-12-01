@@ -53,7 +53,7 @@ export default function Itinerary() {
                 <div className="relative h-[240px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
                   <Image
                     src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779541514/i1_fz7e9f.jpg"
-                    alt="Sonamarg Kashmir featuring snow-capped Himalayan mountains alpine meadows and scenic valleys"
+                    alt="Snow-capped Himalayan mountains and alpine meadows in Sonamarg"
                     fill
                     className="object-cover"
                   />
@@ -100,7 +100,7 @@ export default function Itinerary() {
                 <div className="relative h-[240px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
                   <Image
                     src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779541558/i2_n53uum.jpg"
-                    alt="Gulmarg"
+                    alt="Snow-covered mountains and scenic landscapes in Gulmarg, Kashmir"
                     fill
                     className="object-cover"
                   />
@@ -143,7 +143,7 @@ export default function Itinerary() {
                 <div className="relative h-[240px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
                   <Image
                     src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779541596/i3_huxrhq.jpg"
-                    alt="Pahalgam Kashmir featuring Aru Valley pine forests and scenic Himalayan meadows"
+                    alt="Aru Valley and scenic Himalayan landscapes in Pahalgam, Kashmir"
                     fill
                     className="object-cover"
                   />
@@ -180,7 +180,7 @@ export default function Itinerary() {
                 <div className="relative h-[240px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
                   <Image  
                     src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779541635/i4_aye22o.jpg"
-                    alt="Srinagar houseboat stay on Dal Lake with scenic mountain views in Kashmir"
+                    alt="Traditional houseboat on Dal Lake in Srinagar, Kashmir"
                     fill
                     className="object-cover"
                   />
@@ -211,7 +211,7 @@ export default function Itinerary() {
                 <div className="relative h-[240px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
                   <Image
                     src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779541676/i5_s6sjmp.jpg"
-                    alt="Departure from Kashmir after exploring Srinagar Gulmarg and Pahalgam attractions"
+                    alt="Airport departure after a Kashmir sightseeing tour"
                     fill
                     className="object-cover"
                   />
@@ -222,7 +222,6 @@ export default function Itinerary() {
                 After discovering & exploring & taking back the beautiful memories from India, you’re all set ready for your journey back to your home. Your dedicated driver will ensure you reach the airport promptly on time, in accordance with your flight schedule.
                 Safe travels!
               </p>
-
             </div>
 
           </div>

@@ -20,7 +20,7 @@ export default function JodhpurSection() {
       <div className="w-full rounded-md overflow-hidden shadow-md -mb-2 md:mb-0">
         <Image
           src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779528315/jodhpur_vusmur.jpg"
-          alt="Mehrangarh Fort and Blue City heritage of Jodhpur, Rajasthan"
+          alt="Mehrangarh Fort and blue-painted old city of Jodhpur, Rajasthan"
           width={1200}
           height={800}
           className="w-full h-auto max-h-[500px] object-cover"

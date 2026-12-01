@@ -39,7 +39,7 @@ export default function Itinerary() {
                 <div className="relative h-[240px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
                   <Image
                     src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779544915/i1_pgldvx.jpg"
-                    alt="Delhi"
+                    alt="Delhi heritage sightseeing tour"
                     fill
                     className="object-cover"
                   />
@@ -83,7 +83,7 @@ export default function Itinerary() {
                 <div className="relative h-[240px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
                   <Image
                     src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779544956/i2_dnkqy6.jpg"
-                    alt="Agra"
+                    alt="Taj Mahal sightseeing in Agra"
                     fill
                     className="object-cover"
                   />
@@ -123,7 +123,7 @@ export default function Itinerary() {
                 <div className="relative h-[240px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
                   <Image
                     src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779545006/i3_mnjilg.webp"
-                    alt="Jaipur"
+                    alt="Jaipur Pink City heritage tour"
                     fill
                     className="object-cover"
                   />
@@ -196,7 +196,7 @@ export default function Itinerary() {
                 <div className="relative h-[240px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
                   <Image
                     src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779545094/i6_nfuxkx.jpg"
-                    alt="Delhi"
+                    alt="Yoga and meditation retreat in Rishikesh"
                     fill
                     className="object-cover"
                   />
@@ -231,7 +231,7 @@ export default function Itinerary() {
                 <div className="relative h-[240px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
                   <Image
                     src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779545158/i7_kiucjj.webp"
-                    alt="Delhi"
+                    alt="Yoga retreat experience in India"
                     fill
                     className="object-cover"
                 />
@@ -265,7 +265,7 @@ export default function Itinerary() {
                 <div className="relative h-[240px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
                   <Image
                     src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779545200/i8_q5i2zr.jpg"
-                    alt="Delhi"
+                    alt="Delhi local markets and cultural attractions"
                     fill
                   className="object-cover"
                 />

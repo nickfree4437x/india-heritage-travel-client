@@ -20,7 +20,7 @@ export default function BikanerSection() {
       <div className="w-full rounded-md overflow-hidden shadow-md -mb-2 md:mb-0">
         <Image
           src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779528101/bikaner_o7gsic.jpg"
-          alt="Bikaner desert heritage and camel culture in Rajasthan by India Heritage Travel"
+          alt="Desert heritage and traditional camel culture in Bikaner, Rajasthan"
           width={1200}
           height={800}
           className="w-full h-auto max-h-[500px] object-cover"

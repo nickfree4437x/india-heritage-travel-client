@@ -28,7 +28,7 @@ export default function BookingCard() {
       <div className="rounded-t-md overflow-hidden">
         <Image
           src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779541209/map_kdtonl.png"
-          alt="Kashmir and Ladakh tour route map featuring Srinagar Leh and Himalayan destinations"
+          alt="Kashmir and Ladakh tour route map showing Srinagar and Leh"
           width={400}
           height={250}
           className="w-full object-cover"

@@ -27,7 +27,7 @@ export default function RightBookingCard() {
       <div className="rounded-md overflow-hidden">
         <Image
           src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779534916/map_rmzw5b.png"
-          alt="Golden Triangle with Mandawa tour route map featuring Delhi, Agra, Jaipur and Mandawa"
+          alt="Golden Triangle and Mandawa tour route map showing Delhi, Agra, Jaipur and Mandawa"
           width={400}
           height={250}
           className="w-full object-cover"

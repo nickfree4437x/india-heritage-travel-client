@@ -47,7 +47,7 @@ export default function ItinerarySection() {
           <div className="relative h-[220px] md:h-[240px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
             <Image
               src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779528504/delhi_imc7m0.png"
-              alt="Old Delhi heritage landmarks and cultural attractions in Delhi, India"
+              alt="Historic landmarks and cultural heritage of Delhi, India"
               fill
               className="object-cover object-center"
             />
@@ -147,7 +147,7 @@ export default function ItinerarySection() {
           <div className="relative h-[220px] md:h-[240px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
             <Image
               src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779528618/bikaner_fkzvym.png"
-              alt="Bikaner heritage landmarks and camel culture in Rajasthan"
+              alt="Junagarh Fort and historic architecture in Bikaner, Rajasthan"
               fill
               className="object-cover object-center"
             />
@@ -197,7 +197,7 @@ export default function ItinerarySection() {
           <div className="relative h-[220px] md:h-[240px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
             <Image
               src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779528648/jaisalmer-itinerary_dchx91.jpg"
-              alt="Jaisalmer Fort and Thar Desert experience in Rajasthan"
+              alt="Jaisalmer Fort and golden sandstone architecture in Rajasthan"
               fill
               className="object-cover object-center"
             />
@@ -530,7 +530,7 @@ export default function ItinerarySection() {
             <div className="relative h-[220px] md:h-[240px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
               <Image
                 src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779526015/farewal_quhndt.jpg"
-                alt="Farewell departure after a Rajasthan heritage tour in India"
+                alt="Airport departure after a Rajasthan heritage tour"
                 fill
                 className="object-cover object-center"
               />

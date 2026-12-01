@@ -47,7 +47,7 @@ export default function DestinationCard({
         {/* BACKGROUND IMAGE */}
         <Image
           src={image}
-          alt={`${title} - India Heritage Travel`}
+          alt={`${title} -  tour in India`}
           fill
           sizes="(max-width: 639px) calc(100vw - 32px), (max-width: 1023px) calc(50vw - 40px), 420px"
           className="object-cover object-center scale-100 transition-all duration-[2000ms] ease-[cubic-bezier(0.22,1,0.36,1)]"

@@ -47,7 +47,7 @@ export default function Itinerary() {
                 <div className="relative h-[240px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
                   <Image
                     src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779542560/i1_kgafgg.webp"
-                    alt="Delhi"
+                    alt="Historic landmarks and architecture in Delhi, India"
                     fill
                     className="object-cover"
                   />
@@ -93,7 +93,7 @@ export default function Itinerary() {
                 <div className="relative h-[240px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
                   <Image
                     src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779542611/i2_r4njgs.jpg"
-                    alt="Agra"
+                    alt="	Rock Garden and landscaped sculptures in Chandigarh"
                     fill
                     className="object-cover"
                   />
@@ -140,7 +140,7 @@ export default function Itinerary() {
                 <div className="relative h-[240px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
                   <Image
                     src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779542657/i3_avnoit.jpg"
-                    alt="Jaipur"
+                    alt="Snow-capped Himalayan mountains and scenic landscapes in Manali"
                   fill
                   className="object-cover"
                  />
@@ -189,7 +189,7 @@ export default function Itinerary() {
                 <div className="relative h-[240px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
                   <Image
                     src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779542709/i4_zvyz7m.jpg"
-                    alt="Delhi"
+                    alt="Chandratal Lake surrounded by Himalayan mountains"
                     fill
                     className="object-cover"
                   />
@@ -224,7 +224,7 @@ export default function Itinerary() {
                 <div className="relative h-[240px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
                   <Image
                     src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779542753/i5_gfpu6g.jpg"
-                    alt="Delhi"
+                    alt="Kaza town and surrounding mountain landscapes in Spiti Valley"
                     fill
                     className="object-cover"
                   />
@@ -271,7 +271,7 @@ export default function Itinerary() {
                 <div className="relative h-[240px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
                   <Image
                     src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779542798/i6_brhwhh.jpg"
-                    alt="Delhi"
+                    alt="Tabo Monastery and ancient Buddhist architecture in Spiti Valley"
                     fill
                     className="object-cover"
                   />
@@ -316,7 +316,7 @@ export default function Itinerary() {
                 <div className="relative h-[240px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
                   <Image
                     src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779542841/i7_anuirl.jpg"
-                    alt="Delhi"
+                    alt="Golden Buddha statue and mountain landscape in Langza, Spiti Valley"
                     fill
                   className="object-cover"
                  />
@@ -354,7 +354,7 @@ export default function Itinerary() {
                 <div className="relative h-[240px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
                   <Image
                     src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779542899/i7_rsld6m.jpg"
-                    alt="Manali"
+                    alt="Scenic mountain valleys and snow-covered peaks in Manali"
                     fill
                     className="object-cover"
                   />
@@ -393,7 +393,7 @@ export default function Itinerary() {
                 <div className="relative h-[240px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
                   <Image
                     src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779542963/i8_i2efml.jpg"
-                    alt="Chandigarh"
+                    alt="Modern architecture and landscaped gardens in Chandigarh"
                     fill
                     className="object-cover"
                   />
@@ -424,7 +424,7 @@ export default function Itinerary() {
                 <div className="relative h-[240px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
                   <Image
                     src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779526015/farewal_quhndt.jpg"
-                    alt="Departure"
+                    alt="Airport departure after a Spiti Valley tour"
                     fill
                     className="object-cover"
                   />

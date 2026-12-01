@@ -130,7 +130,7 @@ export default function ContactSection() {
       <div className="absolute inset-0 -z-10 bg-black overflow-hidden">
         <Image
           src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779744490/contact1_q8t4a4.jpg"
-          alt="Travel consultation and journey planning with India Heritage Travel"
+          alt="India Heritage Travel contact and travel consultation"
           fill
           priority
           sizes="100vw"
