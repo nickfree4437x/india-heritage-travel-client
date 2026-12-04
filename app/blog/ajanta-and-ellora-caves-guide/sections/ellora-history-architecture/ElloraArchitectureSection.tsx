@@ -39,15 +39,13 @@ export default function ArchitectureSection() {
         <div className="max-w-6xl mb-6 md:mb-6">
 
           <p className="text-gray-700 leading-relaxed text-[12px] sm:text-[13px] md:text-[14.5px] font-light text-justify">
-            Ellora's Buddhist bit includes, kind of, some of the most sophisticated multi level 
-            viharas from the rock-cut tradition. Cave 5, aka the Maharwada, is this huge communal 
-            hall, with carved benches along its sides and it feels plausibly like a dining space 
-            or a lecture area, even if the logic is a little soft. Cave 10, the Vishvakarma Cave, 
-            is the only chaitya at Ellora, and it’s a three storey setup with a magnificent vaulted 
-            nave. There are also carved stone railings and, up above, a massive teaching Buddha above 
-            the stupa so the outstretched teaching hand, is kind of silhouetted against the light 
-            from the facade window, in the most photographed view people make of Ellora’s Buddhist 
-            section.
+            Ellora's Buddhist Caves feature intricate multi level viharas and Cave 10, the Vishvakarma Chaitya Hall. 
+            Cave 10 has an impressive vaulted nave, stone railings, and a Buddha in teaching posture above the stupa.
+             The light
+             
+              from the window in the facade highlights the Buddha, producing one of the most photographed images
+              at Ellora. Cave 5 stands out because of its unusually large and well arranged interior, with stone benches 
+              running the length of the hall.
           </p>
 
         </div>

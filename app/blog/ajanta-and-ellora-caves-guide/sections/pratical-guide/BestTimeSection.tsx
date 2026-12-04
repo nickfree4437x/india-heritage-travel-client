@@ -1,60 +1,101 @@
-"use client";
+import Link from "next/link";
 
-export default function BudgetAndSeasonSection() {
+const seasons = [
+  {
+    period: "November to February",
+    verdict: "Best Overall Season",
+    temps: "Jan average: 12.4°C to 29.2°C",
+    notes:
+      "Most comfortable daytime temperatures for walking between caves; December and January see the highest visitor numbers, so arrive early.",
+  },
+  {
+    period: "October to March",
+    verdict: "Shoulder Months",
+    temps: "Warm afternoons, mild mornings",
+    notes:
+      "October retains post monsoon greenery and clear light; March stays pleasant early in the morning before afternoon heat builds.",
+  },
+  {
+    period: "July to September (Monsoon)",
+    verdict: "Lush Landscapes, Watch Footing",
+    temps: "Jul average: 22.4°C to 30.1°C",
+    notes:
+      "Seasonal waterfalls flow across the Ajanta gorge and near Ellora Cave 29, though stone pathways and steps can become slippery during rain.",
+  },
+  {
+    period: "April to June (Summer)",
+    verdict: "Hot; Start at Opening Time",
+    temps: "May average: 25.1°C to 39.6°C",
+    notes:
+      "Daytime highs approach 39 to 40°C across the Deccan plateau (Incredible India monthly averages). Visit as early as gates open and carry water.",
+  },
+];
+
+export default function BestTimeSection() {
   return (
-    <section className="w-full bg-white py-2 md:py-6">
-      <div className="max-w-6xl mx-auto px-5 sm:px-6 lg:px-8 xl:px-10">
-
-        {/* Heading */}
-        <h2 className="text-[16px] sm:text-[20px] md:text-[22px] font-semibold tracking-wide text-[#2c2c2c] mb-2">
+    <section id="best-time" className="w-full bg-white py-5 sm:py-7">
+      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 className="text-[19px] sm:text-[22px] md:text-[24px] font-semibold tracking-wide text-[#2c2c2c] mb-3">
           Best Time to Visit Ajanta and Ellora
         </h2>
 
-        {/* Grid - 2 Columns */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 md:gap-5">
+        <p className="text-[15px] sm:text-[16px] text-gray-700 leading-relaxed font-light mb-5">
+          <strong>November to February</strong> is the most comfortable window
+          to visit both sites, combining dry skies with manageable daytime
+          temperatures. For wider regional planning across seasons, compare the{" "}
+          <Link
+            href="https://indiaheritagetravel.com/blog/best-time-to-visit-india"
+            className="hover:underline font-normal text-[#7C5C38]"
+          >
+            best time to visit India
+          </Link>{" "}
+          and{" "}
+          <Link
+            href="https://indiaheritagetravel.com/blog/india-weather-by-month"
+            className="hover:underline font-normal text-[#7C5C38]"
+          >
+            India weather by month
+          </Link>
+          .
+        </p>
 
-          {/* October – November */}
-          <div className="border border-gray-200 rounded-md p-4 sm:p-5">
-            <h3 className="text-[14px] sm:text-[16px] font-semibold text-[#2c2c2c] mb-1.5">
-              October–November
-            </h3>
-            <p className="text-[13px] sm:text-[14px] text-gray-700 leading-relaxed font-light">
-              Post-monsoon clarity; landscape still green; excellent photography light
-            </p>
-          </div>
-
-          {/* December – February */}
-          <div className="border border-gray-200 rounded-md p-4 sm:p-5">
-            <h3 className="text-[14px] sm:text-[16px] font-semibold text-[#2c2c2c] mb-1.5">
-              December–February
-            </h3>
-            <p className="text-[13px] sm:text-[14px] text-gray-700 leading-relaxed font-light">
-              Peak season; ideal temperatures; manageable crowds on weekdays
-            </p>
-          </div>
-
-          {/* March */}
-          <div className="border border-gray-200 rounded-md p-4 sm:p-5">
-            <h3 className="text-[14px] sm:text-[16px] font-semibold text-[#2c2c2c] mb-1.5">
-              March
-            </h3>
-            <p className="text-[13px] sm:text-[14px] text-gray-700 leading-relaxed font-light">
-              Heat beginning to build; still comfortable; last Image viable month
-            </p>
-          </div>
-
-          {/* April – June */}
-          <div className="border border-gray-200 rounded-md p-4 sm:p-5">
-            <h3 className="text-[14px] sm:text-[16px] font-semibold text-[#2c2c2c] mb-1.5">
-              April–June
-            </h3>
-            <p className="text-[13px] sm:text-[14px] text-gray-700 leading-relaxed font-light">
-              Extreme Deccan heat (40°C+); not recommended
-            </p>
-          </div>
-
+        <div className="overflow-x-auto rounded-md border border-gray-200">
+          <table className="w-full min-w-[600px] text-left border-collapse">
+            <thead>
+              <tr className="bg-[#faf8f5] border-b border-gray-200 text-[#2c2c2c] text-[14px] sm:text-[15px]">
+                <th scope="col" className="p-3.5 font-semibold w-[22%]">
+                  Season
+                </th>
+                <th scope="col" className="p-3.5 font-semibold w-[22%]">
+                  Conditions
+                </th>
+                <th scope="col" className="p-3.5 font-semibold w-[24%]">
+                  Temperature Benchmark
+                </th>
+                <th scope="col" className="p-3.5 font-semibold w-[32%]">
+                  What to Expect
+                </th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-gray-200 text-[14px] sm:text-[15px] text-gray-700 font-light">
+              {seasons.map((season) => (
+                <tr key={season.period} className="align-top">
+                  <th
+                    scope="row"
+                    className="p-3.5 font-semibold text-[#2c2c2c]"
+                  >
+                    {season.period}
+                  </th>
+                  <td className="p-3.5 font-normal text-[#7C5C38]">
+                    {season.verdict}
+                  </td>
+                  <td className="p-3.5">{season.temps}</td>
+                  <td className="p-3.5">{season.notes}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
         </div>
-
       </div>
     </section>
   );

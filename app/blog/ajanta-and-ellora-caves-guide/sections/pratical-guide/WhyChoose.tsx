@@ -1,79 +1,66 @@
-"use client";
+import Link from "next/link";
+
+const highlights = [
+  "Private air conditioned car and driver linking Chhatrapati Sambhajinagar, Ellora, Daulatabad, and Ajanta without rushing",
+  "Licensed local guides matched to your pace and language to interpret Ajanta's murals and Ellora's architecture",
+  "Carefully paced two  day scheduling designed around Monday/Tuesday cave closure days",
+  "Curated accommodation in Chhatrapati Sambhajinagar and tailored options including women only heritage tours",
+];
 
 export default function WhyChooseSection() {
   return (
-    <section className="w-full bg-white py-4 md:py-4">
-      <div className="max-w-6xl mx-auto px-5 sm:px-6 lg:px-8 xl:px-10">
+    <section id="heritage-specialist" className="w-full bg-white py-5 sm:py-7">
+      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="rounded-md border border-[#e3dbd0] bg-[#faf8f5] p-6 sm:p-8">
+          <h2 className="text-[19px] sm:text-[22px] md:text-[24px] font-semibold tracking-wide text-[#2c2c2c] mb-2">
+            Plan It with a Heritage Specialist
+          </h2>
 
-        {/* Heading */}
-        <h2 className="
-          text-[16px] sm:text-[20px] md:text-[22px]
-          font-semibold
-          tracking-wide
-          text-[#2c2c2c]
-          mb-2
-        ">
-          Why Choose India Heritage Travel for Your Ajanta & Ellora Journey?
-        </h2>
+          <p className="text-[15px] sm:text-[16px] text-gray-700 leading-relaxed font-light mb-4">
+            We design private Maharashtra heritage itineraries for international
+            and domestic travellers whether you want a focused two day
+            Ajanta Ellora circuit or{" "}
+            <Link
+              href="https://indiaheritagetravel.com/blog/women-only-heritage-tours-india"
+              className="hover:underline font-normal text-[#7C5C38]"
+            >
+              women only heritage tours
+            </Link>{" "}
+            with vetted stays and local support.
+          </p>
 
-        <p className="
-          text-[12px] sm:text-[13px] md:text-[14.5px]
-          text-gray-700
-          leading-relaxed
-          font-light
-          text-justify
-          mb-2 md:mb-4
-        ">
-          We design private, immersive Maharashtra journeys for discerning international travellers.
-        </p>
+          <ul className="space-y-2.5 mb-6">
+            {highlights.map((item) => (
+              <li
+                key={item}
+                className="flex items-start gap-3 text-[14px] sm:text-[15px] text-gray-700 leading-relaxed font-light"
+              >
+                <span
+                  className="text-[#8B6F47] text-[15px] font-normal leading-none mt-1"
+                  aria-hidden="true"
+                >
+                  ✓
+                </span>
+                <span>{item}</span>
+              </li>
+            ))}
+          </ul>
 
-        {/* Features Grid */}
-        <div className="space-y-3 sm:space-y-4">
-
-          <div className="flex items-start gap-3 sm:gap-4">
-            <span className="text-[#AF956C] text-[14px] sm:text-[16px] font-light leading-none mt-0.5">✓</span>
-            <p className="text-[12px] sm:text-[13px] md:text-[14px] text-gray-700 leading-relaxed font-light">
-              Private air-conditioned vehicle transfers - Aurangabad to Ajanta to Ellora and back
-            </p>
+          <div className="flex flex-wrap items-center gap-3">
+            <Link
+              href="https://indiaheritagetravel.com/customize-your-journey"
+              className="inline-flex items-center justify-center rounded-md bg-[#AF956C] px-5 py-2.5 text-[14px] font-normal text-white transition-colors duration-300 hover:bg-[#9d8157]"
+            >
+              Design a Custom Heritage Journey
+            </Link>
+            <Link
+              href="https://indiaheritagetravel.com/contact"
+              className="inline-flex items-center justify-center rounded-md border border-[#AF956C] bg-white px-5 py-2.5 text-[14px] font-normal text-[#7C5C38] transition-colors duration-300 hover:bg-[#f3ede4]"
+            >
+              Speak to a Travel Specialist
+            </Link>
           </div>
-
-          <div className="flex items-start gap-3 sm:gap-4">
-            <span className="text-[#AF956C] text-[14px] sm:text-[16px] font-light leading-none mt-0.5">✓</span>
-            <p className="text-[12px] sm:text-[13px] md:text-[14px] text-gray-700 leading-relaxed font-light">
-              Dedicated ASI-certified art historians for Ajanta's murals - transformative depth of understanding
-            </p>
-          </div>
-
-          <div className="flex items-start gap-3 sm:gap-4">
-            <span className="text-[#AF956C] text-[14px] sm:text-[16px] font-light leading-none mt-0.5">✓</span>
-            <p className="text-[12px] sm:text-[13px] md:text-[14px] text-gray-700 leading-relaxed font-light">
-              Early-morning Kailasa Temple access before tour buses arrive
-            </p>
-          </div>
-
-          <div className="flex items-start gap-3 sm:gap-4">
-            <span className="text-[#AF956C] text-[14px] sm:text-[16px] font-light leading-none mt-0.5">✓</span>
-            <p className="text-[12px] sm:text-[13px] md:text-[14px] text-gray-700 leading-relaxed font-light">
-              Curated heritage hotels and premium boutique stays in Aurangabad
-            </p>
-          </div>
-
-          <div className="flex items-start gap-3 sm:gap-4">
-            <span className="text-[#AF956C] text-[14px] sm:text-[16px] font-light leading-none mt-0.5">✓</span>
-            <p className="text-[12px] sm:text-[13px] md:text-[14px] text-gray-700 leading-relaxed font-light">
-              Women-only tour options with female guides and hand-picked accommodation
-            </p>
-          </div>
-
-          <div className="flex items-start gap-3 sm:gap-4">
-            <span className="text-[#AF956C] text-[14px] sm:text-[16px] font-light leading-none mt-0.5">✓</span>
-            <p className="text-[12px] sm:text-[13px] md:text-[14px] text-gray-700 leading-relaxed font-light">
-              Fully bespoke itineraries - from a focused 2-day Ajanta-Ellora circuit to 10-day Maharashtra deep dives
-            </p>
-          </div>
-
         </div>
-
       </div>
     </section>
   );

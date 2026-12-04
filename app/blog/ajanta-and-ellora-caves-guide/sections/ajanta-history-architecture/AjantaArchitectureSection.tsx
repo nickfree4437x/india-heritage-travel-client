@@ -1,107 +1,117 @@
-"use client";
-
 import Image from "next/image";
 
-const architectureFeatures = [
+const caveGroups = [
   {
-    title: "Cave 1: The jewel of Ajanta",
-    description:
-      `Ajanta's jewel, features two iconic paintings Bodhisattva Padmapani with a lotus and 
-      Bodhisattva Vajrapani. Their flowing lines and emotional depth match any Renaissance fresco.`,
+    heading: "Caves 1 and 2 (and Cave 4)",
+    items: [
+      {
+        title: "Cave 1: Bodhisattva Padmapani & Vajrapani",
+        description:
+          "Created by Varahadeva, who was minister to the Vakataka King Harishena, this magnificent vihara has the famous ‘Dying Princess’ mural painting, which portrays Sundari swooning on hearing the news about her husband Nanda becoming a monk.",
+      },
+      {
+        title: "Cave 2: Painted Ceilings and Jataka Stories",
+        description:
+          "Features include elaborately decorated ceiling medallions, flower designs, and narrative scenes depicting tales of the life of the Buddha.",
+      },
+      {
+        title: "Cave 4: Ajanta's Largest Vihara",
+        description:
+          "which was excavated for residential purposes in lieu of chaitya hall, comprises a large pillared assembly chamber, deep facade, and series of cells for monks",
+      },
+    ],
   },
   {
-    title: "Cave 2: An elaborately painted ceiling and walls",
-    description:
-      `showing Jataka stories, (as in tales from the Buddha’s earlier lives) and also some of 
-       the best preserved colour you’ll find across any Ajanta cave. `,
+    heading: "Caves 16 and 17",
+    items: [
+      {
+        title: "Cave 16: The 'Dying Princess' Panel",
+        description:
+          "This majestic vihara was built by Varahadeva, the minister to the Vakataka king Harishena and comprises the famous 'Dying Princess' painting where the princess Sundari collapses after knowing that her husband Nanda had become a monk.",
+      },
+      {
+        title: "Cave 17: Richly Preserved Narrative Galleries",
+        description:
+          "Ajanta Cave No. 17 is one of the well preserved painted caves in Ajanta with paintings that include Jataka paintings like Simhala Avadana and Vishvantara Jataka.",
+      },
+    ],
   },
   {
-    title: "Cave 3: Dying Princess panel",
-    description:
-      `It shows a figure collapsing after she hears about the Buddha’s renunciation, it’s one of 
-      the more gut feeling moving single images in ancient art overall.`,
-  },
-  {
-    title: "Cave 4: A magnificent chaitya-griha",
-    description:
-      `with a richly carved facade, and then a dramatic Buddha figure taking the center spot, 
-       and you feel it right away, dominating the interior stupa.`,
+    heading: "Caves 9, 10, 19 and 26 (Chaitya Halls)",
+    items: [
+      {
+        title: "Caves 9 and 10: Early Chaitya  Grihas",
+        description:
+          "These apsidal shrines from the early Satavahana period (2nd to 1st centuries BCE) mimic the construction of wooden ribs vaulting on stone basalt with a central stupa.",
+      },
+      {
+        title: "Caves 19 and 26: Later Mahayana Chaitya Halls",
+        description:
+          "Cave 19 and 26, dating back to the 5th to 6th centuries CE, bring innovation to the prayer hall design in terms of their beautifully sculpted facades, Buddha statue at the stupa, and Reclining Buddha at Cave 26.",
+      },
+    ],
   },
 ];
 
-export default function ArchitectureSection() {
+export default function AjantaArchitectureSection() {
   return (
-    <section className="w-full bg-white py-0 sm:py-2">
+    <section id="ajanta-must-see" className="w-full bg-white py-5 sm:py-7">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-
-        {/* Heading */}
-
-        <div className="mb-4 md:mb-6">
-
-          <h2 className="text-[16px] sm:text-[20px] md:text-[22px] font-semibold text-[#2c2c2c] tracking-wide">
-            Ajanta Caves: Architecture & Cave-by-Cave Highlights
-          </h2>
-        </div>
+        <h2 className="text-[19px] sm:text-[22px] md:text-[24px] font-semibold text-[#2c2c2c] tracking-wide mb-4">
+          Ajanta&apos;s Must See Caves
+        </h2>
 
         {/* Image */}
-
-        <div className="mb-2 md:mb-4">
-          <div className="relative h-[280px] md:h-[420px] lg:h-[580px] overflow-hidden rounded-sm">
-
+        <figure className="mb-5">
+          <div className="relative h-[280px] md:h-[420px] lg:h-[520px] overflow-hidden rounded-sm bg-[#faf8f5]">
             <Image
               src="https://res.cloudinary.com/dja5yspwr/image/upload/v1783594232/Ajanta_Cave_6_plan_k9awyi.jpg"
-              alt="Ajanta Caves architecture - 30 rock-cut Buddhist caves with murals and chaitya halls"
+              alt="Architectural floor plan of Cave 6 monastery (vihara) at Ajanta Caves showing central hall and cells"
               fill
-              sizes="100vw"
+              sizes="(max-width: 1152px) 100vw, 1152px"
               className="object-cover"
             />
           </div>
-          <p className="mt-1 md:mt-2 text-[11px] sm:text-[12px] text-gray-600 font-light leading-relaxed">
-            Image via wikipedia
-          </p>
-        </div>
+          <figcaption className="mt-2 text-[12px] text-gray-600 font-light leading-relaxed">
+            Measured floor plan of Ajanta Cave 6, showing the pillared central
+            vihara hall and surrounding monastic cells (via Wikimedia Commons).
+          </figcaption>
+        </figure>
 
-        {/* Intro Content */}
+        {/* Structural overview */}
+        <p className="text-[15px] sm:text-[16px] text-gray-700 leading-relaxed font-light mb-6">
+          Ajanta&apos;s 30 caves at Ajanta are named serially from east to
+         west along the horseshoe cliff and not in chronological order.
+         They are categorized into two types of architecture <em> chaitya grihas </em>  (apex ended worship chambers with a stupa), and <em>viharas</em> (monastery
+         chambers having a square shape with pillars). If you have 3 to
+         4 hours at Ajanta, concentrate on the following three groups.
+        </p>
 
-        <div className="max-w-6xl mb-6 md:mb-6">
+        {/* Grouped Highlights */}
+        <div className="space-y-6">
+          {caveGroups.map((group) => (
+            <div key={group.heading}>
+              <h3 className="text-[17px] sm:text-[19px] font-semibold text-[#2c2c2c] mb-3">
+                {group.heading}
+              </h3>
 
-          <p className="text-gray-700 leading-relaxed text-[12px] sm:text-[13px] md:text-[14.5px] font-light text-justify mb-4">
-            So the 30 Ajanta caves sort of divide into two main structural types, chaitya-grihas, 
-            basically prayer halls with a stupa on the far end , and viharas, meaning residential 
-            monasteries, with little cells that open off a central hall or so. The oldest chaityas 
-            caves 9, 10, 19, and 26 - are the most architecturally dramatic, with those ribbed vaulted 
-            ceilings that were first in wood and then later copied in stone in the subsequent caves, 
-            and also a tall nave, plus a carved stupa that ends up acting as the focal point for worship
-          </p>
-
-        </div>
-
-        {/* Features */}
-
-        <div>
-
-          <h3 className="text-[16px] sm:text-[20px] font-semibold text-[#2c2c2c] mb-3">
-            Must-See Caves at Ajanta
-          </h3>
-
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
-
-            {architectureFeatures.map((feature) => (
-              <div
-                key={feature.title}
-                className="border border-gray-200 rounded-md p-5"
-              >
-                <h4 className="text-[14px] md:text-[15px] font-semibold text-[#2c2c2c] mb-0.5">
-                  {feature.title}
-                </h4>
-
-                <p className="text-[12px] sm:text-[13px] text-gray-700 leading-relaxed font-light">
-                  {feature.description}
-                </p>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                {group.items.map((item) => (
+                  <div
+                    key={item.title}
+                    className="border border-gray-200 rounded-md p-5"
+                  >
+                    <h4 className="text-[15px] sm:text-[16px] font-semibold text-[#2c2c2c] mb-1.5">
+                      {item.title}
+                    </h4>
+                    <p className="text-[14px] sm:text-[15px] text-gray-700 leading-relaxed font-light">
+                      {item.description}
+                    </p>
+                  </div>
+                ))}
               </div>
-            ))}
-          </div>
-
+            </div>
+          ))}
         </div>
       </div>
     </section>

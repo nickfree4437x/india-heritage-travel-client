@@ -1,27 +1,55 @@
 export const faqs = [
   {
-    question: "What is the difference between Ajanta and Ellora Caves?",
+    question: "Which is better, Ajanta or Ellora?",
     answer:
-      "Ajanta Caves, dating from the 2nd century BC to the 6th century AD, are exclusively Buddhist and are renowned for their exceptional murals depicting the life of the Buddha and Jataka tales. Ellora Caves, constructed between the 6th and 11th centuries AD, represent Buddhism, Hinduism, and Jainism. The most famous monument at Ellora is the Kailasa Temple, the world's largest monolithic rock-cut structure.",
+    "Neither is better; they are quite different places. Ajanta is best for ancient painted  Buddhist murals in a horseshoe gorge. Ellora is best for sculptures and the Kailasa Temple, and it includes Buddhist, Hindu and Jain caves. One-day visit Ellora is recommended since it is closer to the city (about 30 km), and it is easier to walk there, except if you focus on murals"
+
+
   },
   {
-    question: "Are Ajanta and Ellora in the same place?",
+    question: "Can you visit Ajanta and Ellora in one day?",
     answer:
-      "No. Ajanta Caves and Ellora Caves are separate UNESCO World Heritage Sites located in Maharashtra. Ajanta lies approximately 100 kilometres northeast of Aurangabad, while Ellora is around 30 kilometres northwest of the city. Most travellers use Aurangabad as the base for visiting both sites.",
+    "It is possible, but not recommended. The distance between Ajanta and Ellora is about 100 km, the journey between them is two or more hours, and each place requires three to four hours. Thus, two days are the comfortable option: one day is for Ellora with Daulatabad Fort and the city; another day is for Ajanta"
   },
   {
-    question: "What is the entry fee for Ajanta and Ellora Caves?",
+    question: "Which day is Ajanta closed, and which is Ellora?",
     answer:
-      "Foreign visitors pay approximately ₹600 per site, while Indian nationals pay ₹40 per site. Children under 15 years of age enter free. A separate camera fee of ₹25 applies, and flash photography is prohibited inside Ajanta's painted caves.",
+    "Ajanta is closed on Mondays and Ellora is closed on Tuesdays. A journey on these two days will work fine if you see Ellora on Monday and Ajanta on Tuesday. Check the holidays beforehand."
   },
   {
-    question: "Are Ajanta Caves open on Monday?",
+    question: "What is the entry fee for foreign tourists?",
     answer:
-      "No. Ajanta Caves remain closed every Monday. Ellora Caves are closed every Tuesday. Visitors planning to explore both sites should arrange their itinerary carefully to avoid closure days.",
+    "According to multiple sources, the ASI charges a fee of Rs 600 per site with Rs 40 being charged from people coming from India, SAARC nations and BIMSTEC countries and the children below 15 years entering for free. There is also an internet fee of Rs 550 for foreigners and Rs 35 for Indians."
   },
   {
-    question: "What is the best time to visit Ajanta and Ellora Caves?",
+    question:
+      "How far are the caves from Chhatrapati Sambhajinagar (Aurangabad)?",
     answer:
-      "The best period to visit is from November to February when temperatures remain comfortable and sightseeing conditions are ideal. December and January are the busiest months. Summer temperatures from April to June can exceed 40°C, while the monsoon season from July to September brings lush landscapes but occasional slippery paths.",
+      "Ellora is about 30 km away from the north west direction, which will take around 45 to 60 minutes on road. Ajanta caves lie about 100 to 105 km away in the north to east direction and take about 2 to 3 hours to reach, depending on traffic conditions.",
+  },
+  {
+    question: "How many days do you need?",
+    answer:
+      " It takes two days, one for each of the sites. Three to four hours should be sufficient for both Ellora and Ajanta, but you need to add travel time to reach the destinations.",
+  },
+  {
+    question: "What is the best time to visit?",
+    answer:
+      "November to February is the most comfortable. March warms up, and average highs approach 39 to 40 C in April to June (Incredible India monthly averages). The monsoon (July to September) is green but paths can be slippery.",
+  },
+  {
+    question: "How do I get to Ajanta and Ellora from Mumbai?",
+    answer:
+      "Mumbai is roughly 400 km from the caves. Most visitors fly to Chhatrapati Sambhaji Nagar Airport (about 45 minutes, reported by Outlook Traveller via ixigo) or take a train or road, then continue to the sites by car. Plan an overnight in the city rather than a day trip.",
+  },
+  {
+    question: "Do I need a guide?",
+    answer:
+      "A guide is recommended, especially at Ajanta, to interpret the murals and carvings. Guides are available at the sites; agree the rate and language before you start.",
+  },
+  {
+    question: "Is photography allowed, and are the caves accessible?",
+    answer:
+      "Use of flashlights is not allowed inside the painted caves of Ajanta. check the latest camera and video guidelines issued by the ASI through the ticket window. The caves are dark inside, and you can carry a torch with you. It is more convenient to visit Ellora than Ajanta because the caves of Ellora lie on the cliffs next to the roads..",
   },
 ];

@@ -1,3 +1,4 @@
+
 "use client";
 
 // ============================================================================
@@ -19,13 +20,10 @@ export default function HeroContent({
     <div className="relative z-10 flex items-center justify-center min-h-screen px-4 sm:px-6 md:px-10 text-center">
       <div className="w-full max-w-3xl text-white flex flex-col items-center">
 
-        {/* ====================================================================
-            HEADING SECTION
-        ==================================================================== */}
+        {/* HEADING SECTION */}
 
         <div>
           <h1 className="font-semibold font-heading leading-tight">
-
             <span className="block text-xl sm:text-3xl md:text-4xl text-white">
               Explore India Beyond Landmarks
             </span>
@@ -33,13 +31,10 @@ export default function HeroContent({
             <span className="block text-xl sm:text-3xl md:text-4xl mt-2 sm:mt-3">
               Curated Heritage Tours in India
             </span>
-
           </h1>
         </div>
 
-        {/* ====================================================================
-            DESCRIPTION SECTION
-        ==================================================================== */}
+        {/* DESCRIPTION SECTION */}
 
         <p
           className="
@@ -53,14 +48,12 @@ export default function HeroContent({
             px-4
           "
         >
-          Discover India's rich heritage, vibrant cultures, 
-          ancient traditions, and immersive travel experiences 
-          through thoughtfully curated heritage journeys.
+          Explore India's rich cultural heritage through curated 
+          heritage tours in India, historic forts, royal palaces, 
+          and ancient temples.
         </p>
 
-        {/* ====================================================================
-            CTA BUTTON SECTION
-        ==================================================================== */}
+        {/* CTA BUTTON SECTION */}
 
         <button
           onClick={scrollToDestination}
@@ -89,12 +82,13 @@ export default function HeroContent({
           </span>
 
           <span
+            aria-hidden="true"
             className="
               absolute
               inset-0
               bg-gradient-to-r
               from-[#CBB299]/0
-              Image via-[#CBB299]/15
+              via-[#CBB299]/15
               to-[#CBB299]/0
               translate-x-[-100%]
               group-hover:translate-x-[100%]

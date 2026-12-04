@@ -18,29 +18,13 @@ export const metadata: Metadata = {
   },
 
   // ----- BASIC SEO -----
-  title:
-    "Ajanta & Ellora Caves Guide 2026 | History, Architecture, Tickets & Travel Tips",
+  title: {
+    absolute:
+      "Ajanta & Ellora Caves Guide: Tickets, Timings & 2-Day Itinerary",
+  },
 
   description:
-    "Complete Ajanta and Ellora Caves travel guide covering history, architecture, UNESCO significance, Kailasa Temple, tickets, timings, photography tips, nearby attractions, and practical travel advice.",
-
-  keywords: [
-    "Ajanta Caves",
-    "Ellora Caves",
-    "Ajanta Ellora Guide",
-    "Kailasa Temple",
-    "Ajanta Murals",
-    "UNESCO World Heritage Sites India",
-    "Ellora Architecture",
-    "Ajanta History",
-    "Aurangabad Tourism",
-    "Maharashtra Heritage Tour",
-    "Ajanta Ellora Tickets",
-    "Ajanta Ellora Travel Guide",
-    "Ajanta Cave Paintings",
-    "Ellora Jain Caves",
-    "India Heritage Travel",
-  ],
+    "Your Ajanta and Ellora Caves guide: which caves matter, what tickets cost, why Ajanta and Ellora close on different days, and how to see both in two days.",
 
   // ----- AUTHOR & PUBLISHER -----
   authors: [
@@ -56,7 +40,7 @@ export const metadata: Metadata = {
 
   // ----- CANONICAL -----
   alternates: {
-    canonical: "/blog/ajanta-ellora-caves-guide",
+    canonical: "/blog/ajanta-and-ellora-caves-guide",
   },
 
   // ----- ROBOTS -----
@@ -76,12 +60,12 @@ export const metadata: Metadata = {
   // ----- OPEN GRAPH (Facebook / LinkedIn) -----
   openGraph: {
     type: "article",
-    locale: "en_US",
-    url: "https://indiaheritagetravel.com/blog/ajanta-ellora-caves-guide",
+    locale: "en_IN",
+    url: "https://indiaheritagetravel.com/blog/ajanta-and-ellora-caves-guide",
     siteName: "India Heritage Travel",
 
     title:
-      "Ajanta & Ellora Caves Guide 2026 | History, Architecture, Tickets & Travel Tips",
+      "Ajanta & Ellora Caves Guide: Tickets, Timings & 2-Day Itinerary",
 
     description:
       "Explore Ajanta murals, Ellora's Kailasa Temple, UNESCO heritage, tickets, travel tips, and Maharashtra's most extraordinary cave monuments.",
@@ -91,7 +75,7 @@ export const metadata: Metadata = {
         url: "https://res.cloudinary.com/dja5yspwr/image/upload/v1783592350/pexels-roman-saienko-1867764487-36098238_kouz4s.jpg",
         width: 1200,
         height: 630,
-        alt: "Ajanta Cave Paintings and Ellora Kailasa Temple",
+        alt: "Ancient Buddhist murals in Ajanta Caves, UNESCO World Heritage Site, Maharashtra India",
       },
     ],
   },
@@ -99,9 +83,9 @@ export const metadata: Metadata = {
   // ----- TWITTER (X) -----
   twitter: {
     card: "summary_large_image",
-    title: "Ajanta & Ellora Caves Guide 2026",
+    title: "Ajanta & Ellora Caves Guide: Tickets, Timings & 2-Day Itinerary",
     description:
-      "Plan the perfect Ajanta and Ellora journey with cave highlights, UNESCO heritage insights, tickets, itineraries, and practical travel advice.",
+      "Plan the perfect Ajanta and Ellora journey with cave highlights, UNESCO heritage insights, tickets, a 2-day itinerary, and practical travel advice.",
     images: [
       "https://res.cloudinary.com/dja5yspwr/image/upload/v1783592350/pexels-roman-saienko-1867764487-36098238_kouz4s.jpg",
     ],

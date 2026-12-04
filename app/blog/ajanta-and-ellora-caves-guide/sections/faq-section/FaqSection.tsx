@@ -2,7 +2,6 @@
 
 import { useState } from "react";
 import { ChevronDown } from "lucide-react";
-import Link from "next/link";
 
 import { faqs } from "./faqData";
 
@@ -10,56 +9,59 @@ export default function FAQSection() {
   const [openIndex, setOpenIndex] = useState<number | null>(0);
 
   return (
-    <section className="w-full bg-white py-4 sm:py-6 pb-10 md:pb-12">
-      <div className="max-w-6xl mx-auto px-5 sm:px-6 lg:px-8 xl:px-10">
-
+    <section id="faq" className="w-full bg-white py-5 sm:py-7">
+      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header */}
         <div className="mb-4">
-          <h2 className="text-[16px] sm:text-[20px] md:text-[22px] tracking-wide font-semibold text-[#2c2c2c]">
-            Ajanta & Ellora Caves FAQ
+          <h2 className="text-[19px] sm:text-[22px] md:text-[24px] tracking-wide font-semibold text-[#2c2c2c]">
+            Ajanta &amp; Ellora Caves FAQ
           </h2>
 
-          <p className="mt-1 text-[13px] sm:text-[14px] text-gray-600 leading-relaxed text-justify font-light">
-            Essential information for planning a visit to Maharashtra's
-            most extraordinary UNESCO World Heritage Sites.
+          <p className="mt-1.5 text-[15px] sm:text-[16px] text-gray-600 leading-relaxed font-light">
+            Quick answers for planning a visit to Maharashtra&apos;s two
+            UNESCO listed rock cut cave complexes.
           </p>
         </div>
 
         {/* FAQ Accordion */}
-        <div className="space-y-4">
+        <div className="space-y-3.5">
           {faqs.map((faq, index) => {
             const isOpen = openIndex === index;
 
             return (
               <div
-                key={index}
-                className="border border-gray-200 rounded-md overflow-hidden transition-all duration-300 hover:border-[#AF956C]/30"
+                key={faq.question}
+                className="border border-gray-200 rounded-md overflow-hidden transition-all duration-300 hover:border-[#AF956C]/40"
               >
-                {/* Question Button */}
                 <button
+                  type="button"
                   onClick={() => setOpenIndex(isOpen ? null : index)}
-                  className="w-full flex items-center justify-between text-left p-4 bg-white hover:bg-[#faf8f5] transition-colors duration-300"
+                  aria-expanded={isOpen}
+                  aria-controls={`faq-answer-${index}`}
+                  id={`faq-question-${index}`}
+                  className="w-full flex items-center justify-between text-left p-4 sm:p-5 bg-white hover:bg-[#faf8f5] transition-colors duration-300"
                 >
-                  <span className="text-[14px] sm:text-[15px] text-[#2c2c2c] pr-4">
+                  <span className="text-[15px] sm:text-[16px] font-medium text-[#2c2c2c] pr-4">
                     {faq.question}
                   </span>
 
                   <ChevronDown
-                    className={`w-5 h-5 text-[#AF956C] transition-transform duration-300 ${
-                      isOpen ? "rotate-180" : ""
-                    }`}
+                    aria-hidden="true"
+                    className={`w-5 h-5 shrink-0 text-[#AF956C] transition-transform duration-300 ${isOpen ? "rotate-180" : ""
+                      }`}
                   />
                 </button>
 
-                {/* Answer with Animation */}
                 <div
-                  className={`grid transition-all duration-300 ease-in-out ${
-                    isOpen ? "grid-rows-[1fr]" : "grid-rows-[0fr]"
-                  }`}
+                  id={`faq-answer-${index}`}
+                  role="region"
+                  aria-labelledby={`faq-question-${index}`}
+                  className={`grid transition-all duration-300 ease-in-out ${isOpen ? "grid-rows-[1fr]" : "grid-rows-[0fr]"
+                    }`}
                 >
                   <div className="overflow-hidden">
-                    <div className="px-5 pb-5 pt-4 border-t border-[#ece7de] bg-white">
-                      <p className="text-[12px] sm:text-[13px] text-gray-700 leading-relaxed font-light text-justify">
+                    <div className="px-4 sm:px-5 pb-5 pt-4 border-t border-[#ece7de] bg-white">
+                      <p className="text-[15px] sm:text-[16px] text-gray-700 leading-relaxed font-light">
                         {faq.answer}
                       </p>
                     </div>
@@ -69,25 +71,6 @@ export default function FAQSection() {
             );
           })}
         </div>
-
-        {/* CTA */}
-        <div className="mt-10 bg-[#faf8f5] rounded-md p-6 sm:p-8">
-          <h3 className="text-[14px] sm:text-[16px] font-semibold text-[#2c2c2c] mb-2">
-            Planning an Ajanta & Ellora Heritage Journey?
-          </h3>
-
-          <p className="leading-relaxed text-[12px] sm:text-[13px] md:text-[13px] text-gray-700 font-light text-justify mb-3 md:mb-4">
-            India Heritage Travel creates private chauffeur-driven itineraries that combine Ajanta's Buddhist murals, Ellora's Kailasa Temple, Daulatabad Fort, and Aurangabad's heritage into seamless cultural journeys guided by local experts.
-          </p>
-
-          <Link
-            href="/contact"
-            className="inline-flex items-center justify-center rounded-md bg-[#AF956C] px-6 py-2 md:py-2.5 text-[12px] sm:text-[13px] font-light text-white transition-colors duration-300 hover:bg-[#9d8157]"
-          >
-            Plan My Ajanta & Ellora Tour
-          </Link>
-        </div>
-
       </div>
     </section>
   );

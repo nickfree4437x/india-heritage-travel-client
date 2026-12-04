@@ -1,136 +1,141 @@
-"use client";
+import Link from "next/link";
 
 export default function TicketInformationSection() {
   return (
-    <section className="w-full bg-white py-5 sm:py-2">
-
+    <section id="tickets-timings" className="w-full bg-white py-5 sm:py-7">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 className="text-[19px] sm:text-[22px] md:text-[24px] tracking-wide font-semibold text-[#2c2c2c] mb-3">
+          Tickets, Timings and Closed Days
+        </h2>
 
-        {/* Heading */}
+        <p className="text-[15px] sm:text-[16px] text-gray-700 leading-relaxed font-light mb-5">
+          Both sites are managed by the Archaeological Survey of India (ASI).
+          You can check official booking routes and Aurangabad Circle contact
+          details on{" "}
+          <Link
+            href="https://asi.nic.in/pages/WorldHeritageAjantaCaves"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="hover:underline font-normal text-[#7C5C38]"
+          >
+            ASI&apos;s Ajanta page
+          </Link>
+          . International travellers should also check our{" "}
+          <Link
+            href="https://indiaheritagetravel.com/blog/india-visa-guide-for-foreign-tourists"
+            className="hover:underline font-normal text-[#7C5C38]"
+          >
+            India visa guide
+          </Link>{" "}
+          and practical tips on{" "}
+          <Link
+            href="https://indiaheritagetravel.com/blog/india-currency-guide"
+            className="hover:underline font-normal text-[#7C5C38]"
+          >
+            cash, cards and UPI in India
+          </Link>{" "}
+          before paying for tickets and local transfers.
+        </p>
 
-        <div className="mb-2 md:mb-3">
-
-          <h2 className="text-[16px] sm:text-[20px] md:text-[22px] tracking-wide font-semibold text-[#2c2c2c]">
-            Ticket & Entry Information
-          </h2>
-
+        {/* Closed-Day Trap Callout */}
+        <div className="mb-5 rounded-md border border-[#d9c8b4] bg-[#faf8f5] p-4 sm:p-5">
+          <p className="text-[15px] sm:text-[16px] font-semibold text-[#8B3E1F] mb-1">
+            Avoid the Closure Day Trap
+          </p>
+          <p className="text-[14px] sm:text-[15px] text-gray-700 font-light leading-relaxed">
+            Ajanta Caves are <strong>closed on Mondays</strong> and Ellora
+            Caves are <strong>closed on Tuesdays</strong>. If your trip spans
+            Monday and Tuesday, visit <strong>Ellora on Monday</strong> and{" "}
+            <strong>Ajanta on Tuesday</strong>. Always confirm holiday
+            exceptions before setting out.
+          </p>
         </div>
 
-        {/* Cards */}
-
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
-
-          {/* Ajanta */}
-
-          <div className="border border-gray-200 p-5 rounded-md">
-
-            <h3 className="text-[14px] md:text-[16px] font-semibold text-[#8B3E1F] mb-2">
-              Ajanta Caves
-            </h3>
-
-            <ul className="space-y-2 text-[12px] sm:text-[13px] text-gray-600">
-
-              <li>
-                <span className="font-semibold text-[#2c2c2c]">
-                  Foreign tourists:
-                </span>{" "}
-                <span className="font-light">₹600 per person</span>
-              </li>
-
-              <li>
-                <span className="font-semibold text-[#2c2c2c]">
-                  Indian nationals:
-                </span>{" "}
-                <span className="font-light">₹40 per person</span>
-              </li>
-
-              <li>
-                <span className="font-semibold text-[#2c2c2c]">
-                  Timings:
-                </span>{" "}
-                <span className="font-light">Tuesday to Sunday, 9:00 AM – 5:30 PM</span>
-              </li>
-
-              <li>
-                <span className="font-semibold text-[#2c2c2c]">
-                  Camera Fee:
-                </span>{" "}
-                <span className="font-light">₹25 (No flash photography inside caves)</span>
-              </li>
-
-              <li>
-                <span className="font-semibold text-[#2c2c2c]">
-                  Vehicle Access:
-                </span>{" "}
-                <span className="font-light">
-                    Private vehicles must park at the MTDC complex.
-                    Visitors use the mandatory shuttle bus service
-                    (₹25 per person) to reach the cave entrance.
-                </span>
-              </li>
-
-            </ul>
-
-          </div>
-
-          {/* Ellora */}
-
-          <div className="border border-gray-200 p-5 rounded-md">
-
-            <h3 className="text-[14px] md:text-[16px] font-semibold text-[#8B3E1F] mb-2">
-              Ellora Caves
-            </h3>
-
-            <ul className="space-y-2 text-[12px] sm:text-[13px] text-gray-600">
-
-              <li>
-                <span className="font-semibold text-[#2c2c2c]">
-                  Foreign tourists:
-                </span>{" "}
-                <span className="font-light">₹600 per person</span>
-              </li>
-
-              <li>
-                <span className="font-semibold text-[#2c2c2c]">
-                  Indian nationals:
-                </span>{" "}
-                <span className="font-light">₹40 per person</span>
-              </li>
-
-              <li>
-                <span className="font-semibold text-[#2c2c2c]">
-                  Timings:
-                </span>{" "}
-                <span className="font-light">Wednesday to Monday, Sunrise – Sunset</span>
-              </li>
-
-              <li>
-                <span className="font-semibold text-[#2c2c2c]">
-                  Camera Fee:
-                </span>{" "}
-                <span className="font-light">₹25 (Still Camera)</span>
-              </li>
-
-              <li>
-                <span className="font-semibold text-[#2c2c2c]">
-                  Important Note:
-                </span>{" "}
-                <span className="font-light">
-                    Ajanta remains closed on Mondays while
-                    Ellora remains closed on Tuesdays.
-                    Plan your two-day circuit accordingly.
-                </span>
-              </li>
-
-            </ul>
-
-          </div>
-
+        {/* Comparison Table */}
+        <div className="overflow-x-auto rounded-md border border-gray-200">
+          <table className="w-full min-w-[600px] text-left border-collapse">
+            <thead>
+              <tr className="bg-[#faf8f5] border-b border-gray-200 text-[#2c2c2c] text-[14px] sm:text-[15px]">
+                <th scope="col" className="p-3.5 font-semibold w-[26%]">
+                  Visitor Detail
+                </th>
+                <th scope="col" className="p-3.5 font-semibold w-[37%]">
+                  Ajanta Caves
+                </th>
+                <th scope="col" className="p-3.5 font-semibold w-[37%]">
+                  Ellora Caves
+                </th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-gray-200 text-[14px] sm:text-[15px] text-gray-700 font-light">
+              <tr className="align-top">
+                <th scope="row" className="p-3.5 font-semibold text-[#2c2c2c]">
+                  Opening Hours
+                </th>
+                <td className="p-3.5">
+                  9:00 AM to 5:00 PM (per Incredible India; confirm on the day)
+                </td>
+                <td className="p-3.5">
+                  About sunrise to sunset (ticket counters typically close
+                  earlier)
+                </td>
+              </tr>
+              <tr className="align-top">
+                <th scope="row" className="p-3.5 font-semibold text-[#2c2c2c]">
+                  Weekly Closed Day
+                </th>
+                <td className="p-3.5">Closed Monday</td>
+                <td className="p-3.5">Closed Tuesday</td>
+              </tr>
+              <tr className="align-top">
+                <th scope="row" className="p-3.5 font-semibold text-[#2c2c2c]">
+                  Foreign Tourists
+                </th>
+                <td className="p-3.5">
+                  ₹600 per person (online discount rate of ₹550 reported; confirm
+                  on ASI portal)
+                </td>
+                <td className="p-3.5">
+                  ₹600 per person (online discount rate of ₹550 reported; confirm
+                  on ASI portal)
+                </td>
+              </tr>
+              <tr className="align-top">
+                <th scope="row" className="p-3.5 font-semibold text-[#2c2c2c]">
+                  Indian, SAARC &amp; BIMSTEC Nationals
+                </th>
+                <td className="p-3.5">
+                  ₹40 per person (online discount rate of ₹35 reported)
+                </td>
+                <td className="p-3.5">
+                  ₹40 per person (online discount rate of ₹35 reported)
+                </td>
+              </tr>
+              <tr className="align-top">
+                <th scope="row" className="p-3.5 font-semibold text-[#2c2c2c]">
+                  Children Under 15
+                </th>
+                <td className="p-3.5">Free entry</td>
+                <td className="p-3.5">Free entry</td>
+              </tr>
+              <tr className="align-top">
+                <th scope="row" className="p-3.5 font-semibold text-[#2c2c2c]">
+                  Shuttle &amp; Camera Rules
+                </th>
+                <td className="p-3.5">
+                  Parking is done in the visitor centre, and visitors need to
+                  board a short shuttle bus ride to access the caves
+                  (ask for updated information on fares and camera regulations). Flashing prohibited in painted caves.
+                </td>
+                <td className="p-3.5">
+                  Direct road access near the cave entrance; confirm current
+                  camera/video fee rules at the ticket counter.
+                </td>
+              </tr>
+            </tbody>
+          </table>
         </div>
-
-
       </div>
-
     </section>
   );
 }

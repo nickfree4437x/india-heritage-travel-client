@@ -1,51 +1,92 @@
-"use client";
-
 import Image from "next/image";
+import Link from "next/link";
 
-export default function HistorySection() {
+export default function AjantaHistorySection() {
   return (
-    <section className="w-full bg-white py-4 sm:py-6">
+    <section id="ajanta-history" className="w-full bg-white py-5 sm:py-7">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-        {/* Heading */}
-        <div className="mb-2 md:mb-4">
-          <h2 className="text-[16px] sm:text-[20px] md:text-[22px] font-semibold text-[#2c2c2c] tracking-wide">
-            Ajanta Caves: History & Origins
-          </h2>
-        </div>
+        <h2 className="text-[19px] sm:text-[22px] md:text-[24px] font-semibold text-[#2c2c2c] tracking-wide mb-4">
+          Ajanta Caves: History in Brief
+        </h2>
+
+
+
+
+
+
 
         {/* Image */}
-        <div className="mb-2 md:mb-4">
-          <div className="relative h-[280px] md:h-[420px] lg:h-[560px] overflow-hidden rounded-sm">
+        <figure className="mb-5">
+          <div className="relative h-[280px] md:h-[420px] lg:h-[520px] overflow-hidden rounded-sm">
             <Image
               src="https://res.cloudinary.com/dja5yspwr/image/upload/v1783593923/pexels-roman-saienko-1867764487-31912390_zdwens.jpg"
-              alt="Ajanta Caves exterior carved into basalt cliff above Waghora River, Maharashtra India"
+              alt="Horseshoe-shaped basalt gorge of Ajanta Caves overlooking the Waghora River, Maharashtra, India"
               fill
-              sizes="100vw"
+              sizes="(max-width: 1152px) 100vw, 1152px"
               className="object-cover"
             />
           </div>
-          <p className="mt-1 md:mt-2 text-[11px] sm:text-[12px] text-gray-600 font-light leading-relaxed">
-            Image via pexels
-          </p>
-        </div>
+          <figcaption className="mt-2 text-[12px] text-gray-600 font-light leading-relaxed">
+            Ajanta Caves carved along the curved basalt cliff above the Waghora
+            River (photograph via Pexels).
+          </figcaption>
+        </figure>
 
-        {/* Content */}
-        <div className="max-w-6xl">
-          <p className="text-gray-700 leading-relaxed text-[12px] sm:text-[13px] md:text-[14.5px] font-light text-justify mb-4">
-            The 30 caves at Ajanta were carved in two distinct phases. The earliest - five Hinayana 
-            Buddhist prayer halls and monasteries - date from the 2nd century BC to 1st century AD 
-            under the Satavahanas. After a gap, a second, more prolific phase under Vakataka king 
-            Harishena (c.460-480 AD) produced the remaining 25 caves, housing almost all of Ajanta's 
-            celebrated paintings.
-          </p>
+        {/* Subsections */}
+        <div className="space-y-5 text-gray-700 text-[15px] sm:text-[16px] leading-relaxed font-light">
+          <div>
+            <h3 className="text-[17px] sm:text-[18px] font-semibold text-[#2c2c2c] mb-2">
+              The Two Building Phases
+            </h3>
+            <p>
+              The 30 rock  cut caves at Ajanta were excavated across two distinct
+              periods separated by several centuries, as documented in{" "}
+              <Link
+                href="https://whc.unesco.org/en/list/242/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="hover:underline font-normal text-[#7C5C38]"
+              >
+                UNESCO&apos;s Ajanta Caves listing
+              </Link>
+              The initial period, approximately from the 2nd century B.C.E. to the 1st century C.E., was supported by the 
+              Satavahana rulers and included early prayer halls and monasteries associated with early
+              {" "}
+              <Link
+                href="https://indiaheritagetravel.com/blog/sanchi-stupa-travel-guide"
+                className="hover:underline font-normal text-[#7C5C38]"
+              >
+                Buddhist heritage at Sanchi
+              </Link>
+              . After a long pause, a flourishing second phase under Vakataka
+              king Harishena (c. 460 to 480 CE, continuing into the 6th century)
+              created the majority of the viharas and almost all of Ajanta&apos;s
+              celebrated narrative paintings.
+            </p>
+          </div>
 
-          <p className="text-gray-700 leading-relaxed text-[12px] sm:text-[13px] md:text-[14.5px] font-light text-justify">
-            By the 7th century, when Buddhism began its long, slow retreat from the Deccan, Ajanta was 
-            left behind. The jungle closed in, completely. The caves stayed forgotten for over a 
-            millennium, until April 1819, when a British officer named John Smith, hunting tiger 
-            in the Indhyadri hills, looked down from the cliff edge of a horseshoe-shaped gorge 
-            above the Waghora River. 
-          </p>
+          <div>
+            <h3 className="text-[17px] sm:text-[18px] font-semibold text-[#2c2c2c] mb-2">
+              Rediscovery in 1819
+            </h3>
+            <p>
+               Patronage having moved out of the Deccan region after the 6th,
+              7th centuries, monastic activity at Ajanta declined and was overtaken by
+              vegetation. As per{" "}
+              <Link
+                href="https://www.incredibleindia.gov.in/en/maharashtra/chhatrapati-sambhaji-nagar/ajanta-caves"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="hover:underline font-normal text-[#7C5C38]"
+              >
+                Incredible India&apos;s Ajanta page
+              </Link> 
+              , the site was mostly inaccessible until April
+              1819, when British officer John Smith chanced upon the curving facade
+              of Cave 10 beyond the gorge of the river Waghora while hunting tigers
+              in the Indhyadri range.
+            </p>
+          </div>
         </div>
       </div>
     </section>

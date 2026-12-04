@@ -1,102 +1,65 @@
 import type { Metadata } from "next";
 
-// Metadata & Schemas
+// Metadata & Unified JSON-LD Graph
 import { metadata as pageMetadata } from "./seo/metadata";
-
-import {
-  articleSchema,
-  webPageSchema,
-} from "./seo/schema";
-
-// SEO
-import BreadcrumbSchema from "@/src/common/seo/BreadcrumbSchema";
-import FAQSchema from "./sections/faq-section/FaqSchema";
+import { pageSchemaGraph } from "./seo/schema";
 
 // Sections
 import HeroSection from "./sections/hero-intro/HeroSection";
 import IntroSection from "./sections/hero-intro/IntroSection";
+import AjantaVsElloraSection from "./sections/hero-intro/AjantaVsElloraSection";
 import AjantaHistorySection from "./sections/ajanta-history-architecture/AjantaHistorySection";
 import AjantaArchitectureSection from "./sections/ajanta-history-architecture/AjantaArchitectureSection";
 import ElloraHistorySection from "./sections/ellora-history-architecture/ElloraHistorySection";
-import ElloraArchitectureSection from "./sections/ellora-history-architecture/ElloraArchitectureSection";
 import KailasaTempleSection from "./sections/ellora-history-architecture/KailasaTempleSection";
+import TicketInformationSection from "./sections/pratical-guide/TicketInformationSection";
+import HowToGetThereSection from "./sections/pratical-guide/HowToGetThereSection";
+import ItinerarySection from "./sections/pratical-guide/ItinerarySection";
+import BestTimeSection from "./sections/pratical-guide/BestTimeSection";
+import VisitorTipsSection from "./sections/pratical-guide/VisitorTipsSection";
 import NearbyAttractionsSection from "./sections/major-attraction/NearbyAttractionsSection";
 import FoodExperiencesSection from "./sections/major-attraction/FoodExperiencesSection";
-import TicketInformationSection from "./sections/pratical-guide/TicketInformationSection";
-import BestTimeSection from "./sections/pratical-guide/BestTimeSection";
 import WhyChooseSection from "./sections/pratical-guide/WhyChoose";
 import FAQSection from "./sections/faq-section/FaqSection";
+import SourcesSection from "./sections/pratical-guide/SourcesSection";
 import MoreBlog from "./sections/more-blogs/MoreBlogs";
 
 // Common
 import Footer from "@/src/sections/footer/Footer";
 
-export const metadata: Metadata =
-  pageMetadata;
+export const metadata: Metadata = pageMetadata;
 
 export default function AjantaElloraGuidePage() {
-  const breadcrumbItems = [
-    {
-      name: "Home",
-      url: "https://indiaheritagetravel.com",
-    },
-    {
-      name: "Blog",
-      url: "https://indiaheritagetravel.com/blog",
-    },
-    {
-      name: "Ajanta & Ellora Caves Guide",
-      url:
-        "https://indiaheritagetravel.com/blog/ajanta-ellora-caves-guide",
-    },
-  ];
-
   return (
     <>
-      {/* Breadcrumb Schema */}
-      <BreadcrumbSchema
-        items={breadcrumbItems}
-      />
-
-      {/* Article Schema */}
+      {/* Unified JSON-LD @graph (Organization, Person, BreadcrumbList, WebPage, BlogPosting, FAQPage) */}
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
-          __html: JSON.stringify(
-            articleSchema
-          ),
+          __html: JSON.stringify(pageSchemaGraph),
         }}
       />
-
-      {/* WebPage Schema */}
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify(
-            webPageSchema
-          ),
-        }}
-      />
-
-      {/* FAQ Schema */}
-      <FAQSchema />
 
       {/* Hero */}
       <HeroSection />
 
       <main>
         <IntroSection />
+        <AjantaVsElloraSection />
         <AjantaHistorySection />
         <AjantaArchitectureSection />
         <ElloraHistorySection />
-        <ElloraArchitectureSection />
         <KailasaTempleSection />
+        <TicketInformationSection />
+        <HowToGetThereSection />
+        <ItinerarySection />
+        <BestTimeSection />
+        <VisitorTipsSection />
         <NearbyAttractionsSection />
         <FoodExperiencesSection />
-        <TicketInformationSection />
-        <BestTimeSection />
         <WhyChooseSection />
         <FAQSection />
+        <SourcesSection />
         <MoreBlog />
       </main>
 

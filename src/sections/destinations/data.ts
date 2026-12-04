@@ -20,7 +20,7 @@ export const destinations: Destination[] = [
     image:
       "https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779523009/golden-triangle_izyhwq.jpg",
     desc:
-      "Experience the iconic cities of Delhi, Agra, and Jaipur with their rich history, stunning monuments, and vibrant culture. Witness architectural marvels like the Taj Mahal and immerse yourself in India’s royal heritage.",
+      "Explore the iconic Golden Triangle tour in India, covering Delhi, Agra, and Jaipur. Discover historic monuments, the Taj Mahal, magnificent architecture, and India's rich cultural heritage on this memorable journey.",
     icon: Gem,
     slug: "majestic-golden-triangle-tour",
   },
@@ -31,7 +31,7 @@ export const destinations: Destination[] = [
     image:
       "https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779523312/heritage_upv4io.jpg",
     desc:
-      "Dive deep into Rajasthan’s royal legacy with grand forts, colorful markets, and cultural traditions. From Jaipur to Udaipur, explore majestic palaces and experience the timeless charm of desert life.",
+      "Experience a memorable Rajasthan heritage tour through grand forts, royal palaces, colorful markets, and traditional culture. From Jaipur to Udaipur, discover Rajasthan's royal history and timeless desert charm.",
     icon: Castle,
     slug: "rajasthani-heritage-retreat-tour",
   },
@@ -42,7 +42,7 @@ export const destinations: Destination[] = [
     image:
       "https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779523352/coastal_uysoj5.jpg",
     desc:
-      "Unwind in Kerala’s serene backwaters, lush greenery, and tranquil beaches. Discover Ayurveda, wildlife sanctuaries, and scenic hill stations that offer a perfect blend of relaxation and adventure.",
+      "Discover Kerala tour experiences through serene backwaters, lush greenery, and tranquil beaches. Explore Ayurveda retreats, wildlife sanctuaries, and scenic hill stations while enjoying Kerala's natural beauty and relaxing atmosphere.",
     icon: Sailboat,
     slug: "coastal-treasures-mountain-magic-tour",
   },

@@ -9,6 +9,7 @@ export default function WelcomeSection() {
   return (
     <section className="py-8 sm:py-20 md:py-16 px-4 sm:px-6 bg-[#f8f6f2] overflow-hidden">
       <div className="max-w-7xl mx-auto grid md:grid-cols-2 gap-6 md:gap-8 items-center">
+
         {/* LEFT CONTENT SECTION */}
         <div className="flex flex-col items-center text-center max-w-[5500px] mx-auto md:ml-12 md:pr-6">
 
@@ -19,48 +20,49 @@ export default function WelcomeSection() {
 
           {/* Main heading */}
           <h2 className="text-[18px] sm:text-[24px] md:text-[22px] font-[600] text-[#8b6b47] tracking-wide leading-snug mb-3">
-            Discover India Through Our Heritage Tours
+            Discover India Heritage Tours
           </h2>
 
           {/* Introduction paragraph */}
           <p className="text-gray-800 text-[11px] sm:text-[13px] md:text-[13px] font-light tracking-wide leading-relaxed mb-3 max-w-[320px] sm:max-w-[600px] mx-auto">
-            Journey through India's traditions, cultural wonders, and extraordinary destinations.
+            Explore heritage tours in India and experience the country's rich history,
+            vibrant cultures, ancient traditions, and extraordinary destinations.
           </p>
 
           {/* Feature sections */}
           <div className="space-y-6 sm:space-y-8 md:space-y-10 text-gray-800 text-[13px] sm:text-[14px] md:text-[15px] font-light tracking-wide leading-relaxed max-w-[620px]">
 
-            {/* Feature 1: Essence */}
+            {/* Feature 1: Cultural Experiences */}
             <div>
               <h3 className="text-[#8b6b47] font-medium text-[13px] sm:text-[15px] md:text-[15px] mb-1">
-                Feel the essence
+                Experience India's Culture
               </h3>
               <p className="text-gray-800 text-[11px] sm:text-[13px] md:text-[13px] font-light tracking-wide leading-relaxed mb-3 max-w-[320px] sm:max-w-[600px] mx-auto">
-                With vibrant festivals, colorful landscapes, and the unique
-                charm of India's rich traditions.
+                Discover colorful festivals, diverse landscapes, and the enduring
+                traditions that make India's cultural heritage truly remarkable.
               </p>
             </div>
 
-            {/* Feature 2: Self discovery */}
+            {/* Feature 2: Spiritual Heritage */}
             <div>
               <h3 className="text-[#8b6b47] font-medium text-[13px] sm:text-[15px] md:text-[15px] mb-1 -mt-5">
-                Discover yourself
+                Discover India's Spiritual Heritage
               </h3>
               <p className="text-gray-800 text-[11px] sm:text-[13px] md:text-[13px] font-light tracking-wide leading-relaxed mb-3 max-w-[350px] sm:max-w-[600px] mx-auto">
-                In serene yoga retreats, spiritual journeys, and the peaceful
-                rhythm of ancient practices.
+                Explore sacred temples, timeless traditions, and spiritual
+                destinations that reflect India's profound cultural roots.
               </p>
             </div>
 
-            {/* Feature 3: Exploration */}
+            {/* Feature 3: Heritage Exploration */}
             <div>
               <h3 className="text-[#8b6b47] font-medium text-[13px] sm:text-[15px] md:text-[15px] mb-1 -mt-5">
-                Explore with us
+                Explore India's Timeless Heritage
               </h3>
               <p className="text-gray-800 text-[11px] sm:text-[13px] md:text-[13px] font-light tracking-wide leading-relaxed mb-3 max-w-[320px] sm:max-w-[600px] mx-auto">
-                From the towering peaks of the Himalayas to the tranquil
-                backwaters of Kerala, majestic forts, palaces, and ancient
-                temples that showcase India's rich history and culture.
+                From the majestic Himalayas and Kerala's tranquil backwaters
+                to historic forts, royal palaces, and ancient temples,
+                discover the remarkable history and heritage of India.
               </p>
             </div>
           </div>
@@ -68,7 +70,7 @@ export default function WelcomeSection() {
 
         {/* RIGHT CONTENT - VIDEO SECTION */}
         <div className="flex justify-center md:justify-start md:pl-6">
-          <div className="relative w-full max-w-[340px] sm:max-w-[420px] md:max-w-[500px] h-[350px] sm:h-[360px] md:h-[350px] overflow-hidden rounded-sm">
+          <div className="relative w-full max-w-[340px] sm:max-w-[420px] md:max-w-[500px] h-[350px] sm:h-[360px] md:h-[380px] overflow-hidden rounded-sm">
             <video
               src="https://res.cloudinary.com/dhfsyt4x9/video/upload/v1779522768/video_g0z1ri.mp4"
               autoPlay
