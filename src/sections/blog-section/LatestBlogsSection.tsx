@@ -55,9 +55,8 @@ export default function LatestBlogsSection() {
               text-[12.5px] sm:text-[13.5px] md:text-[14px] font-light leading-relaxed tracking-wide max-w-[580px] mx-auto text-[#8b6a3d]
             "
           >
-            Explore the latest India travel blogs for destination guides, cultural
-            insights, food experiences, and inspiration for your journey
-            across India.
+            Explore our latest India travel blogs for destination guides, cultural insights, local food 
+            experiences, and inspiration to plan your journey across India.
           </p>
         </div>
 

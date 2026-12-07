@@ -14,8 +14,8 @@ export default function SoloTravelSection() {
           {/* LEFT CONTENT */}
           <div className="max-w-xl w-full">
             <h3 className="text-[16px] font-medium text-gray-800 mb-6 leading-relaxed">
-              Thinking of exploring India's heritage... but not sure how it will feel
-              doing it alone?
+              Planning solo female travel in India? Wondering what it feels like to explore the 
+              country on your own?
             </h3>
 
             <div>
@@ -28,8 +28,7 @@ export default function SoloTravelSection() {
               >
                 I get it.
                 <br />
-                India is beautiful... but it can also feel overwhelming when
-                you're on your own.
+                India is beautiful... but planning solo women travel in India can sometimes feel overwhelming when you're on your own.
                 <br />
                 That's exactly why I do what I do.
               </p>
@@ -42,9 +41,9 @@ export default function SoloTravelSection() {
                   letterSpacing: "0.3px",
                 }}
               >
-                Traveling as a solo woman through India...
+                Traveling as a solo woman in India...
                 <br />
-                but always knowing someone has your back :)
+                with thoughtful support and someone who has your back :)
               </p>
 
               <p
@@ -58,9 +57,9 @@ export default function SoloTravelSection() {
                   Hi, I'm Isha.
                 </span>
                 <br />
-                And I help women experience India in a way that feels safe,
-                calm, and deeply personal without taking away the magic of
-                discovering it.
+                And I help solo female travelers in India discover the country through 
+                thoughtful planning, personal support, and meaningful experiences without 
+                taking away the magic of exploring it.
                 <br />
               </p>
 

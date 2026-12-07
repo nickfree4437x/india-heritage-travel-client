@@ -34,4 +34,45 @@ export const homepageSEOAudit = {
       "Kerala tour packages",
     ],
   },
+
+  soloTravel: {
+    primaryKeyword: "solo female travel in India",
+    keywords: [
+      "solo woman in India",
+      "solo female travelers in India",
+    ],
+  },
+
+  chooseAdventure: {
+    primaryKeyword: "heritage tours in India",
+    keywords: [],
+  },
+
+  festivals: {
+    primaryKeyword: "festivals in India",
+    keywords: [
+      "cultural festivals in India",
+    ],
+  },
+
+  reviews: {
+    primaryKeyword: "India Heritage Travel reviews",
+    keywords: [],
+  },
+
+  latestBlogs: {
+    primaryKeyword: "India travel blogs",
+    keywords: [],
+  },
+
+  gallery: {
+    primaryKeyword: "India Heritage Travel experiences",
+    keywords: [],
+  },
+
+  contact: {
+    primaryKeyword: "India heritage tour",
+    keywords: [],
+  },
+  
 };

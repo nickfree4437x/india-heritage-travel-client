@@ -58,7 +58,8 @@ export default function ChooseAdventure() {
               Explore Our Heritage Tours Across India
             </h2>
             <p className="text-[12.5px] sm:text-[13.5px] md:text-[14px] font-light leading-relaxed tracking-wide max-w-[580px] mx-auto text-[#8b6a3d]">
-              Experience India's rich culture, history, and diverse destinations through thoughtfully curated tours.
+              Discover India's rich heritage, diverse cultures, and remarkable destinations
+              through thoughtfully curated heritage tours in India.
             </p>
           </div>
 

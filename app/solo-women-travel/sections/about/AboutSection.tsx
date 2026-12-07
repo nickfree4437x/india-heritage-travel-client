@@ -133,7 +133,7 @@ export default function AboutSoloWomen() {
               rounded-sm
             ">
               <Image
-                src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779626927/about_fd99mg.jpg"
+                src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779629767/drivers_ira2vt.jpg"
                 alt="Isha from India Heritage Travel supporting solo women travellers"
                 fill
                 className="object-cover"

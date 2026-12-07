@@ -78,13 +78,14 @@ export default function GallerySection() {
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 -mb-6">
         {/* HEADER */}
-        <div className="text-center mb-10 sm:mb-14 md:mb-16">
+        <div className="text-center mb-8 sm:mb-10 md:mb-12">
           <h2 className="text-[20px] sm:text-[24px] md:text-[28px] font-semibold tracking-wide mb-2 leading-snug md:whitespace-nowrap text-[#8b6a3d]">
             India Heritage Travel Experiences
           </h2>
 
           <p className="text-[12.5px] sm:text-[13.5px] md:text-[14px] font-light leading-relaxed tracking-wide max-w-[580px] mx-auto text-[#8b6a3d]">
-            Explore memorable moments from our heritage and cultural journeys across India.
+            Explore real moments from India Heritage Travel's heritage tours, cultural experiences, 
+            and journeys across India.
           </p>
         </div>
 
