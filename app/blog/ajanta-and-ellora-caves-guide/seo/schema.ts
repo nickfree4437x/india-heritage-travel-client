@@ -90,9 +90,7 @@ export const pageSchemaGraph = {
       datePublished: "2026-07-09",
       dateModified: "2026-12-03",
       inLanguage: "en-IN",
-      author: {
-        "@id": BLOG_AUTHORS.isha["@id"],
-      },
+      author: BLOG_AUTHORS.isha,
       publisher: {
         "@id": ORGANIZATION_ID,
       },
