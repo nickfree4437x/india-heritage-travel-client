@@ -54,7 +54,7 @@ export default function VehicleSection() {
             tracking-wide
             mb-3
           ">
-            Luxury Coaches & Group Travel Vehicles
+           Luxury Bus & Coach Rental in India
           </h2>
           <p className="
             text-[12px] sm:text-[13px] md:text-[13.5px]
@@ -64,8 +64,8 @@ export default function VehicleSection() {
             max-w-5xl
             mx-auto
           ">
-            Travel across India with luxury coaches, tempo travellers, mini coaches, and chauffeur-driven group
-            vehicles ideal for family tours, corporate travel, Rajasthan road trips, and group journeys.
+            Travel across India with luxury bus rentals, tempo travellers, and mini coaches for family 
+            tours, corporate trips, Rajasthan journeys, and group travel.
           </p>
         </div>
 

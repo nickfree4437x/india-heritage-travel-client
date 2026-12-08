@@ -50,14 +50,14 @@ const sources = [
 
 export default function SourcesSection() {
   return (
-    <section id="sources" className="w-full bg-white py-5 sm:py-7 pb-10">
+    <section id="sources" className="w-full bg-white pt-0 pb-7 sm:pt-0 sm:pb-10">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="border-t border-gray-200 pt-6">
-          <h2 className="text-[19px] sm:text-[22px] md:text-[24px] font-semibold text-[#2c2c2c] tracking-wide mb-2">
+        <div>
+          <h2 className="text-[16px] sm:text-[20px] md:text-[22px] font-semibold text-[#2c2c2c] tracking-wide mb-2 md:mb-2">
             Sources and Last Reviewed
           </h2>
 
-          <p className="text-[14px] sm:text-[15px] text-gray-700 font-light mb-4">
+          <p className="text-[12px] sm:text-[13px] md:text-[14.5px] text-gray-700 font-light mb-5">
             <strong>Last reviewed:</strong>{" "}
             <time dateTime="2026-12-03">3 December 2026</time>.  Ticket prices, shuttle services, restrictions on camera use,
              and operating hours during national holidays are all subject to change at the discretion of 
@@ -65,7 +65,7 @@ export default function SourcesSection() {
               Aurangabad Circle.
           </p>
 
-          <ul className="space-y-1.5 text-[14px] sm:text-[15px] text-gray-700 font-light list-disc list-inside">
+          <ul className="space-y-1.5 text-[12px] sm:text-[13px] md:text-[14.5px] text-gray-700 font-light list-disc list-inside">
             {sources.map((source) => (
               <li key={source.url}>
                 <Link

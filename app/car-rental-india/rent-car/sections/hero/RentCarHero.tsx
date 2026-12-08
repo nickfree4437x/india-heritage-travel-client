@@ -31,7 +31,7 @@ export default function Hero() {
           opacity-0 translate-y-10
           animate-[fadeUp_1.2s_ease-out_0.3s_forwards]
         ">
-          Car Rental with Driver in India - Explore India Your Way
+          Car Rental in India with Driver - Explore India Your Way
         </h1>
         
         <p className="
@@ -41,7 +41,7 @@ export default function Hero() {
           leading-relaxed
           mb-6
         ">
-          Explore Rajasthan, the Golden Triangle, and beyond with our chauffeur-driven car rental service.
+          Book a private car rental with driver in India for Rajasthan tours, Golden Triangle trips, and sightseeing.
         </p>
       </div>
     </section>

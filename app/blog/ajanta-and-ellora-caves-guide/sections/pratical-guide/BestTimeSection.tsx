@@ -33,13 +33,13 @@ const seasons = [
 
 export default function BestTimeSection() {
   return (
-    <section id="best-time" className="w-full bg-white py-5 sm:py-7">
+    <section id="best-time" className="w-full bg-white pt-0 pb-7 sm:pt-2 sm:pb-10">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-        <h2 className="text-[19px] sm:text-[22px] md:text-[24px] font-semibold tracking-wide text-[#2c2c2c] mb-3">
+        <h2 className="text-[16px] sm:text-[20px] md:text-[22px] font-semibold text-[#2c2c2c] tracking-wide mb-2 md:mb-2">
           Best Time to Visit Ajanta and Ellora
         </h2>
 
-        <p className="text-[15px] sm:text-[16px] text-gray-700 leading-relaxed font-light mb-5">
+        <p className="text-gray-700 text-[12px] sm:text-[13px] md:text-[14.5px] leading-relaxed font-light mb-4 md:mb-6">
           <strong>November to February</strong> is the most comfortable window
           to visit both sites, combining dry skies with manageable daytime
           temperatures. For wider regional planning across seasons, compare the{" "}
@@ -77,7 +77,7 @@ export default function BestTimeSection() {
                 </th>
               </tr>
             </thead>
-            <tbody className="divide-y divide-gray-200 text-[14px] sm:text-[15px] text-gray-700 font-light">
+            <tbody className="divide-y divide-gray-200 text-gray-700 text-[12px] sm:text-[13px] md:text-[14.5px] leading-relaxed font-light">
               {seasons.map((season) => (
                 <tr key={season.period} className="align-top">
                   <th
@@ -86,7 +86,7 @@ export default function BestTimeSection() {
                   >
                     {season.period}
                   </th>
-                  <td className="p-3.5 font-normal text-[#7C5C38]">
+                  <td className="p-3.5 font-light text-[#7C5C38]">
                     {season.verdict}
                   </td>
                   <td className="p-3.5">{season.temps}</td>

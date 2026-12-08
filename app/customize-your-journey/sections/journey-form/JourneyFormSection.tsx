@@ -90,7 +90,7 @@ export default function JourneyFormSection() {
             tracking-wide
             mb-4 sm:mb-2
           ">
-            Customise Your Journey
+            Plan Your Custom India Tour
           </h2>
           <p className="
             text-[11px] sm:text-[12px] md:text-[13px]
@@ -101,10 +101,8 @@ export default function JourneyFormSection() {
             mx-auto
             text-[#2c2c2c]
           ">
-            Be our guest! Let us know about
-            your dream or need. We will
-            convert it into a memorable
-            journey.
+            Share your travel preferences, destinations and interests with us, and we'll help create a 
+            personalized India tour itinerary tailored to your ideal journey.
           </p>
         </div>
 

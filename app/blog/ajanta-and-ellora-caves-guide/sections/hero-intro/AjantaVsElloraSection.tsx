@@ -38,13 +38,13 @@ const comparisonRows = [
 
 export default function AjantaVsElloraSection() {
   return (
-    <section id="ajanta-vs-ellora" className="w-full bg-white py-5 sm:py-7">
+    <section id="ajanta-vs-ellora" className="w-full bg-white pt-0 pb-7 sm:pt-2 sm:pb-10">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-        <h2 className="text-[19px] sm:text-[22px] md:text-[24px] font-semibold text-[#2c2c2c] tracking-wide mb-3">
+        <h2 className="text-[16px] sm:text-[20px] md:text-[22px] font-semibold text-[#2c2c2c] tracking-wide mb-1">
           Ajanta vs Ellora: Which Is Which
         </h2>
 
-        <p className="text-[15px] sm:text-[16px] text-gray-700 leading-relaxed font-light mb-5">
+        <p className="text-gray-700 leading-relaxed text-[12px] sm:text-[13px] md:text-[14.5px] font-light text-justify mb-2 md:mb-4">
            Even though they tend to be lumped together, Ajanta and Ellora are actually 100
            km away from each other and represent two different periods in the rock cut art in India.
             While Ajanta is noted for its paintings in the interiors that overlook a peaceful river gorge,
@@ -68,7 +68,7 @@ export default function AjantaVsElloraSection() {
                 </th>
               </tr>
             </thead>
-            <tbody className="divide-y divide-gray-200 text-[14px] sm:text-[15px] text-gray-700 font-light">
+            <tbody className="divide-y divide-gray-200 text-[12.5px] sm:text-[14px] text-gray-700 font-light">
               {comparisonRows.map((row) => (
                 <tr key={row.feature} className="align-top">
                   <th

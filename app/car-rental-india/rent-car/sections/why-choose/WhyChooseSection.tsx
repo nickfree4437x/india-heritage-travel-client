@@ -35,7 +35,7 @@ export default function WhyChooseSection() {
             tracking-wide
             mb-3
           ">
-            Why Choose Us?
+            Why Choose Our Car Rental Services in India?
           </h2>
           <p className="
             text-[#5a5a5a]
@@ -45,7 +45,8 @@ export default function WhyChooseSection() {
             mx-auto
             font-light
           ">
-            Enjoy safe, comfortable, and chauffeur-driven travel experiences across India.
+            Enjoy safe, comfortable car rental in India with professional drivers, well-maintained 
+            vehicles, and flexible itineraries for your journey.
           </p>
         </div>
 

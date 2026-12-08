@@ -74,5 +74,35 @@ export const homepageSEOAudit = {
     primaryKeyword: "India heritage tour",
     keywords: [],
   },
-  
+};
+
+export const CustomizeJourneySEOAudit = {
+  primaryKeyword: "Custom India Tour Packages",
+    keywords: [
+      "Tailor-Made India Tours",
+      "Custom India Tour",
+      "Tailor-Made Itinerary",
+      "Personalized India Tour",
+      "India Tour Itinerary"
+    ],
+};
+
+export const carRentalIndia = {
+  primaryKeyword: "car rental India with driver",
+    keywords: [
+      "private car rental with driver in India",
+      "chauffeur-driven sedan",
+      "car rental services in India",
+      "car rental in India"
+    ],
+};
+
+export const contact = {
+  primaryKeyword: "contact India Heritage Travel",
+    keywords: [
+      "India travel experts",
+      "personalized India tours",
+      "cultural experiences in India",
+      "India travel team"
+    ],
 };

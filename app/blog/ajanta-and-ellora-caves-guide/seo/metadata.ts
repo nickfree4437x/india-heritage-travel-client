@@ -20,11 +20,31 @@ export const metadata: Metadata = {
   // ----- BASIC SEO -----
   title: {
     absolute:
-      "Ajanta & Ellora Caves Guide: Tickets, Timings & 2-Day Itinerary",
+      "Ajanta & Ellora Caves Guide: Tickets & 2-Day Trip",
   },
 
   description:
-    "Your Ajanta and Ellora Caves guide: which caves matter, what tickets cost, why Ajanta and Ellora close on different days, and how to see both in two days.",
+    "Plan your Ajanta and Ellora visit with ticket details, timings, cave highlights and a practical 2-day itinerary.",
+
+  keywords: [
+    // --- Existing ---
+    "Ajanta Caves",
+    "Ellora Caves",
+    "Ajanta Ellora Guide",
+    "Kailasa Temple",
+    "Ajanta Murals",
+    "UNESCO World Heritage Sites India",
+    "Ellora Architecture",
+    "Ajanta History",
+    "Aurangabad Tourism",
+    "Maharashtra Heritage Tour",
+    "Ajanta Ellora Tickets",
+    "Ajanta Ellora Travel Guide",
+    "Ajanta Cave Paintings",
+    "Ellora Jain Caves",
+    "India Heritage Travel",
+    
+  ],
 
   // ----- AUTHOR & PUBLISHER -----
   authors: [
@@ -65,17 +85,17 @@ export const metadata: Metadata = {
     siteName: "India Heritage Travel",
 
     title:
-      "Ajanta & Ellora Caves Guide: Tickets, Timings & 2-Day Itinerary",
+      "Ajanta & Ellora Caves Guide: Tickets & 2-Day Trip",
 
     description:
-      "Explore Ajanta murals, Ellora's Kailasa Temple, UNESCO heritage, tickets, travel tips, and Maharashtra's most extraordinary cave monuments.",
+      "Plan your Ajanta and Ellora visit with ticket details, timings, cave highlights and a practical 2-day itinerary.",
 
     images: [
       {
         url: "https://res.cloudinary.com/dja5yspwr/image/upload/v1783592350/pexels-roman-saienko-1867764487-36098238_kouz4s.jpg",
         width: 1200,
         height: 630,
-        alt: "Ancient Buddhist murals in Ajanta Caves, UNESCO World Heritage Site, Maharashtra India",
+        alt: "Ancient rock-cut Buddhist cave architecture at Ajanta Caves, Maharashtra, India",
       },
     ],
   },
@@ -83,9 +103,9 @@ export const metadata: Metadata = {
   // ----- TWITTER (X) -----
   twitter: {
     card: "summary_large_image",
-    title: "Ajanta & Ellora Caves Guide: Tickets, Timings & 2-Day Itinerary",
+    title: "Ajanta & Ellora Caves Guide: Tickets & 2-Day Trip",
     description:
-      "Plan the perfect Ajanta and Ellora journey with cave highlights, UNESCO heritage insights, tickets, a 2-day itinerary, and practical travel advice.",
+      "Plan your Ajanta and Ellora visit with ticket details, timings, cave highlights and a practical 2-day itinerary.",
     images: [
       "https://res.cloudinary.com/dja5yspwr/image/upload/v1783592350/pexels-roman-saienko-1867764487-36098238_kouz4s.jpg",
     ],

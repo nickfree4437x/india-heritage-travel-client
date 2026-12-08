@@ -2,13 +2,13 @@ import Link from "next/link";
 
 export default function ItinerarySection() {
   return (
-    <section id="two-day-itinerary" className="w-full bg-white py-5 sm:py-7">
+    <section id="two-day-itinerary" className="w-full bg-white pt-0 pb-7 sm:pt-2 sm:pb-10">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-        <h2 className="text-[19px] sm:text-[22px] md:text-[24px] font-semibold text-[#2c2c2c] tracking-wide mb-3">
+        <h2 className="text-[16px] sm:text-[20px] md:text-[22px] font-semibold text-[#2c2c2c] tracking-wide mb-2 md:mb-2">
           A 2 Day Itinerary (and the One to Two Day Option)
         </h2>
 
-        <p className="text-[15px] sm:text-[16px] text-gray-700 leading-relaxed font-light mb-5">
+        <p className="text-gray-700 text-[12px] sm:text-[13px] md:text-[14.5px] leading-relaxed font-light mb-4 md:mb-6">
           Allocating two full days from Chhatrapati Sambhajinagar (Aurangabad)
           lets you experience both sites at an unhurried pace. If you are still
           mapping your broader route across the country, see our guide on{" "}
@@ -29,7 +29,7 @@ export default function ItinerarySection() {
             <h3 className="text-[17px] sm:text-[18px] font-semibold text-[#2c2c2c] mb-2">
               Ellora Caves, Daulatabad Fort &amp; City Heritage
             </h3>
-            <ul className="space-y-2 text-[14px] sm:text-[15px] text-gray-700 font-light leading-relaxed list-disc list-inside">
+            <ul className="space-y-2 text-gray-700 text-[12px] sm:text-[13px] md:text-[14.5px] leading-relaxed font-light list-disc list-inside">
               <li>
                 <strong>Morning (7:30 to 11:30 AM):</strong> Drive ~30 km to Ellora.
                 Begin at the Kailasa Temple (Cave 16) in softer morning light,
@@ -55,7 +55,7 @@ export default function ItinerarySection() {
             <h3 className="text-[17px] sm:text-[18px] font-semibold text-[#2c2c2c] mb-2">
               Full Day Excursion to Ajanta Caves
             </h3>
-            <ul className="space-y-2 text-[14px] sm:text-[15px] text-gray-700 font-light leading-relaxed list-disc list-inside">
+            <ul className="space-y-2 text-gray-700 text-[12px] sm:text-[13px] md:text-[14.5px] leading-relaxed font-light list-disc list-inside">
               <li>
                 <strong>Early Departure (7:00 AM):</strong> Drive ~100 to 105 km
                 northeast (2 to 3 hours) to arrive shortly after gates open at 9:00
@@ -80,7 +80,7 @@ export default function ItinerarySection() {
           <h3 className="text-[16px] sm:text-[17px] font-semibold text-[#2c2c2c] mb-1.5">
             Can You Visit Ajanta and Ellora in One Day?
           </h3>
-          <p className="text-[14px] sm:text-[15px] text-gray-700 font-light leading-relaxed">
+          <p className="text-gray-700 text-[12px] sm:text-[13px] md:text-[14.5px] leading-relaxed font-light text-justify">
             Although technically feasible, if you begin early enough and have your own transportation,
              it is definitely not advisable. These two caves are located at a distance of about 100 kilometers 
              from each other, and it takes three to four hours to visit each of them by foot. Visiting both 

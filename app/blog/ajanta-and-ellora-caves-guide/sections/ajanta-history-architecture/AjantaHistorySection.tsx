@@ -3,21 +3,15 @@ import Link from "next/link";
 
 export default function AjantaHistorySection() {
   return (
-    <section id="ajanta-history" className="w-full bg-white py-5 sm:py-7">
+    <section id="ajanta-history" className="w-full bg-white pt-0 pb-7 sm:pt-2 sm:pb-10">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-        <h2 className="text-[19px] sm:text-[22px] md:text-[24px] font-semibold text-[#2c2c2c] tracking-wide mb-4">
+        <h2 className="text-[16px] sm:text-[20px] md:text-[22px] font-semibold text-[#2c2c2c] tracking-wide mb-2 md:mb-3">
           Ajanta Caves: History in Brief
         </h2>
 
-
-
-
-
-
-
         {/* Image */}
         <figure className="mb-5">
-          <div className="relative h-[280px] md:h-[420px] lg:h-[520px] overflow-hidden rounded-sm">
+          <div className="relative h-[280px] md:h-[420px] lg:h-[600px] overflow-hidden rounded-sm">
             <Image
               src="https://res.cloudinary.com/dja5yspwr/image/upload/v1783593923/pexels-roman-saienko-1867764487-31912390_zdwens.jpg"
               alt="Horseshoe-shaped basalt gorge of Ajanta Caves overlooking the Waghora River, Maharashtra, India"
@@ -26,16 +20,16 @@ export default function AjantaHistorySection() {
               className="object-cover"
             />
           </div>
-          <figcaption className="mt-2 text-[12px] text-gray-600 font-light leading-relaxed">
+          <figcaption className="mt-2 text-[11px] md:text-[12px] text-gray-600 font-light leading-relaxed">
             Ajanta Caves carved along the curved basalt cliff above the Waghora
             River (photograph via Pexels).
           </figcaption>
         </figure>
 
         {/* Subsections */}
-        <div className="space-y-5 text-gray-700 text-[15px] sm:text-[16px] leading-relaxed font-light">
+        <div className="space-y-5 text-gray-700 text-[12px] sm:text-[13px] md:text-[14.5px] leading-relaxed font-light">
           <div>
-            <h3 className="text-[17px] sm:text-[18px] font-semibold text-[#2c2c2c] mb-2">
+            <h3 className="text-[16px] sm:text-[18px] font-semibold text-[#2c2c2c] mb-1"> 
               The Two Building Phases
             </h3>
             <p>
@@ -66,7 +60,7 @@ export default function AjantaHistorySection() {
           </div>
 
           <div>
-            <h3 className="text-[17px] sm:text-[18px] font-semibold text-[#2c2c2c] mb-2">
+            <h3 className="text-[17px] sm:text-[18px] font-semibold text-[#2c2c2c] mb-1">
               Rediscovery in 1819
             </h3>
             <p>

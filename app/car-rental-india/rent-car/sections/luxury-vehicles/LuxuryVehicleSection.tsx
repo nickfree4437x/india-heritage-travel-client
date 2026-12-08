@@ -72,7 +72,7 @@ export default function VehicleSection() {
             tracking-wide
             mb-3
           ">
-            Premium Chauffeur-Driven Sedans
+           Premium Chauffeur-Driven Sedan Rental in India
           </h2>
           <p className="
             text-[12px] sm:text-[13px] md:text-[13.5px]
@@ -82,9 +82,9 @@ export default function VehicleSection() {
             max-w-5xl
             mx-auto
           ">
-            Experience comfortable chauffeur-driven car rental services in India with premium sedans ideal for
-            airport transfers, business travel, Rajasthan tours, Golden Triangle journeys, and long-distance 
-            road trips.
+            Book a premium sedan rental in India with a professional chauffeur for airport transfers,
+            business travel, Rajasthan tours, Golden Triangle trips, and comfortable long-distance 
+            journeys.
           </p>
         </div>
 

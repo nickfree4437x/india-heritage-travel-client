@@ -58,9 +58,9 @@ export const pageSchemaGraph = {
       "@type": "WebPage",
       "@id": WEBPAGE_ID,
       url: CANONICAL_URL,
-      name: "Ajanta & Ellora Caves Guide: Tickets, Timings & 2-Day Itinerary",
+      name: "Ajanta & Ellora Caves Guide: Tickets & 2-Day Trip",
       description:
-        "Your Ajanta and Ellora Caves guide: which caves matter, what tickets cost, why Ajanta and Ellora close on different days, and how to see both in two days.",
+        "Plan your Ajanta and Ellora visit with ticket details, timings, cave highlights and a practical 2-day itinerary.",
       inLanguage: "en-IN",
       isPartOf: {
         "@id": ORGANIZATION_ID,
@@ -81,16 +81,18 @@ export const pageSchemaGraph = {
       "@type": "BlogPosting",
       "@id": ARTICLE_ID,
       headline:
-        "Ajanta & Ellora Caves Guide: Tickets, Timings & 2-Day Itinerary",
+        "Ajanta & Ellora Caves Guide: Tickets & 2-Day Trip",
       description:
-        "Your Ajanta and Ellora Caves guide: which caves matter, what tickets cost, why Ajanta and Ellora close on different days, and how to see both in two days.",
+        "Plan your Ajanta and Ellora visit with ticket details, timings, cave highlights and a practical 2-day itinerary.",
       image: {
         "@id": PRIMARY_IMAGE_ID,
       },
       datePublished: "2026-07-09",
       dateModified: "2026-12-03",
       inLanguage: "en-IN",
-      author: BLOG_AUTHORS.isha,
+      author: {
+        "@id": BLOG_AUTHORS.isha["@id"],
+      },
       publisher: {
         "@id": ORGANIZATION_ID,
       },

@@ -41,7 +41,7 @@ export default function MoreBlogs() {
   return (
     <section
       id="related-guides"
-      className="w-full bg-white py-10 sm:py-12 border-t border-[#ddd4ca]"
+      className="w-full bg-white py-8 sm:py-10 border-t border-[#ddd4ca]"
     >
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <h2 className="text-[19px] sm:text-[22px] md:text-[24px] font-semibold text-[#2c2c2c] tracking-wide mb-6">

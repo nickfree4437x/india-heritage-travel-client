@@ -1,54 +1,38 @@
-"use client";
-
 import Image from "next/image";
 
 export default function ArchitectureSection() {
   return (
-    <section className="w-full bg-white py-2 sm:py-3">
+    <section id="ellora-architecture" className="w-full bg-white pt-5 pb-7 sm:pt-6 sm:pb-10 border-t border-gray-100">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 
-        {/* Heading */}
+        <h2 className="text-[22px] sm:text-[26px] md:text-[28px] font-bold text-[#2c2c2c] tracking-wide mb-5">
+          Ellora Architecture: From Chaityas to the Kailasa Temple
+        </h2>
 
-        <div className="mb-2 md:mb-4">
-
-          <h2 className="text-[16px] sm:text-[20px] md:text-[22px] font-semibold text-[#2c2c2c] tracking-wide">
-            Ellora Architecture: From Chaityas to the Kailasa Temple
-          </h2>
-        </div>
-
-        {/* Image */}
-
-        <div className="mb-2 md:mb-4">
+        <figure className="mb-5">
           <div className="relative h-[280px] md:h-[420px] lg:h-[560px] overflow-hidden rounded-sm">
-
             <Image
               src="https://res.cloudinary.com/dja5yspwr/image/upload/v1783596104/16_Ajanta_Caves_overview_vuouh8.jpg"
               alt="Ellora Cave 10 Vishvakarma Chaitya interior with teaching Buddha and carved vaulted ceiling"
               fill
-              sizes="100vw"
+              sizes="(max-width: 1152px) 100vw, 1152px"
               className="object-cover"
             />
           </div>
-          <p className="mt-1 md:mt-2 text-[11px] sm:text-[12px] text-gray-600 font-light leading-relaxed">
-            Image via wikipedia
-          </p>
-        </div>
+          <figcaption className="mt-2 text-[12px] text-gray-600 font-light leading-relaxed">
+            Ellora Cave 10 (Vishvakarma Chaitya) showing the vaulted nave and
+            teaching Buddha over the stupa (via Wikimedia Commons).
+          </figcaption>
+        </figure>
 
-        {/* Intro Content */}
-
-        <div className="max-w-6xl mb-6 md:mb-6">
-
-          <p className="text-gray-700 leading-relaxed text-[12px] sm:text-[13px] md:text-[14.5px] font-light text-justify">
-            Ellora's Buddhist Caves feature intricate multi level viharas and Cave 10, the Vishvakarma Chaitya Hall. 
-            Cave 10 has an impressive vaulted nave, stone railings, and a Buddha in teaching posture above the stupa.
-             The light
-             
-              from the window in the facade highlights the Buddha, producing one of the most photographed images
-              at Ellora. Cave 5 stands out because of its unusually large and well arranged interior, with stone benches 
-              running the length of the hall.
-          </p>
-
-        </div>
+        <p className="text-[16px] sm:text-[17px] text-gray-700 leading-relaxed font-normal">
+          Ellora&apos;s Buddhist caves feature intricate multi-level viharas and Cave 10,
+          the Vishvakarma Chaitya Hall. Cave 10 has an impressive vaulted nave, stone
+          railings, and a Buddha in teaching posture above the stupa. Light from the
+          horseshoe window in the facade illuminates the Buddha, producing one of the
+          most photographed interiors at Ellora. Cave 5 stands out for its unusually
+          large and well-arranged hall with stone benches running its full length.
+        </p>
 
       </div>
     </section>

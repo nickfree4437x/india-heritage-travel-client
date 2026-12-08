@@ -2,13 +2,13 @@ import Link from "next/link";
 
 export default function VisitorTipsSection() {
   return (
-    <section id="visitor-tips" className="w-full bg-white py-5 sm:py-7">
+    <section id="visitor-tips" className="w-full bg-white pt-0 pb-7 sm:pt-2 sm:pb-10">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-        <h2 className="text-[19px] sm:text-[22px] md:text-[24px] font-semibold text-[#2c2c2c] tracking-wide mb-4">
+        <h2 className="text-[16px] sm:text-[20px] md:text-[22px] font-semibold text-[#2c2c2c] tracking-wide mb-2 md:mb-2">
           Visitor Tips: Walking, Accessibility, Photography, Guides &amp; Dress
         </h2>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-5 text-[15px] sm:text-[16px] text-gray-700 leading-relaxed font-light">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-5 text-gray-700 text-[12px] sm:text-[13px] md:text-[14px] leading-relaxed font-light">
           <div className="border border-gray-200 rounded-md p-5">
             <h3 className="text-[17px] sm:text-[18px] font-semibold text-[#2c2c2c] mb-1.5">
               Walking &amp; Accessibility
@@ -22,7 +22,7 @@ export default function VisitorTipsSection() {
           </div>
 
           <div className="border border-gray-200 rounded-md p-5">
-            <h3 className="text-[17px] sm:text-[18px] font-semibold text-[#2c2c2c] mb-1.5">
+            <h3 className="text-[16px] sm:text-[18px] font-semibold text-[#2c2c2c] mb-1.5">
               Photography &amp; Lighting
             </h3>
             <p>
@@ -34,7 +34,7 @@ export default function VisitorTipsSection() {
           </div>
 
           <div className="border border-gray-200 rounded-md p-5">
-            <h3 className="text-[17px] sm:text-[18px] font-semibold text-[#2c2c2c] mb-1.5">
+            <h3 className="text-[16px] sm:text-[18px] font-semibold text-[#2c2c2c] mb-1.5">
               Hiring a Local Guide
             </h3>
             <p>
@@ -46,15 +46,13 @@ export default function VisitorTipsSection() {
           </div>
 
           <div className="border border-gray-200 rounded-md p-5">
-            <h3 className="text-[17px] sm:text-[18px] font-semibold text-[#2c2c2c] mb-1.5">
+            <h3 className="text-[16px] sm:text-[18px] font-semibold text-[#2c2c2c] mb-1.5">
               What to Wear &amp; Bring
             </h3>
             <p>
-              Choose clothes which are breathable and comfortable. Wear sunscreen and comfortable walking shoes.
-               Take along drinking water and some loose cash. If you plan to visit active temples such as the one 
-               at Grishneshwar, make sure that you follow the etiquette of a temple.
-              
-              {" "}
+              Choose breathable, comfortable clothes and sturdy walking shoes. Carry sunscreen, water,
+              and some loose cash. If you plan to visit active temples such as Grishneshwar, follow
+              temple etiquette on footwear and dress; see our guide on{" "}
               <Link
                 href="https://indiaheritagetravel.com/blog/cultural-etiquette-for-women-travellers-india"
                 className="hover:underline font-normal text-[#7C5C38]"

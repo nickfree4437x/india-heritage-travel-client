@@ -2,13 +2,13 @@ import Link from "next/link";
 
 export default function TicketInformationSection() {
   return (
-    <section id="tickets-timings" className="w-full bg-white py-5 sm:py-7">
+    <section id="tickets-timings" className="w-full bg-white pt-0 pb-7 sm:pt-0 sm:pb-10">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-        <h2 className="text-[19px] sm:text-[22px] md:text-[24px] tracking-wide font-semibold text-[#2c2c2c] mb-3">
+        <h2 className="text-[16px] sm:text-[20px] md:text-[22px] font-semibold text-[#2c2c2c] tracking-wide mb-2 md:mb-2">
           Tickets, Timings and Closed Days
         </h2>
 
-        <p className="text-[15px] sm:text-[16px] text-gray-700 leading-relaxed font-light mb-5">
+        <p className="text-gray-700 text-[12px] sm:text-[13px] md:text-[14.5px] leading-relaxed font-light mb-4 md:mb-6">
           Both sites are managed by the Archaeological Survey of India (ASI).
           You can check official booking routes and Aurangabad Circle contact
           details on{" "}
@@ -42,7 +42,7 @@ export default function TicketInformationSection() {
           <p className="text-[15px] sm:text-[16px] font-semibold text-[#8B3E1F] mb-1">
             Avoid the Closure Day Trap
           </p>
-          <p className="text-[14px] sm:text-[15px] text-gray-700 font-light leading-relaxed">
+          <p className="text-gray-700 text-[12px] sm:text-[13px] md:text-[14.5px] leading-relaxed font-light">
             Ajanta Caves are <strong>closed on Mondays</strong> and Ellora
             Caves are <strong>closed on Tuesdays</strong>. If your trip spans
             Monday and Tuesday, visit <strong>Ellora on Monday</strong> and{" "}
@@ -67,7 +67,7 @@ export default function TicketInformationSection() {
                 </th>
               </tr>
             </thead>
-            <tbody className="divide-y divide-gray-200 text-[14px] sm:text-[15px] text-gray-700 font-light">
+            <tbody className="divide-y divide-gray-200 text-[12px] sm:text-[13px] md:text-[14px] text-gray-700 font-light">
               <tr className="align-top">
                 <th scope="row" className="p-3.5 font-semibold text-[#2c2c2c]">
                   Opening Hours

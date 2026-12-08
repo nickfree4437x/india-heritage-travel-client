@@ -11,7 +11,7 @@ const tocItems = [
   { href: "#how-to-get-there", label: "How to Get to Ajanta and Ellora" },
   { href: "#two-day-itinerary", label: "A 2 Day Itinerary (and the One Day Option)" },
   { href: "#best-time", label: "Best Time to Visit" },
-  { href: "#visitor-tips", label: "Visitor Tips: Accessibility, Photography & Guides" },
+  { href: "#visitor-tips", label: "Visitor Tips: Accessibility & Photography" },
   { href: "#nearby-attractions", label: "Nearby Attractions" },
   { href: "#where-to-stay-eat", label: "Where to Stay and Eat" },
   { href: "#heritage-specialist", label: "Plan It with a Heritage Specialist" },
@@ -21,11 +21,11 @@ const tocItems = [
 
 export default function IntroSection() {
   return (
-    <section className="w-full bg-white py-4 sm:py-6">
+    <section className="w-full bg-white pb-4 sm:pb-6">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Answer-First Intro */}
         <div className="space-y-4 text-gray-700 text-left">
-          <p className="leading-relaxed text-[15px] sm:text-[16px] font-light">
+          <p className="text-gray-700 leading-relaxed text-[12px] sm:text-[13px] md:text-[14.5px] font-light text-justify mb-2 md:mb-2">
             Ajanta and Ellora Caves are two {" "}
             <Link
               href="https://indiaheritagetravel.com/blog/unesco-world-heritage-sites-in-india"
@@ -64,10 +64,10 @@ export default function IntroSection() {
 
         {/* At a Glance Box */}
         <div className="mt-6 rounded-md border border-[#e3dbd0] bg-[#faf8f5] p-5 sm:p-6">
-          <h2 className="text-[17px] sm:text-[19px] font-semibold text-[#2c2c2c] mb-3">
+          <h2 className="text-[16px] sm:text-[20px] font-semibold text-[#2c2c2c] mb-2 md:mb-3">
             Ajanta &amp; Ellora at a Glance
           </h2>
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 text-[14px] sm:text-[15px] text-gray-700">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 text-[12px] sm:text-[13px] md:text-[14px] font-light text-gray-700">
             <div>
               <p className="font-semibold text-[#2c2c2c]">Distances from Base</p>
               <p className="font-light mt-0.5">
@@ -97,7 +97,7 @@ export default function IntroSection() {
               </p>
             </div>
           </div>
-          <p className="mt-4 pt-3 border-t border-[#e3dbd0] text-[13px] sm:text-[14px] text-gray-600 font-light">
+          <p className="mt-4 pt-3 border-t border-[#e3dbd0] text-[12.5px] sm:text-[14px] text-gray-600 font-light">
             Visitor context: Foreign visits to Ajanta rose from 7,214 in
             2022 to 23 to 13,372 in 2024 to 25, according to ASI figures reported by{" "}
             <Link
@@ -117,15 +117,15 @@ export default function IntroSection() {
           aria-label="Table of contents"
           className="mt-6 rounded-md border border-gray-200 bg-white p-5 sm:p-6"
         >
-          <p className="text-[15px] sm:text-[16px] font-semibold text-[#2c2c2c] mb-3">
+          <p className="text-[15px] sm:text-[16px] font-semibold text-[#2c2c2c] mb-2 md:mb-3">
             In This Guide
           </p>
-          <ol className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-6 gap-y-2 text-[14px] text-gray-700 list-decimal list-inside">
+          <ol className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-6 gap-y-2 text-[12px] sm:text-[13px] md:text-[14px] text-gray-700 list-decimal list-inside">
             {tocItems.map((item) => (
               <li key={item.href}>
                 <a
                   href={item.href}
-                  className="hover:underline text-[#7C5C38] font-normal"
+                  className="hover:underline text-[#7C5C38] font-light"
                 >
                   {item.label}
                 </a>
@@ -136,7 +136,7 @@ export default function IntroSection() {
 
         {/* Image */}
         <figure className="mt-6">
-          <div className="relative h-[280px] md:h-[420px] lg:h-[520px] overflow-hidden rounded-sm">
+          <div className="relative h-[280px] md:h-[420px] lg:h-[600px] overflow-hidden rounded-sm">
             <Image
               src="https://res.cloudinary.com/dja5yspwr/image/upload/v1783593610/Ajanta__63_krdk25.jpg"
               alt="Rock-cut Buddhist cave facade and pillared gallery at Ajanta Caves, Maharashtra"
@@ -145,9 +145,9 @@ export default function IntroSection() {
               className="object-cover"
             />
           </div>
-          <figcaption className="mt-2 text-[12px] text-gray-600 font-light leading-relaxed">
+          <figcaption className="mt-2 text-[11px] md:text-[12px] text-gray-600 font-light leading-relaxed">
             Carved basalt colonnade at the Ajanta Caves (archive photograph via
-            Wikimedia Commons).
+            Wikipedia Commons).
           </figcaption>
         </figure>
       </div>

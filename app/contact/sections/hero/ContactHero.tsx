@@ -56,7 +56,7 @@ export default function ContactHero() {
             animate-[fadeUp_1.2s_ease-out_0.3s_forwards]
           "
         >
-          Get in Touch with India Heritage Travel
+          Contact India Heritage Travel
         </h1>
 
         <p
@@ -72,8 +72,8 @@ export default function ContactHero() {
             [text-shadow:0_1px_8px_rgba(0,0,0,0.35)]
           "
         >
-          Speak with our travel experts to plan customized India tours,
-          cultural journeys, festival experiences, and private itineraries.
+          Connect with our India travel experts to plan personalized India tours, cultural 
+          experiences, and private journeys tailored to your interests.
         </p>
       </div>
     </section>

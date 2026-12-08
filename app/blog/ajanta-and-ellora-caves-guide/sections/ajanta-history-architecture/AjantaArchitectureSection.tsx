@@ -55,15 +55,15 @@ const caveGroups = [
 
 export default function AjantaArchitectureSection() {
   return (
-    <section id="ajanta-must-see" className="w-full bg-white py-5 sm:py-7">
+    <section id="ajanta-must-see" className="w-full bg-white pt-0 pb-7 sm:pt-1 sm:pb-10">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-        <h2 className="text-[19px] sm:text-[22px] md:text-[24px] font-semibold text-[#2c2c2c] tracking-wide mb-4">
+        <h2 className="text-[16px] sm:text-[20px] md:text-[22px] font-semibold text-[#2c2c2c] tracking-wide mb-2 md:mb-3">
           Ajanta&apos;s Must See Caves
         </h2>
 
         {/* Image */}
         <figure className="mb-5">
-          <div className="relative h-[280px] md:h-[420px] lg:h-[520px] overflow-hidden rounded-sm bg-[#faf8f5]">
+          <div className="relative h-[280px] md:h-[420px] lg:h-[600px] overflow-hidden rounded-sm bg-[#faf8f5]">
             <Image
               src="https://res.cloudinary.com/dja5yspwr/image/upload/v1783594232/Ajanta_Cave_6_plan_k9awyi.jpg"
               alt="Architectural floor plan of Cave 6 monastery (vihara) at Ajanta Caves showing central hall and cells"
@@ -72,14 +72,14 @@ export default function AjantaArchitectureSection() {
               className="object-cover"
             />
           </div>
-          <figcaption className="mt-2 text-[12px] text-gray-600 font-light leading-relaxed">
+          <figcaption className="mt-2 text-[11px] md:text-[12px] text-gray-600 font-light leading-relaxed">
             Measured floor plan of Ajanta Cave 6, showing the pillared central
-            vihara hall and surrounding monastic cells (via Wikimedia Commons).
+            vihara hall and surrounding monastic cells (via Wikipedia Commons).
           </figcaption>
         </figure>
 
         {/* Structural overview */}
-        <p className="text-[15px] sm:text-[16px] text-gray-700 leading-relaxed font-light mb-6">
+        <p className="text-gray-700 text-[12px] sm:text-[13px] md:text-[14.5px] leading-relaxed font-light mb-4 md:mb-6">
           Ajanta&apos;s 30 caves at Ajanta are named serially from east to
          west along the horseshoe cliff and not in chronological order.
          They are categorized into two types of architecture <em> chaitya grihas </em>  (apex ended worship chambers with a stupa), and <em>viharas</em> (monastery
@@ -91,7 +91,7 @@ export default function AjantaArchitectureSection() {
         <div className="space-y-6">
           {caveGroups.map((group) => (
             <div key={group.heading}>
-              <h3 className="text-[17px] sm:text-[19px] font-semibold text-[#2c2c2c] mb-3">
+              <h3 className="text-[16px] sm:text-[18px] font-semibold text-[#2c2c2c] mb-3">
                 {group.heading}
               </h3>
 
@@ -104,7 +104,7 @@ export default function AjantaArchitectureSection() {
                     <h4 className="text-[15px] sm:text-[16px] font-semibold text-[#2c2c2c] mb-1.5">
                       {item.title}
                     </h4>
-                    <p className="text-[14px] sm:text-[15px] text-gray-700 leading-relaxed font-light">
+                    <p className="text-[12px] sm:text-[13px] md:text-[14px] text-gray-700 leading-relaxed font-light">
                       {item.description}
                     </p>
                   </div>

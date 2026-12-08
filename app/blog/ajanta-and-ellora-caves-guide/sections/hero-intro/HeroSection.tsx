@@ -19,7 +19,7 @@ export default function HeroSection() {
       <div className="relative h-[68vh] sm:h-[78vh] lg:h-[88vh] w-full overflow-hidden">
         <Image
           src="https://res.cloudinary.com/dja5yspwr/image/upload/v1783592350/pexels-roman-saienko-1867764487-36098238_kouz4s.jpg"
-          alt="Ancient rock-cut Buddhist cave architecture at Ajanta Caves, UNESCO World Heritage Site, Maharashtra, India"
+          alt="Ancient rock-cut Buddhist cave architecture at Ajanta Caves in Maharashtra, India"
           fill
           priority
           sizes="100vw"
@@ -35,16 +35,16 @@ export default function HeroSection() {
 
       {/* Content */}
       <div className="max-w-6xl mx-auto px-5 sm:px-6 lg:px-10">
-        <div className="py-6 sm:py-8 text-center">
+        <div className="py-8 sm:py-10 text-center">
           {/* Title */}
           <h1
             className="
-              text-[22px] sm:text-[26px] md:text-[32px]
-              leading-tight tracking-wide
-              text-[#2c2c2c]
-              font-semibold
-              max-w-4xl
-              mx-auto
+            text-[18px] sm:text-[22px] md:text-[26px]
+            tracking-wide
+            text-[#2c2c2c]
+            font-semibold
+            max-w-3xl
+            mx-auto
             "
           >
             Ajanta &amp; Ellora Caves Guide: How to Visit Both (Tickets, Timings
@@ -54,12 +54,12 @@ export default function HeroSection() {
           {/* Description */}
           <p
             className="
-              mt-3
-              text-[#5f5f5f]
-              text-[14px] sm:text-[15px] leading-relaxed
-              max-w-3xl
-              mx-auto
-              font-light
+              mt-2
+            text-[#5f5f5f]
+            text-[12px] leading-5
+            sm:text-[13.5px]
+            max-w-4xl font-light
+            mx-auto
             "
           >
             Two UNESCO World Heritage Sites in Maharashtra Ajanta&apos;s painted
@@ -68,12 +68,12 @@ export default function HeroSection() {
           </p>
 
           {/* Divider Line */}
-          <div className="w-full h-[1px] bg-[#1f1f1f] mt-5 sm:mt-6" />
+          <div className="w-full h-[1px] bg-[#1f1f1f] mt-4 sm:mt-6" />
 
           {/* Meta Info */}
           <div
             className="
-              mt-4
+              mt-2
               flex flex-col gap-4
               sm:flex-row sm:items-center sm:justify-between
             "
@@ -92,7 +92,7 @@ export default function HeroSection() {
                 09 July 2026
               </time>
 
-              <span className="text-[13px] font-normal text-[#7C5C38]">
+              <span className="text-[13px] md:text-[14px] font-light text-[#7C5C38]">
                 Last reviewed:{" "}
                 <time dateTime="2026-12-03">3 December 2026</time>
               </span>

@@ -31,7 +31,7 @@ export default function Hero() {
           opacity-0 translate-y-10
           animate-[fadeUp_1.2s_ease-out_0.3s_forwards]
         ">
-          Customize Your India Tour With A Tailor-Made Itinerary
+          Custom India Tour Packages Plan Your Tailor-Made Journey
         </h1>
       </div>
     </section>

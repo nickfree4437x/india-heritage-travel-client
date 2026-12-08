@@ -2,15 +2,15 @@ import Link from "next/link";
 
 export default function HowToGetThereSection() {
   return (
-    <section id="how-to-get-there" className="w-full bg-white py-5 sm:py-7">
+    <section id="how-to-get-there" className="w-full bg-white pt-0 pb-7 sm:pt-2 sm:pb-10">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-        <h2 className="text-[19px] sm:text-[22px] md:text-[24px] font-semibold text-[#2c2c2c] tracking-wide mb-4">
+        <h2 className="text-[16px] sm:text-[20px] md:text-[22px] font-semibold text-[#2c2c2c] tracking-wide mb-2 md:mb-3">
           How to Get to Ajanta and Ellora
         </h2>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-5 text-[15px] sm:text-[16px] text-gray-700 leading-relaxed font-light">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-5 text-[12px] sm:text-[13px] md:text-[14px]  text-gray-700 leading-relaxed font-light">
           <div className="border border-gray-200 rounded-md p-5">
-            <h3 className="text-[17px] sm:text-[18px] font-semibold text-[#2c2c2c] mb-2">
+            <h3 className="text-[17px] sm:text-[18px] font-semibold text-[#2c2c2c] mb-1">
               From Chhatrapati Sambhajinagar (Aurangabad)
             </h3>
             <p>
@@ -23,7 +23,7 @@ export default function HowToGetThereSection() {
           </div>
 
           <div className="border border-gray-200 rounded-md p-5">
-            <h3 className="text-[17px] sm:text-[18px] font-semibold text-[#2c2c2c] mb-2">
+            <h3 className="text-[17px] sm:text-[18px] font-semibold text-[#2c2c2c] mb-1">
               From Mumbai
             </h3>
             <p>
@@ -35,7 +35,7 @@ export default function HowToGetThereSection() {
           </div>
 
           <div className="border border-gray-200 rounded-md p-5">
-            <h3 className="text-[17px] sm:text-[18px] font-semibold text-[#2c2c2c] mb-2">
+            <h3 className="text-[17px] sm:text-[18px] font-semibold text-[#2c2c2c] mb-1">
               From Pune
             </h3>
             <p>
@@ -48,7 +48,7 @@ export default function HowToGetThereSection() {
           </div>
 
           <div className="border border-gray-200 rounded-md p-5">
-            <h3 className="text-[17px] sm:text-[18px] font-semibold text-[#2c2c2c] mb-2">
+            <h3 className="text-[17px] sm:text-[18px] font-semibold text-[#2c2c2c] mb-1">
               Airport and Railway Naming
             </h3>
             <p>

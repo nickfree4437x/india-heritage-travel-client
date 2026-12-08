@@ -48,7 +48,7 @@ export default function VehicleSection() {
             tracking-wide
             mb-3
           ">
-            Premium Family & Group Vehicles
+            Premium SUV & MUV Rental in India
           </h2>
           <p className="
             text-[12px] sm:text-[13px] md:text-[13.5px]
@@ -58,8 +58,8 @@ export default function VehicleSection() {
             max-w-5xl
             mx-auto
           ">
-            Enjoy comfortable chauffeur-driven SUVs and MUVs for family vacations, group tours, Rajasthan 
-            road trips, Golden Triangle journeys, and intercity travel across India.
+            Book a comfortable SUV or MUV rental in India with a professional driver for family 
+            holidays, Rajasthan tours, Golden Triangle trips, and long-distance journeys.
           </p>
         </div>
 

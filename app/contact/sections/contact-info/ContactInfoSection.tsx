@@ -13,14 +13,13 @@ export default function ContactInfoSection() {
 
             <div className="max-w-[620px] space-y-8">
               <h2 className="text-[16px] sm:text-[20px] md:text-[22px] text-center font-semibold text-[#2d2d2d] leading-tight">
-                Let’s connect with us
+               Contact Our India Travel Team
               </h2>
 
               {/* TEXT */}
               <p className="text-gray-700 leading-relaxed text-[12px] sm:text-[13px] md:text-[14px] font-[300] text-justify">
-                Be our guest! Let us know about your dream or need.
-                We’ll transform it into a memorable and luxurious travel
-                experience crafted specially for you.
+                Get in touch with our India travel team to discuss your travel plans, personalized 
+                itineraries, and memorable experiences across India.
               </p>
 
               {/* CONTACT CARDS */}

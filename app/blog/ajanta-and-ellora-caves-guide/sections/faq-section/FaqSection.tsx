@@ -9,15 +9,15 @@ export default function FAQSection() {
   const [openIndex, setOpenIndex] = useState<number | null>(0);
 
   return (
-    <section id="faq" className="w-full bg-white py-5 sm:py-7">
+    <section id="faq" className="w-full bg-white pt-0 pb-7 sm:pt-2 sm:pb-10">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header */}
-        <div className="mb-4">
-          <h2 className="text-[19px] sm:text-[22px] md:text-[24px] tracking-wide font-semibold text-[#2c2c2c]">
+        <div className="mb-5">
+          <h2 className="text-[16px] sm:text-[20px] md:text-[22px] font-semibold text-[#2c2c2c] tracking-wide mb-2 md:mb-2">
             Ajanta &amp; Ellora Caves FAQ
           </h2>
 
-          <p className="mt-1.5 text-[15px] sm:text-[16px] text-gray-600 leading-relaxed font-light">
+          <p className="mt-1 text-[12px] sm:text-[13px] md:text-[14.5px] text-gray-600 leading-relaxed font-light">
             Quick answers for planning a visit to Maharashtra&apos;s two
             UNESCO listed rock cut cave complexes.
           </p>
@@ -61,7 +61,7 @@ export default function FAQSection() {
                 >
                   <div className="overflow-hidden">
                     <div className="px-4 sm:px-5 pb-5 pt-4 border-t border-[#ece7de] bg-white">
-                      <p className="text-[15px] sm:text-[16px] text-gray-700 leading-relaxed font-light">
+                      <p className=" text-[12px] sm:text-[13px] md:text-[14.5px] text-gray-700 leading-relaxed font-light">
                         {faq.answer}
                       </p>
                     </div>
