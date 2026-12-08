@@ -1,27 +1,44 @@
 
-name: IHT VPS Deployment
+name: India Heritage Travel VPS Deploy
 
 on:
   push:
-    branches: [main]
+    branches:
+      - main
   workflow_dispatch:
+
+concurrency:
+  group: iht-production-deploy
+  cancel-in-progress: false
+
+permissions:
+  contents: read
 
 jobs:
   deploy:
+    name: Deploy to VPS
     runs-on: ubuntu-latest
+    timeout-minutes: 30
+
     steps:
       - name: Configure SSH
+        env:
+          SSH_PRIVATE_KEY: ${{ secrets.IHT_VPS_SSH_KEY }}
+          SSH_KNOWN_HOSTS: ${{ secrets.IHT_VPS_KNOWN_HOSTS }}
         run: |
           mkdir -p ~/.ssh
           chmod 700 ~/.ssh
-          printf '%s\n' "${{ secrets.IHT_VPS_SSH_KEY }}" > ~/.ssh/iht_deploy
-          chmod 600 ~/.ssh/iht_deploy
-          printf '%s\n' "${{ secrets.IHT_VPS_KNOWN_HOSTS }}" > ~/.ssh/known_hosts
-          chmod 600 ~/.ssh/known_hosts
+          printf '%s\n' "$SSH_PRIVATE_KEY" > ~/.ssh/iht_deploy
+          printf '%s\n' "$SSH_KNOWN_HOSTS" > ~/.ssh/known_hosts
+          chmod 600 ~/.ssh/iht_deploy ~/.ssh/known_hosts
 
-      - name: Deploy
+      - name: Deploy on VPS
+        env:
+          VPS_HOST: ${{ secrets.IHT_VPS_HOST }}
         run: |
           ssh -i ~/.ssh/iht_deploy \
             -o IdentitiesOnly=yes \
-            deploy@${{ secrets.IHT_VPS_HOST }} \
+            -o StrictHostKeyChecking=yes \
+            -o BatchMode=yes \
+            "deploy@$VPS_HOST" \
             'sudo -n /usr/local/sbin/deploy-iht'
