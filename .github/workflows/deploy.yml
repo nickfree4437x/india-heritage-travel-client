@@ -1,1 +1,30 @@
 
+name: IHT VPS Deployment
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Setup SSH
+        run: |
+          mkdir -p ~/.ssh
+          chmod 700 ~/.ssh
+          printf '%s\n' "${{ secrets.IHT_VPS_SSH_KEY }}" > ~/.ssh/iht_deploy
+          chmod 600 ~/.ssh/iht_deploy
+          printf '%s\n' "${{ secrets.IHT_VPS_KNOWN_HOSTS }}" > ~/.ssh/known_hosts
+          chmod 600 ~/.ssh/known_hosts
+
+      - name: Trigger VPS deployment
+        run: |
+          ssh -i ~/.ssh/iht_deploy \
+            -o IdentitiesOnly=yes \
+            deploy@${{ secrets.IHT_VPS_HOST }} \
+            'sudo -n /usr/local/sbin/deploy-iht'
+
