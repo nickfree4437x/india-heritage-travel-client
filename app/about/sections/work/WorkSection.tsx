@@ -20,21 +20,19 @@ export default function WorkSection() {
         <div className="max-w-4xl mx-auto">
           <div className="space-y-2 md:space-y-3 text-gray-700 leading-relaxed text-[12px] sm:text-[13px] md:text-[14.5px] font-light text-justify">
             <p>
-              Our team comprises individuals who were born in India and are well-versed in the intricacies 
-              of history, art, architecture, philosophy, religion, and gastronomy, bringing their unique 
-              backgrounds to enrich your trip and turn it into a truly personal adventure.
+              Our India-based team brings knowledge of history, art, architecture, philosophy, 
+              religion, and gastronomy to create personalized travel experiences that connect 
+              you with India's culture and heritage.
             </p>
             <p>
-              We specialize in a variety of travel experiences, including trips for Friends & Family, Solo 
-              female travellers, and those seeking an educational adventure, corporate getaways, Tailor-Made 
-              Journeys. Additionally, we offer the convenience of renting a car with a personal driver, ensuring 
-              safe and worry-free travel throughout India.
+              We curate travel experiences for families, solo female travellers, educational groups, 
+              and corporate getaways. We also create tailor-made journeys and offer chauffeur-driven 
+              car rentals for comfortable travel across India.
             </p>
             <p>
-              Our team is a harmonious blend of multilingual tour guides, art historians, skilled drivers, and western 
-              travel cultural curators. From the moment you contact us, our friendly, respectful, and supportive staff 
-              is at your service, ensuring your every need is met. Hospitality and open heartedness define our 
-              approach.
+              Our team brings together multilingual tour guides, art historians, skilled drivers, 
+              and cultural curators. From your first enquiry, our friendly and supportive team 
+              helps you plan a thoughtful, comfortable, and enriching journey across India.
             </p>
             <p>
               supportive staff is at your service, ensuring your every need is met. Hospitality and open 

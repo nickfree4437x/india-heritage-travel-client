@@ -52,8 +52,8 @@ export default function FAQHero() {
           font-light
           leading-relaxed
         ">
-          Find helpful answers to common questions about planning your trip
-          to India.
+         Find answers to frequently asked questions about India tours,
+         bookings, travel safety, itineraries and planning your trip to India.
         </p>
       </div>
     </section>

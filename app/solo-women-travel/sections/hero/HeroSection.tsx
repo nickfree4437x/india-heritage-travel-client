@@ -40,13 +40,10 @@ export default function Hero() {
               animate-[fadeUp_1.2s_ease-out_0.3s_forwards]
             ">
               <span className="block">
-                Traveling Solo Through India as a Woman
+                Solo Female Travel in India
               </span>
               <span className="block">
-                feels very different…
-              </span>
-              <span className="block">
-                When You Know Someone Has Your Back..
+                with Personalized Tours for Women
               </span>
             </h1>
 
@@ -55,15 +52,16 @@ export default function Hero() {
               max-w-[520px]
               text-left
               text-[11.5px] sm:text-[12.5px] md:text-[13px]
-              leading-[1.9]
+              leading-[1.5]
               tracking-[0.03em]
               text-white/82
               font-light
               opacity-0 translate-y-8
               animate-[fadeUp_1.2s_ease-out_0.6s_forwards]
             ">
-              Safe, personalized journeys for solo women travelers who want to experience the real India with 
-              confidence, trusted local support, private transportation, and carefully curated experiences.
+              Discover personalized India tours for solo women travelers, with trusted local support, 
+              private transportation, and authentic cultural experiences to explore India with 
+              confidence.
             </p>
           </div>
         </div>

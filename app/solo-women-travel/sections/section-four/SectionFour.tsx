@@ -75,7 +75,7 @@ export default function WomenSeeSection() {
             </p>
 
             <h2 className="mb-8 text-[18px] font-[450] leading-[1.4] text-gray-800 md:text-[22px]">
-              There's another side of India I want you to experience
+              Discover the Cultural Experiences of India as a Solo Woman Traveller
             </h2>
 
             <div className="space-y-3 text-[13px] font-[300] leading-[1.7] text-gray-600 md:text-[14px]">

@@ -56,7 +56,7 @@ export default function HowItWorksSection() {
           tracking-wide
           mb-4 md:mb-14
         ">
-          So… how does it all actually work ?
+          How We Plan Personalized India Tours for Solo Women
         </h2>
 
         {/* Timeline Steps - Desktop */}

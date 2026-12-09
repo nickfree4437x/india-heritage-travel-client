@@ -17,16 +17,6 @@ export const metadata: Metadata = {
   description:
     "Contact India Heritage Travel to plan personalized India tours, private journeys and cultural experiences with our travel team.",
 
-  keywords: [
-    "Contact India Heritage Travel",
-    "India Heritage Travel Contact",
-    "India Tour Operator Contact",
-    "India Travel Experts",
-    "Custom India Tours",
-    "Private India Tours",
-    "India Tour Planning",
-  ],
-
   alternates: {
     canonical: "/contact",
   },

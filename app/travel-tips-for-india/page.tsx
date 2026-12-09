@@ -16,17 +16,6 @@ export const metadata: Metadata = {
   description:
     "Plan your India trip with practical tips on safety, culture, transport, food, packing and local customs for a smoother journey.",
 
-  keywords: [
-    "India Travel Tips",
-    "Travel Tips for India",
-    "India Travel Guide",
-    "First Time Visiting India",
-    "India Travel Safety",
-    "India Travel Planning",
-    "India Cultural Tips",
-    "India Packing Tips",
-  ],
-
   alternates: {
     canonical: "/travel-tips-for-india",
   },

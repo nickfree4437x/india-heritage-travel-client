@@ -21,17 +21,6 @@ export const metadata: Metadata = {
   description:
     "Book a car rental in India with a professional driver for Rajasthan tours, Golden Triangle trips, airport transfers and comfortable private journeys.",
 
-  keywords: [
-    "Car Rental India",
-    "Car Rental India With Driver",
-    "Private Car Hire India",
-    "Chauffeur Service India",
-    "Private Driver India",
-    "Rajasthan Car Rental",
-    "Golden Triangle Car Rental",
-    "Luxury Car Rental India",
-  ],
-
   alternates: {
     canonical: "/car-rental-india",
   },

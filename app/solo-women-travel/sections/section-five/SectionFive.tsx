@@ -117,7 +117,7 @@ export default function WomensCircleSection() {
                   font-[500]
                 "
               >
-                A private circle for women travelers
+                A Private Travel Community for Women Exploring India
               </h3>
             </div>
 

@@ -17,17 +17,6 @@ export const metadata: Metadata = {
   description:
     "Discover India Heritage Travel, our team, and our passion for creating personalized heritage tours and cultural journeys across India.",
 
-  keywords: [
-    "About India Heritage Travel",
-    "India Heritage Travel",
-    "India Travel Experts",
-    "India Tour Specialists",
-    "Heritage Travel India",
-    "Cultural Tours India",
-    "Personalized India Tours",
-    "Custom India Tours",
-  ],
-
   alternates: {
     canonical: "/about",
   },

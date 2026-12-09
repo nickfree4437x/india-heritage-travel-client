@@ -106,3 +106,72 @@ export const contact = {
       "India travel team"
     ],
 };
+
+export const about = {
+  primaryKeyword: "About India Heritage Travel",
+    keywords: [
+      "personalized heritage tours",
+      "authentic cultural journeys across India",
+      "tailor-made journeys",
+      "personalized travel experiences",
+      "India's culture and heritage",
+    ],
+};
+
+export const solofemaletravel = {
+  primaryKeyword: "Solo Women Travel India",
+    keywords: [
+      "India Tours for Solo Women",
+      "Personalized Tours for Women",
+      "Personalized India Tours",
+      "Solo Women Travellers",
+      "India Travel Tips",
+      "Travel Community for Women",
+      "Planning a Solo Woman Trip to India"
+    ],
+};
+
+export const faq = {
+  primaryKeyword: "India Travel FAQs",
+};
+
+export const travelTips = {
+  primaryKeyword: "India Travel Tips",
+    keywords: [
+      "India Travel Tips",
+      "Travel Tips for India",
+      "Prepare for Your Trip to India",
+      "Travel Safety in India",
+      "Solo Women Travel in India",
+      "Indian Travel Tips",
+    ],
+};
+
+export const visarules = {
+  primaryKeyword: "India Visa Requirements",
+    keywords: [
+      "India Visa Requirements",
+      "India Visa Rules and Requirements",
+      "India Visa and Entry Permits",
+      "India Tourist Visa Types and Validity",
+      "How to Apply for an India Visa",
+      "Protected and Restricted Area Permits",
+      "Regions Requiring Special Permits",
+      "Visa Requirements for Travelers to India",
+      "India Tourist Visa Validity",
+      "India Multiple Entry Visa",
+      "India Passport Validity Requirements",
+      "India Visa Application Process",
+      "India Visa Application Documents",
+      "India Visa Processing Time",
+      "India Visa Fees",
+      "Special Permits for Northeast India",
+      "Sikkim Travel Permit",
+      "North Sikkim Inner Line Permit",
+      "Andaman and Nicobar Islands Permits",
+      "Lakshadweep Entry Permit",
+    ],
+};
+
+
+

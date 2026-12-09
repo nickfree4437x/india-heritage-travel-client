@@ -16,17 +16,6 @@ export const metadata: Metadata = {
   description:
     "Plan custom India tour packages with private itineraries, cultural experiences and personalized journeys tailored to your travel interests.",
 
-  keywords: [
-    "Custom India Tours",
-    "Custom India Tour Packages",
-    "Tailor-Made India Tours",
-    "Private India Tours",
-    "Customized India Tours",
-    "Personalized India Travel",
-    "India Custom Itinerary",
-    "Custom Rajasthan Tours",
-  ],
-
   alternates: {
     canonical: "/customize-your-journey",
   },

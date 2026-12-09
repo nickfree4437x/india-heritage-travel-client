@@ -16,17 +16,6 @@ export const metadata: Metadata = {
   description:
     "Find answers to common questions about India tours, bookings, travel safety and trip planning with India Heritage Travel.",
 
-  keywords: [
-    "India Travel FAQs",
-    "India Tour FAQs",
-    "India Travel Questions",
-    "India Tour Planning",
-    "India Tour Booking",
-    "India Travel Safety",
-    "Custom India Tours",
-    "Solo Women Travel India",
-  ],
-
   alternates: {
     canonical: "/faq",
   },

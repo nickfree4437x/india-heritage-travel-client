@@ -8,17 +8,6 @@ export const metadata: Metadata = {
   description:
     "Explore India visa requirements, tourist visa options, e-Visas, passport rules and entry permits before planning your trip.",
 
-  keywords: [
-    "India Visa Requirements",
-    "India Tourist Visa",
-    "India e-Visa",
-    "India Entry Requirements",
-    "India Visa Guide",
-    "India Travel Documents",
-    "India Visa for Tourists",
-    "India Protected Area Permit",
-  ],
-
   alternates: {
     canonical: "/visa-rules-for-india",
   },

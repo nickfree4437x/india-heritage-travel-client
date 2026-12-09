@@ -51,7 +51,7 @@ export default function Hero() {
             animate-[fadeUp_1.2s_ease-out_0.3s_forwards]
           "
         >
-          The Story Behind India Heritage Travel
+         About India Heritage Travel
         </h1>
 
         <p
@@ -59,13 +59,13 @@ export default function Hero() {
             max-w-xl
             text-[12px]
             sm:text-[13px]
-            md:text-[14.5px]
+            md:text-[14px]
             font-light
             leading-relaxed
           "
         >
-          Driven by a passion for authentic travel, we create journeys that
-          reveal the true spirit of India.
+          Discover India Heritage Travel, where we create personalized heritage tours 
+          and authentic cultural journeys across India.
         </p>
       </div>
     </section>

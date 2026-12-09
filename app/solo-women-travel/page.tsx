@@ -15,21 +15,10 @@ import SectionFive from "./sections/section-five/SectionFive";
 // SEO METADATA
 // ============================================
 export const metadata: Metadata = {
-  title: "Solo Women Travel India | Personalized Tours for Women",
+  title: "Solo Women Travel India | Travel India With Isha",
 
   description:
     "Discover personalized India tours for women with trusted local support, comfortable stays and authentic cultural experiences.",
-
-  keywords: [
-    "Solo Women Travel India",
-    "Solo Female Travel India",
-    "Women Tours India",
-    "India Tours for Women",
-    "Safe India Tours for Women",
-    "Women Friendly Tours India",
-    "Private India Tours for Women",
-    "Custom India Tours for Women",
-  ],
 
   alternates: {
     canonical: "/solo-women-travel",
