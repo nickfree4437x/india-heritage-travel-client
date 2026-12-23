@@ -31,7 +31,7 @@ const items = [
   },
   {
     icon: Flower,
-    title: "Spiritual, Cultural, Artistic & Gastronomic Interests",
+    title: "Culture, Spirituality, Art & Food",
   },
   {
     icon: Users,

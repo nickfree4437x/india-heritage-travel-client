@@ -25,8 +25,8 @@ export default function HighlightsInclusions() {
     "Explore Delhi's iconic landmarks, including the Red Fort and Qutub Minar.",
     "Witness the timeless beauty of the Taj Mahal in Agra.",
     "Discover Jaipur's magnificent forts, palaces, and royal heritage.",
-    "Experience India's iconic Golden Triangle cultural circuit.",
-    "Enjoy comfortable travel with guided sightseeing experiences.",
+    "Experience the cultural heritage of India's iconic Golden Triangle.",
+    "Enjoy comfortable travel and guided sightseeing across Delhi, Agra and Jaipur.",
   ];
 
   // ==========================================================================
@@ -34,14 +34,14 @@ export default function HighlightsInclusions() {
   // ==========================================================================
 
   const inclusionsList = [
-    { icon: Hotel, text: "6 nights, chosen hotels" },
-    { icon: Car, text: "Local driver, guide" },
-    { icon: Utensils, text: "Daily breakfast" },
-    { icon: CreditCard, text: "All costs covered" },
-    { icon: Wifi, text: "In car Wi-fi" },
-    { icon: ChefHat, text: "Cooking classes, dinner" },
-    { icon: Plane, text: "Airport transfer" },
-    { icon: Bus, text: "Delhi rickshaw" },
+    { icon: Hotel, text: "6 Nights Hotel Accommodation" },
+    { icon: Car, text: "Private Driver & Local Guide" },
+    { icon: Utensils, text: "Daily Breakfast" },
+    { icon: CreditCard, text: "All Included Tour Costs" },
+    { icon: Wifi, text: "In-Car Wi-Fi" },
+    { icon: ChefHat, text: "Cooking Class & Dinner" },
+    { icon: Plane, text: "Airport Transfers" },
+    { icon: Bus, text: "Delhi Rickshaw Ride" },
   ];
 
   // ==========================================================================

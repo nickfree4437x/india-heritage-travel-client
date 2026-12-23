@@ -1,4 +1,3 @@
-"use client";
 
 import Image from "next/image";
 import Link from "next/link";
@@ -7,21 +6,21 @@ import Link from "next/link";
 const tours = [
   {
     title: "India Wildlife Tour – Heritage & Wildlife Experience",
-    desc: "Explore India's heritage and wildlife on a journey covering Delhi, Rajasthan, Jaipur, Agra, and Ranthambore. Discover historic landmarks, royal heritage, cultural experiences, and thrilling wildlife adventures.",
+    desc: "Explore India's heritage and wildlife on a journey through Delhi, Rajasthan, Jaipur, Agra, and Ranthambore. Discover historic landmarks, royal heritage, cultural experiences, and exciting wildlife adventures.",
     img: "https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779530718/tour1_sptbbx.webp",
     alt: "Bengal tiger in Ranthambore National Park, Rajasthan",
     slug: "/tours/journey-through-heritage-wildlife",
   },
   {
     title: "Golden Triangle & Varanasi Tour",
-    desc: "Experience Delhi, Jaipur, Agra, and Varanasi on a memorable North India journey featuring iconic heritage landmarks, the Taj Mahal, royal architecture, spiritual traditions, and rich cultural experiences.",
+    desc: "Experience Delhi, Jaipur, Agra, and Varanasi on a memorable North India journey featuring iconic heritage landmarks, the Taj Mahal, royal architecture, spiritual traditions, and cultural experiences.",
     img: "https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779530743/tour2_peepxe.webp",
     alt: "Heritage landmarks of Delhi, Jaipur, Agra and Varanasi",
     slug: "/tours/royal-triangle-odyssey-tour",
   },
   {
     title: "India Heritage Tour – North to South",
-    desc: "Travel across India from North to South, exploring Delhi's historic landmarks, Ajanta's ancient rock-cut heritage, Mumbai's cultural attractions, and diverse traditions along the way.",
+    desc: "Travel across India from North to South, exploring Delhi's historic landmarks, Ajanta's ancient rock-cut heritage, Mumbai's cultural attractions, and the country's diverse traditions.",
     img: "https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779530772/tour3_vliois.webp",
     alt: "Ajanta Caves and cultural heritage of India",
     slug: "/tours/heritage-odyssey-tour",
@@ -31,6 +30,7 @@ const tours = [
 export default function RecommendedTours() {
   return (
     <section className="max-w-[1400px] mx-auto px-8 py-12">
+
       {/* Section Heading */}
       <h2
         className="
@@ -47,9 +47,9 @@ export default function RecommendedTours() {
 
       {/* Tour Cards */}
       <div className="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-10 mb-10">
-        {tours.map((tour, index) => (
+        {tours.map((tour) => (
           <Link
-            key={index}
+            key={tour.slug}
             href={tour.slug}
             className="block group"
           >
@@ -70,6 +70,7 @@ export default function RecommendedTours() {
                   src={tour.img}
                   alt={tour.alt}
                   fill
+                  sizes="(max-width: 767px) calc(100vw - 4rem), (max-width: 1400px) 30vw, 424px"
                   className="object-cover transition-transform duration-700"
                 />
 

@@ -32,7 +32,7 @@ export default function Itinerary() {
               When you reach at the Delhi Airport, we’ll welcome you with a sign board and take you to your well-prepared hotel for a comfortable stay.
             </p>
             <p className="mt-2">
-              If you prefer to wake up early, you can explore more into Delhi’s rich history, politics, and spirituality. Explore everything from iconic landmarks such as India Gate, the President’s House, and Parliament House to the city’s major role in the Freedom Struggle bta
+              If you prefer to wake up early, you can explore more into Delhi’s rich history, politics, and spirituality. Explore everything from iconic landmarks such as India Gate, the President’s House, and Parliament House to the city’s major role in the Freedom Struggle
               Dive yourself in history at Gandhi Smriti and the unique Qutub Minar. Experience the charm of Old Delhi through a rickshaw ride, uncovering treasures such as Jama Masjid, Red Fort, and Raj Ghat. Don’t forget to explore Gurudwara Bangla Sahib and the serene Nizamuddin Sufi Saint Mosque. 
             </p>
             </div>
@@ -129,7 +129,7 @@ export default function Itinerary() {
 
               <div className="text-gray-700 text-[12px] md:text-[13px] font-[300] leading-relaxed text-justify">
                 <p>
-                 Also, a must early morning visit the next day to witness the beautiful sunrise at the Taj Mahal which will catch your eyes forever & leaves a lasting impression.
+                 Visit the Taj Mahal in the early morning and admire its magnificent white marble architecture as the soft morning light brings this timeless monument to life. Experience the beauty, romance, and history of one of India's most iconic landmarks.
                 </p>
                 <p className="mt-2"> 
                  Also, a must early morning visit the next day to witness the beautiful sunrise at the Taj Mahal which will catch your eyes forever & leaves a lasting impression.
@@ -168,7 +168,7 @@ export default function Itinerary() {
 
               <div className="text-gray-700 text-[12px] md:text-[13px] font-[300] leading-relaxed text-justify">
                 <p>
-                 The Ajanta & Ellora Caves are UNESCO World Heritage Site world famous for ancient rock-cut temples & amazing cave paintings, which shows exceptional artistic & architectural achievements & breath-taking frescoes which date back to 2nd century BC.
+                 Discover the UNESCO World Heritage Sites of Ajanta and Ellora, renowned for their remarkable rock-cut caves, intricate sculptures, ancient paintings, and extraordinary artistic and architectural heritage.
                 </p>
                 <p className="mt-2">
                  Visit Bibi-Ka- Maqbara, the “Taj of the Deccan”, and have Mughal-inspired cuisine like Pulao and Biryani.
@@ -216,7 +216,7 @@ export default function Itinerary() {
               </div>
             </div>
             <div>
-              <p className="font-semibold text-[14px]">Next stop: Coachin</p>
+              <p className="font-semibold text-[14px]">Next stop: Cochin</p>
               <p className="text-[12px] sm:text-[13px] font-[300] text-gray-700">A 2-hour flight.</p>
             </div>
           </div>
@@ -230,7 +230,7 @@ export default function Itinerary() {
             <div className="text-gray-700 text-[12px] md:text-[13px] font-[300] leading-relaxed text-justify">
              <p>
               When you arrive at Cochin Airport, our team will ensure your warm welcome with a sign board, ensuring your smooth journey.
-              For those who are arriving early, they have 2 options to explore coachin.
+              For those who are arriving early, they have 2 options to explore Cochin.
              </p>
             </div>
 
@@ -375,8 +375,8 @@ export default function Itinerary() {
               </div>
             </div>
             <div>
-              <p className="font-semibold text-[14px]">Next stop: Mumbai</p>
-              <p className="text-[12px] sm:text-[13px] font-[300] text-gray-700">A 2-hour flight to Mumbai.</p>
+              <p className="font-semibold text-[14px]">Next stop: Delhi</p>
+              <p className="text-[12px] sm:text-[13px] font-[300] text-gray-700">A 3-hour flight to Delhi.</p>
             </div>
 
           </div>
@@ -385,7 +385,7 @@ export default function Itinerary() {
           <div className="bg-white rounded-md shadow-sm border border-[#eee7dd] p-6 space-y-5">
 
             <h3 className="text-[17px] md:text-lg font-medium text-red-500">
-             Day 18: Delhi
+             Day 16: Delhi
             </h3>
             <div className="text-gray-700 text-[12px] md:text-[13px] font-[300] leading-relaxed text-justify">
              <p>
@@ -398,7 +398,7 @@ export default function Itinerary() {
                 <div className="relative h-[240px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
                   <Image
                     src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779539225/i10_xddzhh.webp"
-                    alt="Historic streets and cultural landmarks of Delhi"
+                    alt="Airport departure after an India heritage tour"
                   fill
                   className="object-cover"
                 />

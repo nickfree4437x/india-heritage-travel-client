@@ -25,19 +25,37 @@ export default function Hero() {
 
         <h1
           className="
-            max-w-[700px]
+            w-full
+            max-w-[90%] sm:max-w-[600px] md:max-w-[700px]
+            px-2 sm:px-4
             text-3xl md:text-4xl
             font-[600]
-            leading-[1.1]
-            tracking-[0.04em]
+            leading-[1.15]
+            tracking-[0.02em] sm:tracking-[0.03em] md:tracking-[0.04em]
             mb-4
-
+            text-center
             opacity-0 translate-y-10
             animate-[fadeUp_1.2s_ease-out_0.3s_forwards]
           "
         >
           Spiti Valley<br/> Tour Package
         </h1>
+        <p
+          className="
+            max-w-2xl
+            text-[12px]
+            sm:text-[13px]
+            md:text-[13.5px]
+            font-light
+            text-white/95
+            leading-relaxed
+            mb-6
+            [text-shadow:0_1px_8px_rgba(0,0,0,0.35)]
+          "
+          >   
+          Discover the breathtaking landscapes, ancient monasteries, charming villages and unique 
+          culture of Spiti Valley on an unforgettable Himalayan journey.
+        </p>
 
       </div>
 

@@ -47,6 +47,7 @@ export default function Alleppey() {
           alt="Alleppey backwaters and traditional Kerala houseboats"
           width={1200}
           height={800}
+          sizes="(max-width: 768px) 100vw, 960px"
           className="w-full h-auto max-h-[500px] object-cover"
         />
       </div>

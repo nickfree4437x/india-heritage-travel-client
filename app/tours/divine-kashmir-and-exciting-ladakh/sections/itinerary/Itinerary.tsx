@@ -135,12 +135,6 @@ export default function Itinerary() {
               <p className="mt-2">
                 Pahalgam is the starting point of amaranth Yatra which is a Hindu pilgrimage that takes place every year in month of July-August. In this Yatra, devotees try their best way to reach the Mountain cave of Lord Shiva.
               </p>
-              <p className="mt-2">
-                Visit Aru valley against the snow-capped Himalayas is an enthralling village in Kashmir. Aru lies beside the Aru river, a tributary of Lidder river & famous for the scenic meadows & adventurous activities like Horse riding, hiking & trekking.
-              </p>
-              <p className="mt-2">
-                The best time to visit Pahalgam is March-November & you can experience snowfall between November-February.
-              </p>
             </div>
 
             <div className="grid md:grid-cols-[0.85fr_1.15fr] gap-5 md:gap-6 items-start">
@@ -247,7 +241,7 @@ export default function Itinerary() {
 
             <div className="text-gray-700 text-[12px] md:text-[13px] font-[300] leading-relaxed text-justify">
               <p className="mt-2">
-               Entering Leh you’ll feel Tibetan-style palace &fort which is dotted with stupas & crumbling mudbrick houses. Head out for local sightseeing to Leh palace whose rooftop provide amazing views of mountain of Stok Kangri & Ladakh mountain range. Late visit Shey Palace & Monastery built by king of Ladakh. Later you can visit Thiksey Monastery which is one of the finest Ladakhi architecture. This is in the top of hill in solitude which is 20 km away from Ladakh. 
+               Entering Leh you’ll feel Tibetan-style palace &fort which is dotted with stupas & crumbling mudbrick houses. Head out for local sightseeing to Leh palace whose rooftop provide amazing views of mountain of Stok Kangri & Ladakh mountain range. Late visit Shey Palace & Monastery built by king of Ladakh. Later you can visit Thiksey Monastery which is one of the finest Ladakhi architecture. Thiksey Monastery is situated on a hill overlooking the Indus Valley, approximately 19 km east of Leh. 
               </p>
               <p className="mt-2">
                 Next day you can visit the Hall of Fame which is a museum constructed by Indian Army in memory of brave Indian soldiers who laid down their lives defending India in Indo-Pak wars. 
@@ -294,7 +288,7 @@ export default function Itinerary() {
                Drive to Nubra valley Image via Khardung-La-Pass which is one of the world’s highest motorable roads. The valley offers serence peace & interaction with tribal community of Ladakh. The sasser pass & famous Kharakoram oass of the silk route which connect to Nubra with Xinjiang(China).
               </p>
               <p className="mt-2">
-                Visit Diskit monastery which is the largest & oldest monastery in Nubra valley. It has 11 ft high Maitreya Buddha statue. Next visit Hunder dunes which is silver dunes located at 4,000 meters. Then visit Panamic hot springs which contain high amount of sulphur & believed to possess many medicinal properties.
+                Explore Diskit Monastery, the oldest and largest monastery in Nubra Valley, known for its impressive Maitreya Buddha statue. Continue to Hunder’s sand dunes, where you can experience the unique desert landscape surrounded by mountains. Later, visit Panamik Hot Springs, known for their naturally warm, sulphur-rich waters.
               </p>
             </div>
             <div className="grid md:grid-cols-[0.85fr_1.15fr] gap-5 md:gap-6 items-start">
@@ -346,7 +340,7 @@ export default function Itinerary() {
 
               <div className="text-gray-700 text-[12px] md:text-[13px] font-[300] leading-relaxed text-justify">
                 <p>
-                 The cottages & hotels of Pangong lake offers unparalleled views of the surrounding mountain ranges & amazing view of Pangong lake. The water is salty, crystal clear & possess lovely shade of blue which looks best when sun is shining. In the evening you can enjoy the shores of the lake & Yak safari.
+                  The cottages and hotels around Pangong Lake offer beautiful views of the surrounding mountain ranges and its striking blue waters. The lake’s colours change with the light and weather, creating a captivating landscape. In the evening, enjoy the peaceful lakeside scenery.
                 </p>
               </div>
             </div>

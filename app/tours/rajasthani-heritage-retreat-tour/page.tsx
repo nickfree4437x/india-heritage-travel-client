@@ -36,15 +36,20 @@ export const metadata: Metadata = {
   description:
     "Explore Rajasthan through Jaipur, Udaipur, Jodhpur and Jaisalmer, with royal palaces, historic forts, desert landscapes and rich cultural experiences.",
 
+  
   keywords: [
     "Rajasthan Tour Package",
-    "Rajasthan Tour",
     "Rajasthan Heritage Tour",
     "Rajasthan Cultural Tour",
-    "Jaipur Udaipur Jodhpur Tour",
+    "Rajasthani Heritage Retreat Tour",
+    "Rajasthan 15 Nights Tour",
+    "Rajasthan Forts and Palaces Tour",
     "Royal Rajasthan Tour",
     "Rajasthan Desert Tour",
-    "Rajasthan Forts and Palaces Tour",
+    "Jaipur Udaipur Jodhpur Tour",
+    "Jaisalmer Desert Tour",
+    "Rajasthan Tour with Delhi and Agra",
+    "Rajasthan Heritage and Cultural Tour",
   ],
 
   alternates: {

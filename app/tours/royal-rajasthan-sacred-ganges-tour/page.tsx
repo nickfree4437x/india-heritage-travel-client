@@ -32,14 +32,25 @@ export const metadata: Metadata = {
     "Explore Rajasthan's royal palaces and forts alongside Varanasi's sacred Ganges, spiritual traditions and cultural landmarks on an unforgettable journey.",
 
   keywords: [
-    "Rajasthan and Varanasi Tour",
-    "Rajasthan Varanasi Tour Package",
-    "Rajasthan Tour Package",
-    "Varanasi Tour Package",
-    "Royal Rajasthan Tour",
-    "Rajasthan Heritage Tour",
-    "Varanasi Cultural Tour",
+    // Primary Booking Intent
+    "Rajasthan and Varanasi Tour Package",
+    "Rajasthan Varanasi Tour",
+    "Rajasthan Tour Package with Varanasi",
+    "Rajasthan India Tour Package",
+
+    // Tour Planning & Itinerary Intent
+    "Rajasthan and Varanasi Tour Itinerary",
+    "Rajasthan Varanasi Travel Package",
+    "Rajasthan Heritage Tour Package",
+    "Royal Rajasthan Tour Package",
+
+    // Destination & Experience Intent
+    "Rajasthan Forts and Palaces Tour",
+    "Rajasthan Cultural Tour",
+    "Jaisalmer Desert Tour",
     "Varanasi Ganga Aarti Tour",
+    "Varanasi Spiritual Tour",
+    "India Heritage Tour",
   ],
 
   alternates: {

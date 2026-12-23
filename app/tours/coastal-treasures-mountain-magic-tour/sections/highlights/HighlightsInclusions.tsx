@@ -19,7 +19,7 @@ export default function HighlightsInclusions() {
     "Explore Munnar's tea plantations and beautiful hill station landscapes",
     "Discover wildlife and nature around Thekkady and Periyar",
     "Experience Kerala's cultural heritage, local traditions, and historic landmarks",
-    "Explore South India through Kerala's coastal, natural, and cultural highlights",
+    "Enjoy a memorable journey through South India's diverse landscapes, heritage, and coastal charm",
   ];
 
   // Inclusions data with icons

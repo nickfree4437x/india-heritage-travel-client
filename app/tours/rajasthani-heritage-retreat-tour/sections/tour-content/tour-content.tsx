@@ -1,4 +1,3 @@
-"use client";
 
 // Destination sections
 import DelhiSection from "../destinations/DelhiSection";

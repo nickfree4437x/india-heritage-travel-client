@@ -16,6 +16,7 @@ import "./globals.css";
 import Navbar from "@/src/navbar-layout/navbar/Navbar";
 import StickyPlanButton from "@/src/common/StickyPlanButton";
 import WhatsAppSupport from "@/src/common/WhatsAppSupport";
+import LeadCapturePopup from "@/src/common/pop-up/LeadCapturePopup";
 
 // ============================================
 // FONTS
@@ -200,6 +201,9 @@ export default function RootLayout({
         <Navbar />
 
         <main>{children}</main>
+
+        {/* GLOBAL LEAD CAPTURE POPUP */}
+        <LeadCapturePopup />
 
         <StickyPlanButton />
 

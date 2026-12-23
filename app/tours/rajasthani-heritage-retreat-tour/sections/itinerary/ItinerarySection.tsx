@@ -1,5 +1,3 @@
-"use client";
-
 import Image from "next/image";
 
 export default function ItinerarySection() {
@@ -49,6 +47,7 @@ export default function ItinerarySection() {
               src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779528504/delhi_imc7m0.png"
               alt="Historic landmarks and cultural heritage of Delhi, India"
               fill
+              sizes="(max-width: 768px) 100vw, 420px"
               className="object-cover object-center"
             />
           </div>
@@ -94,6 +93,7 @@ export default function ItinerarySection() {
                 src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779528543/mandawa_waoq9v.png"
                 alt="Historic havelis and frescoes in Mandawa, Rajasthan"
                 fill
+                sizes="(max-width: 768px) 100vw, 420px"
                 className="object-cover object-center"
               />
             </div>
@@ -149,6 +149,7 @@ export default function ItinerarySection() {
               src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779528618/bikaner_fkzvym.png"
               alt="Junagarh Fort and historic architecture in Bikaner, Rajasthan"
               fill
+              sizes="(max-width: 768px) 100vw, 420px"
               className="object-cover object-center"
             />
           </div>
@@ -187,7 +188,10 @@ export default function ItinerarySection() {
         </h3>
 
         <p className="text-gray-700 text-[12px] md:text-[13px] font-[300] leading-relaxed text-justify">
-            Jaisalmer, Known as Golden city or Rajasthan due to its golden sand dunes & forts which are made of golden honey sandstone. Jaisalmer Fort is a must-see tourist destination which offers glimpse into vibrant local life within its ancient walls.
+            Jaisalmer, known as the Golden City of Rajasthan, is famous for its
+            golden sand dunes and magnificent forts built from golden-hued
+            sandstone. Jaisalmer Fort is a must-see attraction, offering a
+            glimpse into vibrant local life within its ancient walls.
         </p>
 
         <div className="grid md:grid-cols-[0.85fr_1.15fr] gap-5 md:gap-6 items-start">
@@ -199,6 +203,7 @@ export default function ItinerarySection() {
               src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779528648/jaisalmer-itinerary_dchx91.jpg"
               alt="Jaisalmer Fort and golden sandstone architecture in Rajasthan"
               fill
+              sizes="(max-width: 768px) 100vw, 420px"
               className="object-cover object-center"
             />
           </div>
@@ -236,7 +241,10 @@ export default function ItinerarySection() {
         </h3>
 
         <p className="text-gray-700 text-[12px] md:text-[13px] font-[300] leading-relaxed text-justify">
-            Known as The Blue City & The Sun City of Rajasthan, Jodhpur is famous of its magnificent Mehrangarh Fort, vivid blue houses & delicious sweets. Settled gracefully atop a hill, Jodhpur’s Fort is a massive and magnificent sight.
+            Known as the Blue City and Sun City of Rajasthan, Jodhpur is famous
+            for its magnificent Mehrangarh Fort, vivid blue houses, and
+            delicious local sweets. Situated atop a hill, the fort is a
+            magnificent sight.
         </p>
 
         <div className="grid md:grid-cols-[0.85fr_1.15fr] gap-5 md:gap-6 items-start">
@@ -248,6 +256,7 @@ export default function ItinerarySection() {
                 src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779528696/jodhpur_o0ubhd.png"
                 alt="Mehrangarh Fort and Blue City heritage of Jodhpur, Rajasthan"
                 fill
+                sizes="(max-width: 768px) 100vw, 420px"
                 className="object-cover object-center"
               />
             </div>
@@ -297,6 +306,7 @@ export default function ItinerarySection() {
                   src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779528752/udaipur-1_rbvc6x.jpg"
                   alt="Lake Pichola and royal heritage of Udaipur, Rajasthan"
                   fill
+                  sizes="(max-width: 768px) 100vw, 420px"
                   className="object-cover object-center"
                 />
               </div>
@@ -346,6 +356,7 @@ export default function ItinerarySection() {
                 src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779528798/pushkar-1_lkjlax.png"
                 alt="Pushkar Lake and Brahma Temple in Rajasthan"
                 fill
+                sizes="(max-width: 768px) 100vw, 420px"
                 className="object-cover object-center"
               />
             </div>
@@ -394,6 +405,7 @@ export default function ItinerarySection() {
                 src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779528855/judaipur-1_fhzlur.png"
                 alt="Amber Fort and royal heritage of Jaipur, Rajasthan"
                 fill
+                sizes="(max-width: 768px) 100vw, 420px"
                 className="object-cover object-center"
               />
             </div>
@@ -440,8 +452,9 @@ export default function ItinerarySection() {
           <div className="relative h-[220px] md:h-[240px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
             <Image
               src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779528926/agra-1_diz5ov.png"
-              alt="Delhi cultural landmarks and heritage attractions in India"
+              alt="Taj Mahal and Mughal heritage in Agra, Uttar Pradesh, India"
               fill
+              sizes="(max-width: 768px) 100vw, 420px"
               className="object-cover object-center"
             />
           </div>
@@ -490,6 +503,7 @@ export default function ItinerarySection() {
                 src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779528974/delhi-2_zlbh3s.png"
                 alt="Delhi cultural landmarks and heritage attractions in India"
                 fill
+                sizes="(max-width: 768px) 100vw, 420px"
                 className="object-cover object-center"
               />
             </div>
@@ -532,6 +546,7 @@ export default function ItinerarySection() {
                 src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779526015/farewal_quhndt.jpg"
                 alt="Airport departure after a Rajasthan heritage tour"
                 fill
+                sizes="(max-width: 768px) 100vw, 420px"
                 className="object-cover object-center"
               />
             </div>

@@ -30,11 +30,9 @@ export const metadata: Metadata = {
     "India Heritage Tour",
     "Heritage Tour India",
     "India Cultural Tour",
-    "Historical Tour India",
-    "India Palace Tour",
-    "India Forts Tour",
-    "UNESCO Heritage Tour India",
-    "Royal Heritage Tour India",
+    "India Historical Tour",
+    "North to South India Tour",
+    "India Heritage Tour Package",
   ],
 
   alternates: {

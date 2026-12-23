@@ -27,14 +27,16 @@ export const metadata: Metadata = {
   keywords: [
     "South India Tour Package",
     "South India Tour",
-    "South India Travel",
     "South India Holiday Package",
-    "South India Beaches Tour",
-    "South India Hill Stations Tour",
     "South India Cultural Tour",
     "South India Heritage Tour",
-    "Kerala and Tamil Nadu Tour",
+    "South India Hill Stations Tour",
     "South India Family Tour",
+    "Kerala Tour Package",
+    "Kerala Backwaters Tour",
+    "Munnar Tour",
+    "Thekkady Tour",
+    "Alleppey Tour",
   ],
 
   alternates: {

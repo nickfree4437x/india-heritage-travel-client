@@ -14,7 +14,7 @@ export default function DelhiSection() {
         <CitySection
           id="delhi"
           title="Delhi – History, Heritage & Culture"
-          description="Discover Delhi, which is the mixture of history and modernity with vibrant, contemporary, and bursting colours. In Old Delhi, you’ll experience the rich colours of humanity in all its shades and sensations."
+          description="Discover Delhi, a vibrant city where history, heritage, and modern life come together. Explore the charm of Old Delhi, with its colourful streets, rich traditions, historic landmarks, and diverse cultural experiences that reflect the many shades of India's heritage."
           image="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1782217858/delhi_sqy38u.jpg"
           alt="Historic landmarks and architecture in Delhi, India"
         />
@@ -22,7 +22,7 @@ export default function DelhiSection() {
         <CitySection
           id="agra"
           title="Agra – Taj Mahal, Mughal Heritage & History"
-          description="A world where the echoes of the Mughal empire still linger, and uncover a marvel born from a timeless love tale: The Taj Mahal. Explore beautiful tombs, stately forts, and vibrant marketplaces that eagerly await your presence."
+          description="Agra is world-famous for the magnificent Taj Mahal, a UNESCO World Heritage Site and one of the Seven Wonders of the World. Discover the romantic history behind this iconic monument while exploring the city's rich Mughal heritage, historic tombs, grand forts, and vibrant local markets."
           image="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779524723/agra_qqj0nn.jpg"
           alt="Taj Mahal and Mughal architecture in Agra, India"
         />
@@ -30,7 +30,7 @@ export default function DelhiSection() {
         <CitySection
           id="jaipur"
           title="Jaipur – Pink City, Forts & Royal Heritage"
-          description="One of the most visited & loved city of Rajasthan is Jaipur. It is considered as a UNESCO World Heritage city & the heart of Rajasthan. The beautiful Pink city famous for its Grand forts & palaces, touristic spot & the best shopping site for traditional & rajasthani aesthetics."
+          description="Jaipur, famously known as the Pink City, is the capital of Rajasthan and a UNESCO World Heritage City. It is one of the state's most popular tourist destinations, renowned for its magnificent forts, royal palaces, vibrant local markets, traditional cuisine, and rich cultural heritage. The city offers a wonderful blend of history, architecture, and local experiences."
           image="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1782223631/jaipur_atv1ee.jpg"
           alt="Amber Fort and royal architecture in Jaipur, Rajasthan"
         />

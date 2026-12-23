@@ -28,8 +28,8 @@ export default function TourDetails() {
       alt: "Alleppey backwaters and traditional Kerala houseboats"
     },
     {
-      id: "thekkedy",
-      title: "Thekkedy",
+      id: "thekkady",
+      title: "Thekkady",
       desc: "In Thekkady, prepare for a sensory feast that includes the majestic presence of elephants, fragrant spice plantations, and picturesque hills. The Periyar forest, a true national treasure, cradles within it the most vibrant array of flora and fauna found anywhere on Earth, including captivating migratory species that grace these lands. Your journey here promises an immersive encounter with the awe-inspiring wonders of nature.",
       img: "https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779546833/thekkady_sasmjp.jpg",
       alt: "Thekkady wildlife sanctuary and spice plantations"
@@ -74,6 +74,7 @@ export default function TourDetails() {
               alt={city.alt}
               width={1200}
               height={800}
+              sizes="(max-width: 768px) 100vw, 1000px"
               className="w-full h-auto max-h-[500px] object-cover"
             />
           </div>

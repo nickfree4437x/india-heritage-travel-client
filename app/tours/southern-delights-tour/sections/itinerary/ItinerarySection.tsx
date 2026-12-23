@@ -21,19 +21,19 @@ export default function Itinerary() {
 
         <div className="space-y-12">
 
-          {/* ================= Day 1-3: Cochin ================= */}
+          {/* ================= Day 1-3: Cochin ================= */}      
           <div className="bg-white rounded-md shadow-sm border border-[#eee7dd] p-6 space-y-5">
 
             <h3 className="text-[17px] md:text-lg font-medium text-red-500">
-              Day 1-3: Cochin
+              Day 1–3: Cochin
             </h3>
 
             <p className="text-gray-700 text-[12px] md:text-[13px] font-[300] leading-relaxed text-justify">
-             When you arrive at Cochin Airport, our team will ensure your warm welcome with a sign board, ensuring your smooth journey.
+              Upon arrival at Cochin International Airport, our team will welcome you with a signboard and assist you with your transfer to the hotel.
             </p>
 
             <p className="text-gray-700 text-[12px] md:text-[13px] font-[300] leading-relaxed text-justify">
-              For those who are arriving early, they have 2 options to explore coachin. Head to local sightseeing tour of Kochi. 
+              If you arrive early, you can explore Kochi through a local sightseeing tour and discover its rich cultural and colonial heritage.
             </p>
 
             <div className="grid md:grid-cols-[0.85fr_1.15fr] gap-5 md:gap-6 items-start">
@@ -45,6 +45,7 @@ export default function Itinerary() {
                     src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779536653/i1_slqnjw.png"
                     alt="Historic Fort Kochi waterfront and heritage architecture in Kerala"
                     fill
+                    sizes="(max-width: 768px) 100vw, 40vw"
                     className="object-cover"
                   />
                 </div>
@@ -53,10 +54,11 @@ export default function Itinerary() {
               {/* TEXT */}
               <div className="text-gray-700 text-[12px] md:text-[13px] font-[300] leading-relaxed text-justify">
                 <p>
-                 You can begin by Sain Francis Church, an amazing monuments of Kochi. Then you can visit Old Paradise Synagogue which is the oldest active synagogue in the Commonwealth of Nations.
+                  Begin your sightseeing at St. Francis Church, one of Kochi's historic landmarks. You can then visit the Paradesi Synagogue, located in the historic Jew Town area of Mattancherry.
                 </p>
+
                 <p className="mt-2">
-                 Then you can visit Mattancherry Palace, which is a Portuguese palace popularly known as Dutch palace. Overnight stay will be at hotel in Kochi.
+                  Continue to Mattancherry Palace, popularly known as the Dutch Palace, which reflects Kochi's rich historical heritage. After sightseeing, enjoy an overnight stay at your hotel in Kochi.
                 </p>
               </div>
 
@@ -64,19 +66,22 @@ export default function Itinerary() {
 
             <div className="pt-2">
               <p className="font-semibold text-[14px]">Next stop: Alleppey</p>
-              <p className="text-[12px] sm:text-[13px] font-[300] text-gray-700">A 1-hour and 20-minute drive, covering 55 kilometres.</p>
+              <p className="text-[12px] sm:text-[13px] font-[300] text-gray-700">
+                Approximately 1 hour and 20 minutes by road, covering around 55 kilometres.
+              </p>
             </div>
 
           </div>
 
-          {/* ================= Day 3-4: Alleppey ================= */}
+          {/* ================= Day 3-4: Alleppey ================= */}       
           <div className="bg-white rounded-md shadow-sm border border-[#eee7dd] p-6 space-y-5">
 
             <h3 className="text-[17px] md:text-lg font-medium text-red-500">
-              Day 3-4: Alleppey
+              Day 3–4: Alleppey
             </h3>
+
             <p className="text-gray-700 text-[12px] md:text-[13px] font-[300] leading-relaxed text-justify">
-             Reach Alleppey by noon & check-in a well-booked beautiful houseboat. Enjoy boat cruise through mesmerising Vembanad Lake enjoying experience of backwater cruising.
+              Arrive in Alleppey around noon and check in to your houseboat. Enjoy a relaxing cruise across Vembanad Lake and experience the scenic beauty of Kerala's famous backwaters.
             </p>
 
             <div className="grid md:grid-cols-[0.85fr_1.15fr] gap-5 md:gap-6 items-start">
@@ -85,8 +90,9 @@ export default function Itinerary() {
                 <div className="relative h-[240px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
                   <Image
                     src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779536689/i2_phxoqj.png"
-                    alt="Traditional houseboat cruising through Alleppey backwaters"
+                    alt="Traditional houseboat cruising through the scenic Alleppey backwaters in Kerala"
                     fill
+                    sizes="(max-width: 768px) 100vw, 40vw"
                     className="object-cover"
                   />
                 </div>
@@ -94,10 +100,11 @@ export default function Itinerary() {
 
               <div className="space-y-3 text-gray-700 text-[12px] md:text-[13px] font-[300] leading-relaxed text-justify">
                 <p>
-                  As you travel narrow strips of land you can witness amazing life of livelihoods of fishing communities, women immersed in their daily lives & children swimming.
+                  As you cruise through the narrow waterways and canals, observe the everyday life of local communities, including fishing activities, riverside homes and children enjoying the water.
                 </p>
+
                 <p>
-                 You’ll witness amazing spots along the way, feel free to explore them.
+                  Along the way, admire the beautiful backwater landscapes and experience the peaceful charm of life around Vembanad Lake.
                 </p>
               </div>
 
@@ -105,23 +112,26 @@ export default function Itinerary() {
 
             <div>
               <p className="font-semibold text-[14px]">Next stop: Thekkady</p>
-              <p className="text-[12px] sm:text-[13px] font-[300] text-gray-700">A scenic 3-hour and 30-minute drive, of 140 kilometres, to Thekkady</p>
+              <p className="text-[12px] sm:text-[13px] font-[300] text-gray-700">
+                Approximately 3 hours and 30 minutes by road, covering around 140 kilometres.
+              </p>
             </div>
 
           </div>
 
-          {/* ================= Day 4-6: Thekkady ================= */}
+          {/* ================= Day 4-6: Thekkady ================= */}     
           <div className="bg-white rounded-md shadow-sm border border-[#eee7dd] p-6 space-y-5">
 
             <h3 className="text-[17px] md:text-lg font-medium text-red-500">
-              Day 4-6: Thekkady
+              Day 4–6: Thekkady
             </h3>
+
             <p className="text-gray-700 text-[12px] md:text-[13px] font-[300] leading-relaxed text-justify">
-             Early morning you can go on a guided jungle hike & bamboo rafting at Periyar National Park. This will take around 6 hours & visiting there means exploring nature around & enjoying peaceful nature. There are many chances you get to witness the elephant herd in the jungle while hiking.
+              Begin your day with a guided jungle hike at Periyar National Park. This nature experience takes approximately six hours and offers an opportunity to explore the park's lush landscapes and observe its diverse wildlife. You may also have a chance to spot elephants in their natural habitat.
             </p>
 
             <p className="text-gray-700 text-[12px] md:text-[13px] font-[300] leading-relaxed text-justify">
-              After that you can enjoy Bamboo rafting on the Periyar Lake, where also you’ll have the chance to see wildlife and explore one of India’s exceptional animal sanctuaries.
+              You can also enjoy bamboo rafting on Periyar Lake, offering another way to experience the natural surroundings and wildlife of the Periyar Tiger Reserve.
             </p>
 
             <div className="grid md:grid-cols-[0.85fr_1.15fr] gap-5 md:gap-6 items-start">
@@ -132,6 +142,7 @@ export default function Itinerary() {
                     src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779536725/i3_czgnbm.png"
                     alt="Wildlife and lush green landscapes in Thekkady, Kerala"
                     fill
+                    sizes="(max-width: 768px) 100vw, 40vw"
                     className="object-cover"
                   />
                 </div>
@@ -139,13 +150,15 @@ export default function Itinerary() {
 
               <div className="text-gray-700 text-[12px] md:text-[13px] font-[300] leading-relaxed text-justify">
                 <p>
-                 You can also see fragrant spice market which has cinnamon, pepper & cardamom.
+                  Explore the local spice markets, where you can discover aromatic spices such as cinnamon, black pepper and cardamom.
                 </p>
+
                 <p className="mt-2">
-                 Venture into the fragrant spice plantations, where cardamom, cinnamon, pepper, and coffee thrive.
+                  You can also visit nearby spice plantations and learn about the cultivation of cardamom, cinnamon, pepper and coffee.
                 </p>
+
                 <p className="mt-2">
-                  At evening you can see kathakali Dance which is very famous for of Indian classical dance.
+                  In the evening, enjoy a Kathakali performance and experience one of Kerala's most celebrated classical dance traditions.
                 </p>
               </div>
 
@@ -153,24 +166,27 @@ export default function Itinerary() {
 
             <div>
               <p className="font-semibold text-[14px]">Next stop: Munnar</p>
-              <p className="text-[12px] sm:text-[13px] font-[300] text-gray-700">A 3-hour drive, covering 90 kilometres to Munnar.</p>
+              <p className="text-[12px] sm:text-[13px] font-[300] text-gray-700">
+                Approximately 3 hours by road, covering around 90 kilometres to Munnar.
+              </p>
             </div>
 
           </div>
 
-          {/* ================= Day 6-8: Munnar================= */}
+          {/* ================= Day 6-8: Munnar================= */}     
           <div className="bg-white rounded-md shadow-sm border border-[#eee7dd] p-6 space-y-5">
 
             <h3 className="text-[17px] md:text-lg font-medium text-red-500">
-              Day 6-8: Munnar
+              Day 6–8: Munnar
             </h3>
 
             <div className="text-gray-700 text-[12px] md:text-[13px] font-[300] leading-relaxed text-justify">
               <p>
-                Entering Munnar on the way you can witness world’s largest tea-growing region. After reaching you can go to see Kalaripayattu show which is an ancient martial art that originated in Kerala.
+                As you arrive in Munnar, enjoy the scenic views of its rolling hills and lush tea plantations. You can also attend a Kalaripayattu performance, showcasing Kerala's traditional martial art.
               </p>
-              <p>
-                Next day morning you can go to guided trek tour which will be 3-hour trekking tour covering 9km of walking which include grassland, tea plantations & rocks. 
+
+              <p className="mt-2">
+                The following morning, enjoy a guided trekking experience covering approximately 9 kilometres over three hours. Explore Munnar's beautiful landscapes, including grasslands, tea plantations and rocky terrain.
               </p>
             </div>
 
@@ -180,8 +196,9 @@ export default function Itinerary() {
                 <div className="relative h-[240px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
                   <Image
                     src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779536766/i4_kiqcdz.png"
-                    alt="Tea plantations and scenic hills in Munnar, Kerala"
+                    alt="Lush tea plantations and scenic green hills in Munnar, Kerala"
                     fill
+                    sizes="(max-width: 768px) 100vw, 40vw"
                     className="object-cover"
                   />
                 </div>
@@ -189,34 +206,41 @@ export default function Itinerary() {
 
               <div className="text-gray-700 text-[12px] md:text-[13px] font-[300] leading-relaxed text-justify">
                 <p>
-                 Next you can visit Munnar Tea Museum which preserve the aspects of the origin of tea plantation.
+                  Visit the Munnar Tea Museum to discover the history and development of tea plantations in the region.
                 </p>
+
                 <p className="mt-2">
-                 Next you can also visit Pothamedu Viewpoint,a amazing spot which offers panoramic view of valley. You can also visit Muthirapuzha River & Idukki Dam, the view from there is impressive which offers hill slopes view.
+                  You can also explore Pothamedu Viewpoint, known for its panoramic views of the surrounding valleys and hills. Other places of interest include the Muthirapuzha River and Idukki Dam, where you can admire the scenic landscapes.
                 </p>
               </div>
+
             </div>
+
             <div>
               <p className="font-semibold text-[14px]">Next stop: Madurai</p>
-              <p className="text-[12px] sm:text-[13px] font-[300] text-gray-700">A 2-hour flight to Mumbai.</p>
+              <p className="text-[12px] sm:text-[13px] font-[300] text-gray-700">
+                Travel arrangements from Munnar to Madurai to be confirmed.
+              </p>
             </div>
 
           </div>
 
-          {/* ================= Day 8-10: Madurai ================= */}
+          {/* ================= Day 8-10: Madurai ================= */}      
           <div className="bg-white rounded-md shadow-sm border border-[#eee7dd] p-6 space-y-5">
 
             <h3 className="text-[17px] md:text-lg font-medium text-red-500">
-              Day 8-10: Madurai
+              Day 8–10: Madurai
             </h3>
+
             <div className="grid md:grid-cols-[0.85fr_1.15fr] gap-5 md:gap-6 items-start">
 
-              <div className="w-full flex justify-center"> 
+              <div className="w-full flex justify-center">
                 <div className="relative h-[240px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
                   <Image
                     src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779536802/i5_srmuj7.png"
-                    alt="Meenakshi Amman Temple in Madurai, Tamil Nadu"
+                    alt="Meenakshi Amman Temple with its iconic architecture in Madurai, Tamil Nadu"
                     fill
+                    sizes="(max-width: 768px) 100vw, 40vw"
                     className="object-cover"
                   />
                 </div>
@@ -224,40 +248,47 @@ export default function Itinerary() {
 
               <div className="text-gray-700 text-[12px] md:text-[13px] font-[300] leading-relaxed text-justify">
                 <p>
-                 Visit the most famous template dedicated to Goddess of Wealth, The Meenakshi Amman Temple.
+                  Visit the famous Meenakshi Amman Temple, dedicated to Goddess Meenakshi, a form of Goddess Parvati. This historic temple is one of Madurai's most important cultural and spiritual landmarks, known for its remarkable Dravidian architecture and religious significance.
                 </p>
+
                 <p className="mt-2">
-                 It is oldest & one of the most famous temples in India, also it has a great historical & mythological significance. You can visit Madurai Flower market which is one of the biggest in Tamil Nadu. Next you can visit Gandhi Museum which was built in 1959.
+                  You can also explore Madurai Flower Market, known for its colourful displays of fresh flowers and vibrant local atmosphere. Later, visit the Gandhi Memorial Museum, established in 1959, to learn about India's freedom movement and Mahatma Gandhi's legacy.
                 </p>
               </div>
+
             </div>
+
             <div>
               <p className="font-semibold text-[14px]">Next stop: Thanjavur</p>
-              <p className="text-[12px] sm:text-[13px] font-[300] text-gray-700">A 3-hour drive of 190 kilometres to Thanjavur.</p>
+              <p className="text-[12px] sm:text-[13px] font-[300] text-gray-700">
+                Approximately 3 hours by road, covering around 190 kilometres to Thanjavur.
+              </p>
             </div>
 
           </div>
 
-          {/* ================= Day 10-11: Thanjavur ================= */}
+          {/* ================= Day 10-11: Thanjavur ================= */}       
           <div className="bg-white rounded-md shadow-sm border border-[#eee7dd] p-6 space-y-5">
 
             <h3 className="text-[17px] md:text-lg font-medium text-red-500">
-              Day 10-11: Thanjavur
+              Day 10–11: Thanjavur
             </h3>
 
             <div className="text-gray-700 text-[12px] md:text-[13px] font-[300] leading-relaxed text-justify">
-              <p className="mt-2">
-               On the way you can visit Airavatesvara Temple built in 12th century. It is a lord Shiva Temple which is also recognized as UNESCO world Heritage site & also known as ”Great Living Chola Temples”. 
+              <p>
+                En route to Thanjavur, you can visit the Airavatesvara Temple at Darasuram, a magnificent 12th-century temple dedicated to Lord Shiva. It forms part of the UNESCO-listed Great Living Chola Temples, celebrated for their remarkable architecture and historical significance.
               </p>
             </div>
+
             <div className="grid md:grid-cols-[0.85fr_1.15fr] gap-5 md:gap-6 items-start">
 
               <div className="w-full flex justify-center">
                 <div className="relative h-[240px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
                   <Image
                     src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779536839/i6_nxz1ap.png"
-                    alt="Airavatesvara Temple in Thanjavur, Tamil Nadu"
+                    alt="Airavatesvara Temple, a historic Chola-era temple in Tamil Nadu"
                     fill
+                    sizes="(max-width: 768px) 100vw, 40vw"
                     className="object-cover"
                   />
                 </div>
@@ -265,34 +296,41 @@ export default function Itinerary() {
 
               <div className="text-gray-700 text-[12px] md:text-[13px] font-[300] leading-relaxed text-justify">
                 <p>
-                  Next visit Thanjavur Royal palace & Museum which have amazing art & royal collection. You can visit Thanjavur Brass-work shops, which have tradiotnal handicraft of Tamil Nadu.
+                  Explore Thanjavur Royal Palace and Museum, home to historic collections and artefacts reflecting the region's royal heritage. You can also visit local handicraft shops to discover traditional Thanjavur metalwork and craftsmanship.
                 </p>
+
                 <p className="mt-2">
-                 Visit Brihadeeshwara Temple also a UNESCO world heritage site which is perfect model of great heights achieved in architecture by the Chola rulers.
+                  Continue to Brihadeeswara Temple, another magnificent UNESCO-listed Great Living Chola Temple. Admire its impressive architecture, monumental structure and the remarkable artistic achievements of the Chola rulers.
                 </p>
               </div>
+
             </div>
+
             <div>
               <p className="font-semibold text-[14px]">Next stop: Pondicherry</p>
-              <p className="text-[12px] sm:text-[13px] font-[300] text-gray-700">A 4-hour and 20-minute drive of 170 kilometres.</p>
+              <p className="text-[12px] sm:text-[13px] font-[300] text-gray-700">
+                Approximately 4 hours and 20 minutes by road, covering around 170 kilometres.
+              </p>
             </div>
 
           </div>
 
-          {/* ================= Day 11-13: Pondicherry ================= */}
+          {/* ================= Day 11-13: Pondicherry ================= */}      
           <div className="bg-white rounded-md shadow-sm border border-[#eee7dd] p-6 space-y-5">
 
             <h3 className="text-[17px] md:text-lg font-medium text-red-500">
-             Day 11-13: Pondicherry
+              Day 11–13: Pondicherry
             </h3>
+
             <div className="grid md:grid-cols-[0.85fr_1.15fr] gap-5 md:gap-6 items-start">
 
               <div className="w-full flex justify-center">
                 <div className="relative h-[240px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
                   <Image
                     src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779536879/i7_ocu1y5.png"
-                    alt="French colonial architecture in Pondicherry"
+                    alt="French colonial architecture and heritage buildings in Pondicherry"
                     fill
+                    sizes="(max-width: 768px) 100vw, 40vw"
                     className="object-cover"
                   />
                 </div>
@@ -300,40 +338,47 @@ export default function Itinerary() {
 
               <div className="text-gray-700 text-[12px] md:text-[13px] font-[300] leading-relaxed text-justify">
                 <p>
-                 Pondicherry is the Union Territory of India. Visit French Quarter which are colonial buildings.  Visit The Basilica of the Sacred Heart of Jesus, which is oriental specimen of Gothic architrecture.
+                  Explore Pondicherry, a beautiful Union Territory of India known for its French colonial heritage. Visit the French Quarter, where charming colonial-era buildings, colourful streets and historic architecture reflect the city's unique cultural character. You can also visit the Basilica of the Sacred Heart of Jesus, renowned for its Gothic architectural style.
                 </p>
+
                 <p className="mt-2">
-                 Later explore Arulmigu Manakula Vinayagar Temple, dedicated to Lord Ganesha. In the evening you can hangout at Pondicherry beaches which have unique charm.
+                  Later, explore Arulmigu Manakula Vinayagar Temple, dedicated to Lord Ganesha. In the evening, relax along Pondicherry's scenic beaches and enjoy the peaceful coastal atmosphere.
                 </p>
               </div>
+
             </div>
+
             <div>
               <p className="font-semibold text-[14px]">Next stop: Mahabalipuram</p>
-              <p className="text-[12px] sm:text-[13px] font-[300] text-gray-700">A 2-hour drive, covering 100 kilometers.</p>
+              <p className="text-[12px] sm:text-[13px] font-[300] text-gray-700">
+                Approximately 2 hours by road, covering around 100 kilometres.
+              </p>
             </div>
 
           </div>
-  
-          {/* ================= Day 13-15: Mahabalipuram ================= */}
+
+          {/* ================= Day 13-15: Mahabalipuram ================= */}         
           <div className="bg-white rounded-md shadow-sm border border-[#eee7dd] p-6 space-y-5">
 
             <h3 className="text-[17px] md:text-lg font-medium text-red-500">
-              Day 13-15: Mahabalipuram
+              Day 13–15: Mahabalipuram
             </h3>
 
             <div className="text-gray-700 text-[12px] md:text-[13px] font-[300] leading-relaxed text-justify">
               <p className="mt-2">
-               A beautiful city with vast casuarinas trees, silvery sandy beach, classical handmade crafts & mesmerising ancient architecture. 
+                Discover Mahabalipuram, a beautiful coastal town known for its sandy beaches, traditional stone crafts and remarkable ancient architecture. Explore its historic monuments and experience the artistic heritage of the Pallava dynasty.
               </p>
             </div>
+
             <div className="grid md:grid-cols-[0.85fr_1.15fr] gap-5 md:gap-6 items-start">
 
               <div className="w-full flex justify-center">
                 <div className="relative h-[240px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
                   <Image
                     src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779536918/i8_v4vver.png"
-                    alt="Ancient stone monuments and temple architecture in Mahabalipuram"
+                    alt="Ancient Shore Temple and historic stone monuments in Mahabalipuram, Tamil Nadu"
                     fill
+                    sizes="(max-width: 768px) 100vw, 40vw"
                     className="object-cover"
                   />
                 </div>
@@ -341,40 +386,47 @@ export default function Itinerary() {
 
               <div className="text-gray-700 text-[12px] md:text-[13px] font-[300] leading-relaxed text-justify">
                 <p>
-                  Visit the most famous monument, Shore Temple which is made of granite in 8th century CE.
+                  Visit the iconic Shore Temple, an impressive granite monument dating back to the 8th century CE and overlooking the Bay of Bengal.
                 </p>
+
                 <p className="mt-2">
-                 Later you can visit Pancha Ratha which is a set of 5 different monuments each is named after Pandavas of epic ”Mahabharat” & their family. Then you can visit Cave Temple which is located on the hillock of the town.
+                  Continue to Pancha Rathas, a group of five monolithic monuments traditionally named after the Pandavas and Draupadi from the Mahabharata. You can also explore the ancient cave temples carved into the rocky landscape of Mahabalipuram.
                 </p>
               </div>
+
             </div>
+
             <div>
               <p className="font-semibold text-[14px]">Next stop: Mumbai</p>
-              <p className="text-[12px] sm:text-[13px] font-[300] text-gray-700">A 2-hour flight to Mumbai.</p>
+              <p className="text-[12px] sm:text-[13px] font-[300] text-gray-700">
+                Transfer to Chennai Airport for your onward flight to Mumbai. Airport transfer and flight schedule to be confirmed.
+              </p>
             </div>
 
           </div>
 
-          {/* ================= Day 15-16: Mumbai ================= */}
+          {/* ================= Day 15-16: Mumbai ================= */}    
           <div className="bg-white rounded-md shadow-sm border border-[#eee7dd] p-6 space-y-5">
 
             <h3 className="text-[17px] md:text-lg font-medium text-red-500">
-              Day 15-16: Mumbai
+              Day 15–16: Mumbai
             </h3>
 
             <div className="text-gray-700 text-[12px] md:text-[13px] font-[300] leading-relaxed text-justify">
               <p className="mt-2">
-               Dive in Mumbai’s busy life. Visit Gateway of India, which is the most famous tourist attraction.
+                Experience the vibrant energy of Mumbai, India's bustling financial and cultural capital. Begin your sightseeing with the iconic Gateway of India, one of the city's most recognised landmarks overlooking the Arabian Sea.
               </p>
             </div>
+
             <div className="grid md:grid-cols-[0.85fr_1.15fr] gap-5 md:gap-6 items-start">
 
               <div className="w-full flex justify-center">
                 <div className="relative h-[240px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
                   <Image
                     src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779536956/i9_papjom.png"
-                    alt="Gateway of India and historic landmarks in Mumbai"
+                    alt="Gateway of India and historic architectural landmarks in Mumbai"
                     fill
+                    sizes="(max-width: 768px) 100vw, 40vw"
                     className="object-cover"
                   />
                 </div>
@@ -382,17 +434,23 @@ export default function Itinerary() {
 
               <div className="text-gray-700 text-[12px] md:text-[13px] font-[300] leading-relaxed text-justify">
                 <p>
-                  Next you can head to Taj Mahal Palace Hotel followed by Victoria Terminus station. It is a world heritage site & historic railway station. It has great artwork of Victorian-Gothic style of architecture. You can also visit Mani Bhawan, Haji Ali & Jain temple. You can alsi visit Dharavi, an area where famous movie shoot happens including Oscar-winning “Slumdog Millionaire”.
+                  Continue to the magnificent Taj Mahal Palace Hotel and Chhatrapati Shivaji Maharaj Terminus, a UNESCO World Heritage Site renowned for its impressive Victorian Gothic architecture. You can also visit Mani Bhavan, a museum associated with Mahatma Gandhi's life, Haji Ali Dargah and a local Jain temple.
+                </p>
+
+                <p className="mt-2">
+                  You may also explore Dharavi to learn about its vibrant community, local businesses and small-scale industries through a responsible guided visit.
                 </p>
               </div>
-            </div>
-          </div>          
 
-          {/* ================= Day 12 ================= */}
+            </div>
+
+          </div>
+          
+          {/* ================= Day 12 ================= */}       
           <div className="bg-white rounded-md shadow-sm border border-[#eee7dd] p-6 space-y-5">
 
             <h3 className="text-[17px] md:text-lg font-medium text-red-500">
-              Day 12: Farewell and Departure
+              Day 16: Farewell and Departure
             </h3>
 
             <div className="grid md:grid-cols-[0.85fr_1.15fr] gap-5 md:gap-6 items-start">
@@ -401,21 +459,23 @@ export default function Itinerary() {
                 <div className="relative h-[240px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
                   <Image
                     src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779526015/farewal_quhndt.jpg"
-                    alt="Airport departure after a South India heritage tour"
+                    alt="Airport departure at the end of a South India cultural tour"
                     fill
+                    sizes="(max-width: 768px) 100vw, 40vw"
                     className="object-cover"
                   />
                 </div>
               </div>
 
               <p className="text-gray-700 text-[12px] md:text-[13px] font-[300] leading-relaxed text-justify">
-                After discovering & exploring & taking back the beautiful memories from India, you’re all set ready for your journey back to your home. Your dedicated driver will ensure you reach the airport promptly on time, in accordance with your flight schedule.
-                Safe travels!
+                After an unforgettable journey through South India's cultural heritage, historic temples, scenic landscapes and vibrant cities, it's time to say goodbye. Your dedicated driver will transfer you to the airport in accordance with your flight schedule, ensuring a smooth departure. We hope you take home wonderful memories of India.
+                <span className="block mt-2 font-medium">Safe travels!</span>
               </p>
 
             </div>
 
           </div>
+
 
         </div>
       </div>

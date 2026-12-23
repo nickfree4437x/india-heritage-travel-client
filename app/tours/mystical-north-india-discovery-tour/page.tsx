@@ -34,13 +34,15 @@ export const metadata: Metadata = {
 
   keywords: [
     "North India Tour Package",
+    "North India Discovery Tour",
     "North India Tour",
     "North India Travel Package",
     "North India Cultural Tour",
     "North India Heritage Tour",
     "North India Spiritual Tour",
     "Delhi Agra Jaipur Varanasi Tour",
-    "Golden Triangle and Varanasi Tour",
+    "Varanasi Ganga Aarti",
+    "Khajuraho Temple Tour",
   ],
 
   alternates: {

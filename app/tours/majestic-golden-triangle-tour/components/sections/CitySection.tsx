@@ -49,6 +49,7 @@ export default function CitySection({ id, title, description, image, alt }: Prop
           alt={alt}
           width={1200}
           height={800}
+          sizes="(max-width: 768px) 100vw, 960px"
           className="w-full h-auto max-h-[500px] object-cover"
         />
       </div>

@@ -19,11 +19,11 @@ export default function ExcludedServices() {
   // ==========================================================================
 
   const excludedServicesList = [
-    "Flights: International or Domestic",
-    "Drinks: Unless specified",
+    "	Flights: International and domestic airfare",
+    "Drinks: Not included unless specified",
     "Visa: Obtain your Indian visa independently",
-    "Meals: Not specified",
-    "Tips: Housekeeping, bellboys",
+    "Meals: Not included unless specified",
+    "Tips: Tips for hotel staff, drivers and guides",
     "Insurance: Travel insurance required",
     "Expenses: Laundry, telephone bills",
     "Entrance: Monument fees",
@@ -55,26 +55,24 @@ export default function ExcludedServices() {
         {/* ====================================================================
             ACCORDION HEADER
         ==================================================================== */}
-        <div
-          className="flex justify-between items-center cursor-pointer group"
-          onClick={toggleAccordion}
+        <button
+          type="button"
+          onClick={() => setOpen((prev) => !prev)}
+          aria-expanded={open}
+          className="w-full flex justify-between items-center text-left group"
         >
           <h2 className="text-[16px] md:text-[18px] font-medium text-[#AF956C] tracking-[0.01em]">
             Excluded Services in this Journey
           </h2>
 
-          {/* Chevron Icon with rotation animation */}
-          <div
-            className={`transition-transform duration-500 ${
+          <ChevronDown
+            size={20}
+            aria-hidden="true"
+            className={`text-[#A38664] transition-transform duration-500 group-hover:scale-110 ${
               open ? "rotate-180" : "rotate-0"
             }`}
-          >
-            <ChevronDown
-              size={20}
-              className="text-[#A38664] group-hover:scale-110 transition"
-            />
-          </div>
-        </div>
+          />
+        </button>
 
         {/* ====================================================================
             ACCORDION CONTENT (Smooth Expand/Collapse)

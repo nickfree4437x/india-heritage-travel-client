@@ -36,7 +36,7 @@ export default function Hero() {
         
         <p className="
           text-white
-          text-[12px] sm:text-[13px] md:text-[14.5px]
+          text-[12px] sm:text-[13px] md:text-[13.5px]
           font-light
           leading-relaxed
           mb-6

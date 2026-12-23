@@ -31,8 +31,24 @@ export default function HeroSection() {
           opacity-0 translate-y-10
           animate-[fadeUp_1.2s_ease-out_0.3s_forwards]
         ">
-          Diwali Festival Tour India, Celebrate the Festival of Lights
+          Diwali Festival Tour India
         </h1>
+        <p
+          className="
+            max-w-2xl
+            text-[12px]
+            sm:text-[13px]
+            md:text-[13.5px]
+            font-light
+            text-white/95
+            leading-relaxed
+            mb-6
+            [text-shadow:0_1px_8px_rgba(0,0,0,0.35)]
+          "
+        >
+          Experience a Diwali Festival Tour in India with traditional Diwali celebrations, 
+          vibrant cultural experiences, and unforgettable Festival of Lights festivities.
+        </p>
       </div>
     </section>
   );

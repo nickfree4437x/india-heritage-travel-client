@@ -64,7 +64,7 @@ export default function ContactHero() {
             max-w-2xl
             text-[12px]
             sm:text-[13px]
-            md:text-[14px]
+            md:text-[13.5px]
             font-light
             text-white/95
             leading-relaxed

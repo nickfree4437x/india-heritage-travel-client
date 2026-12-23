@@ -29,7 +29,7 @@ export default function Hero() {
       {/* ====================================================================
           GRADIENT OVERLAY
       ==================================================================== */}
-      <div className="absolute inset-0 bg-gradient-to-b from-black/50 Image via-black/25 to-black/55" />
+      <div className="absolute inset-0 bg-gradient-to-b from-black/50 via-black/25 to-black/55" />
 
       {/* ====================================================================
           CONTENT SECTION WITH FADE UP ANIMATION
@@ -38,7 +38,7 @@ export default function Hero() {
         <h1
           className="
             max-w-[90%] sm:max-w-[650px] md:max-w-[700px]
-            text-2xl sm:text-3xl md:text-4xl
+            text-3xl md:text-4xl
             font-[600]
             leading-[1.15]
             tracking-[0.02em] sm:tracking-[0.03em] md:tracking-[0.04em]
@@ -52,6 +52,22 @@ export default function Hero() {
           <span className="sm:hidden"> </span>
            India
         </h1>
+        <p
+          className="
+            max-w-2xl
+            text-[12px]
+            sm:text-[13px]
+            md:text-[13.5px]
+            font-light
+            text-white/95
+            leading-relaxed
+            mb-6
+            [text-shadow:0_1px_8px_rgba(0,0,0,0.35)]
+          "
+          >
+          Discover India's iconic Golden Triangle through the historic landmarks, royal heritage, 
+          vibrant culture, and timeless charm of Delhi, Agra, and Jaipur.
+        </p>
       </div>
     </section>
   );

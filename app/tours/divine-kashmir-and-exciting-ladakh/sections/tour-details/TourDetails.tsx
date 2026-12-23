@@ -10,14 +10,14 @@ export default function TourDetails() {
     {
       id: "srinagar",
       title: "Srinagar - Heaven on Earth",
-      desc: "Famous as the summer capital of Jammu & Kashmir, Srinagar lies in the Kashmir Valley on the banks of the Jhelum River, a tributary of the Indus River. Its lush green gardens, scenic lakes, and traditional houseboats make it one of the most beautiful destinations in Kashmir.",
+      desc: "Known as the summer capital of Jammu & Kashmir, Srinagar lies in the Kashmir Valley along the banks of the Jhelum River, a tributary of the Indus River. Its lush gardens, scenic lakes, and traditional houseboats make it one of Kashmir’s most captivating destinations.",
       img: "https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779540914/srinagar_zafajb.jpg",
       alt: "Srinagar Kashmir featuring Dal Lake houseboats Mughal gardens and scenic mountain views"
     },
     {
       id: "gulmarg",
       title: "Gulmarg - Meadow of Flowers",
-      desc: "Gulmarg is a picturesque town in Jammu & Kashmir, famous for its natural beauty, winter activities, and vibrant summer meadows. Known as the 'Meadow of Flowers', it offers skiing, scenic mountain landscapes, and the famous Gulmarg Gondola. The destination is also home to one of the world's highest green golf courses.",
+      desc: "Gulmarg is a picturesque town in Jammu & Kashmir, famous for its natural beauty, winter activities, and vibrant summer meadows. Known as the 'Meadow of Flowers', it offers skiing, scenic mountain landscapes, and the famous Gulmarg Gondola. The destination is also home to one of the world's highest golf courses.",
       img: "https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779540951/gulmarg_w3f0qc.jpg",
       alt: "Gulmarg Kashmir with snow-covered mountains gondola rides and alpine meadows"
     },
@@ -31,21 +31,21 @@ export default function TourDetails() {
     {
       id: "kargil",
       title: "Kargil - Himalayan Scenery & Cultural Heritage",
-      desc: "Located near the Line of Control with Pakistan, Kargil is known for its strategic importance and its role in the 1999 Kargil War. Surrounded by picturesque mountains and valleys, it connects Srinagar and Leh and offers a rich blend of history, culture, and Himalayan landscapes.",
+      desc: "Kargil is a historic town in Ladakh, known for its role in the 1999 Kargil War and its rich cultural heritage. Surrounded by dramatic mountains and valleys, it lies along the route connecting Srinagar and Leh and offers visitors a glimpse of the region’s history, culture, and Himalayan landscapes.",
       img: "https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779541031/kargil_ksszyf.jpg",
       alt: "Kargil Ladakh mountain landscapes historic valleys and Himalayan scenery"
     },
     {
       id: "leh",
       title: "Leh – Historic Town of Ladakh",
-      desc: "Situated on an altitude of 3,500 meters (11,500 ft) above sea level, Leh is famous for its stunning landscapes, vibrant monasteries & rich cultural heritage. Leh is also a gateway to the breathtaking beauty of Himalayas which offers attraction such as Leh Palace, Leh market & Shanti Stupa. It is also a hub for adventure activities like river rafting , mountain biking & trekking.",
+      desc: "Situated at an altitude of 3,500 meters (11,500 ft) above sea level, Leh is famous for its stunning landscapes, vibrant monasteries, and rich cultural heritage. It is a gateway to the breathtaking beauty of the Himalayas, with attractions such as Leh Palace, Leh Market, and Shanti Stupa. Leh is also a hub for adventure activities like river rafting, mountain biking, and trekking.",
       img: "https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779541070/leh_z68bqk.jpg",
       alt: "Leh Ladakh featuring Buddhist monasteries rugged mountains and high-altitude landscapes"
     },
     {
       id: "nubra",
       title: "Nubra Valley – High-Altitude Cold Desert",
-      desc: "Nubra Valley is famous for its sand dunes, monasteries, scenic landscapes, and traditional villages. Accessible Image via the Khardung La region, the valley is known for its double-humped Bactrian camels and the dramatic landscapes around the Shyok and Nubra rivers.",
+      desc: "Nubra Valley is famous for its sand dunes, monasteries, scenic landscapes, and traditional villages. Accessible via the Khardung La route, the valley is known for its double-humped Bactrian camels and the dramatic landscapes around the Shyok and Nubra rivers.",
       img: "https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779541110/nubra_pwgdy3.jpg",
       alt: "Nubra Valley Ladakh with sand dunes double-humped camels and mountain views"
     },

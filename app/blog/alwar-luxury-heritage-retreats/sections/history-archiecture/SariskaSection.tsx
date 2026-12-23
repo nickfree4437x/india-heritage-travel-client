@@ -1,10 +1,11 @@
 "use client";
 
 import Image from "next/image";
+import Link from "next/link";
 
 export default function SariskaSection() {
   return (
-    <section className="w-full bg-white py-4 md:py-3">
+    <section id="sariska" className="w-full bg-white py-4 md:py-3" style={{ scrollMarginTop: "80px" }}>
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Heading */}
         <div className="mb-1">
@@ -16,22 +17,56 @@ export default function SariskaSection() {
         {/* Content */}
         <div className="max-w-6xl">
           <p className="text-gray-700 leading-relaxed text-[12px] sm:text-[13px] md:text-[14.5px] font-light text-justify mb-2 md:mb-2">
-            The greatest strength that Alwar possesses compared to other historical cities is the presence 
-            of wildlife in its surroundings. Sariska Tiger Reserve covers an area of more than 1,200 square 
-            kilometers within its buffer, located in the Aravalli hills. The region was declared as a tiger 
-            reserve in 1978 and then as a national park in 1982. When the tigers disappeared from the reserve, 
-            in 2008, two tigers were introduced to this place by relocation from Ranthambhore using an air 
-            transfer method; their number reached 30 by 2023.
+            What sets Alwar apart from Rajasthan&apos;s busier heritage cities is its wildlife. According
+            to the{" "}
+            <a
+              href="https://ntca.gov.in/assets/uploads/briefnote/sariska.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-[#9A7A58] hover:text-[#7C5C38] underline underline-offset-2 transition-colors"
+            >
+              Sariska Tiger Reserve profile (NTCA)
+            </a>
+            , the reserve spans 1,203.34 sq km in the Aravalli hills (881.11 sq km core and 322.23 sq
+            km buffer). Declared a tiger reserve in 1978 and a national park in 1982, Sariska lost its
+            tigers by early 2005 before pioneering aerial translocations from Ranthambhore in 2008—marking{" "}
+            <a
+              href="https://newsonair.gov.in/union-minister-bhupender-yadav-congratulates-on-completion-of-18-years-of-tiger-reintroduction-in-sariska-tiger-reserve/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-[#9A7A58] hover:text-[#7C5C38] underline underline-offset-2 transition-colors"
+            >
+              18 years of tiger reintroduction
+            </a>{" "}
+            in June 2026, when the Union Environment Minister cited 53 tigers in the reserve (a July
+            2026{" "}
+            <a
+              href="https://theprint.in/india/rajasthans-tiger-population-rises-to-149-ranthambore-houses-nearly-50-pc-of-them/2999019/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-[#9A7A58] hover:text-[#7C5C38] underline underline-offset-2 transition-colors"
+            >
+              Rajasthan tiger count 2026
+            </a>{" "}
+            PTI report citing the Chief Wildlife Warden placed Sariska at 56 tigers).
           </p>
 
           <p className="text-gray-700 leading-relaxed text-[12px] sm:text-[13px] md:text-[14.5px] font-light text-justify mb-2 md:mb-3">
-            Tiger spots can be seen in the period of March to May when the animals usually come out looking 
-            for water, while one can enjoy the pleasant winter days at the park. Even without seeing a tiger, 
-            you can have a look at sambar, nilgai, leopard, and many other birds. The Pandu Pol Temple and 
-            spring and Siliserh forests are located nearby. The safaris are carried out during dawn and dusk, 
-            while the jeeps and canters are allowed entry into the Sariska Gates via certain zones that have 
-            a higher probability of encountering animals. The timing for the park, as well as the rates, is 
-            very frequent, and it can even be closed during monsoon times, so keep an eye on the timings.
+            Dry season months between March and May offer stronger wildlife visibility around waterholes,
+            while winter days are crisp and pleasant. Even without a tiger sighting, safaris reveal sambar,
+            nilgai, leopard, and rich birdlife alongside the forest spring and temple at Pandu Pol. Dawn
+            and dusk jeep or canter safaris enter via designated gates such as Sariska and Tehla. Note
+            that core zones close during the monsoon (in 2025, core zones were shut from July through
+            September and reopened on 1 October, while outer ranges remained open); check the Rajasthan
+            Forest Department booking portal for current slots and fees. For travellers pairing Sariska
+            with western Rajasthan&apos;s wilds, explore our{" "}
+            <Link
+              href="https://indiaheritagetravel.com/blog/jawai-travel-guide-leopard-country-rajasthan"
+              className="text-[#9A7A58] hover:text-[#7C5C38] underline underline-offset-2 transition-colors"
+            >
+              Jawai leopard country travel guide
+            </Link>
+            .
           </p>
 
         </div>
@@ -41,7 +76,7 @@ export default function SariskaSection() {
           <div className="relative h-[280px] md:h-[420px] lg:h-[600px] overflow-hidden rounded-sm">
             <Image
               src="https://res.cloudinary.com/dja5yspwr/image/upload/v1791789412/images_2_dvo5or.jpg"
-              alt="Sariska Tiger Reserve - wildlife safari in Aravalli hills near Alwar Rajasthan"
+              alt="Bengal tiger in Sariska Tiger Reserve amid the Aravalli hills near Alwar, Rajasthan"
               fill
               sizes="100vw"
               className="object-cover"

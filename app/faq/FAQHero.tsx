@@ -48,7 +48,7 @@ export default function FAQHero() {
         <p className="
           max-w-[650px]
           mb-6
-          text-[13px] sm:text-[14px] md:text-[15px]
+          text-[13px] sm:text-[14px] md:text-[13.5px]
           font-light
           leading-relaxed
         ">

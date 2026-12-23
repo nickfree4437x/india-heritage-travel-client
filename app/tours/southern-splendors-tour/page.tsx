@@ -32,18 +32,32 @@ export const metadata: Metadata = {
     "Explore South India's ancient temples, historic landmarks, traditional architecture, cultural heritage and scenic destinations on a memorable tour.",
 
   keywords: [
+    // Primary tour keywords
     "South India Heritage Tour",
     "South India Heritage Tour Package",
     "South India Tour Package",
-    "South India Temple Tour",
     "South India Cultural Tour",
     "South India Historical Tour",
-    "South India Heritage Travel",
-    "South India Architecture Tour",
-    "Ancient Temples South India",
+    "South India Temple Tour",
     "South India Sightseeing Tour",
     "South India Holiday Package",
-    "UNESCO Heritage Tour India",
+
+    // Destination-based keywords
+    "Mumbai Heritage Tour",
+    "Cochin Heritage Tour",
+    "Alleppey Backwaters Tour",
+    "Kerala Backwaters Tour",
+    "Thekkady Wildlife Tour",
+    "Thekkady Spice Plantation Tour",
+    "Periyar National Park Tour",
+    "Munnar Tea Gardens Tour",
+    "Ooty Hill Station Tour",
+    "Mysore Heritage Tour",
+    "Mysore Palace Tour",
+    "Hoysala Heritage Tour",
+    "Hassan Heritage Tour",
+    "Hampi Heritage Tour",
+    "Hampi UNESCO World Heritage Site",
   ],
 
   alternates: {

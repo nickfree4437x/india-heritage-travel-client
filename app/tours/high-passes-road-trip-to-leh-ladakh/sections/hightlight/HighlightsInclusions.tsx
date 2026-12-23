@@ -26,12 +26,12 @@ export default function HighlightsInclusions() {
 
   // Inclusions data with icons
   const inclusions = [
-    { icon: Hotel, text: "14 nights, chosen hotels" },
-    { icon: Car, text: "Local driver, guide" },
+    { icon: Hotel, text: "14 Nights Hotel Accommodations" },
+    { icon: Car, text: "Private Driver & Guide" },
     { icon: Utensils, text: "Daily breakfast" },
-    { icon: CreditCard, text: "All costs covered" },
-    { icon: Wifi, text: "In car Wi-fi" },
-    { icon: CookingPot, text: "Cooking classes, dinner" },
+    { icon: CreditCard, text: "All Included Tour Costs" },
+    { icon: Wifi, text: "In-Car Wi-Fi" },
+    { icon: CookingPot, text: "Cooking Classes & Dinner" },
     { icon: Plane, text: "Airport transfer" },
     { icon: Bus, text: "Local travel experiences" },
   ];

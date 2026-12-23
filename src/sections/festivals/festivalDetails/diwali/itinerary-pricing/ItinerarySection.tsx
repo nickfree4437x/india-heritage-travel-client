@@ -444,7 +444,7 @@ export default function ItinerarySection() {
                      Time to say goodbye. Your driver will be there on time, make sure you&apos;re comfortable, and get you to the airport without any stress.
                     </li>
                     <li>
-                     We hope you leave with a heart full of stories, and maybe some colour still lingering in your hair from Holi.
+                     We hope you leave with a heart full of stories, cherished memories, and the warmth of India's unforgettable Diwali celebrations.
                     </li>
                     <li>
                       See you next time.

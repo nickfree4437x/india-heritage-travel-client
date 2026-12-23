@@ -14,7 +14,7 @@ export default function Thekkady() {
       {/* Description */}
       <div className="text-gray-700 mb-4 sm:mb-5 md:mb-6 leading-relaxed font-[300] text-[12px] sm:text-[13px] md:text-[14px] text-justify space-y-3 sm:space-y-4">
         <p>
-          Located in the Idukki district of Kerela, Thekkady is a beautiful hill station adorned with lush greenery, amazing landscapes & diverse wildlife. Here is the <span className="font-medium">famous Periyar National Park</span>, which is a sanctuary that has variety of animals which are even exotic in their natural habitat. The beautiful Periyar lake which is located within the park have the facilities of boat cruises which offers travellers unique experience to watch wildlife along the water edges.
+          Located in the Idukki district of Kerala, Thekkady is a beautiful hill station adorned with lush greenery, amazing landscapes & diverse wildlife. Here is the <span className="font-medium">famous Periyar National Park</span>, which is a sanctuary that has variety of animals which are even exotic in their natural habitat. The beautiful Periyar lake which is located within the park have the facilities of boat cruises which offers travellers unique experience to watch wildlife along the water edges.
         </p>
 
         <p>
@@ -29,6 +29,7 @@ export default function Thekkady() {
           alt="Periyar Lake and lush green landscapes in Thekkady, Kerala"
           width={1200}
           height={800}
+          sizes="(max-width: 768px) 100vw, 960px"
           className="w-full h-auto max-h-[500px] object-cover"
         />
       </div>

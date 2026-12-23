@@ -17,7 +17,7 @@ export default function AyurvedaOverview() {
         <div className="text-gray-700 text-[12px] md:text-[13px] font-[300] leading-relaxed text-justify">
           
           <p>
-            Ayurveda, a natural health system, originated more than 3,000 years ago in India. 
+            Ayurveda, a traditional system of medicine, originated more than 3,000 years ago in India. 
             The term “Ayurveda” combines “ayur” (life) and “veda” (knowledge), meaning 
             “knowledge of life.” It believes that disease results from imbalances in one’s 
             consciousness, emphasizing lifestyle changes and natural therapies to restore 

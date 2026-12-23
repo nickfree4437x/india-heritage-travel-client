@@ -5,18 +5,21 @@ import Image from "next/image";
 const cityData = [
   {
     name: "Luxury Travel Tips",
+    alt: "Luxury heritage hotel terrace and lakeside stay in Alwar, Rajasthan",
     description:
       `Opt for either lakeside or fort accommodation, get a personal vehicle and a guide to take you around, and ask for a sundowner either on the lake or on the terrace. Newlyweds can opt to spend their honeymoon one night in heritage accommodation and another near Sariska.`,
     image: "https://res.cloudinary.com/dja5yspwr/image/upload/v1786768183/pexels-manishjangid-36470620_u9xwwx.jpg",
   },
   {
     name: "Family Travel Tips",
-    description: 
-      `Children enjoy the boat rides and safari, and the museum is easy to navigate. Choose daytime safari slots, carry water, and note that hill-fort climbs and lake edges need supervision.`,
+    alt: "Family boat ride and daytime wildlife safari planning in Alwar and Sariska",
+    description:
+      `Children enjoy the boat rides and safari, and the museum is easy to navigate. Choose daytime safari slots, carry water, and note that hill fort climbs and lake edges need supervision.`,
     image: "https://res.cloudinary.com/dja5yspwr/image/upload/v1786170800/pexels-aysegul-aytoren-46790226-38610320_br3ahy.jpg",
   },
   {
     name: "Solo Female Traveler Tips",
+    alt: "Safe solo female heritage travel across Alwar, Rajasthan",
     description:
       `Alwar is a tiny and peaceful city. Wear conservative clothing while in town, get around with an approved driver, book safe accommodation and communicate your intentions. Women-Safe Tours in India can create safe itineraries for women with reliable drivers, guides and accommodation.`,
     image: "https://res.cloudinary.com/dja5yspwr/image/upload/v1786170691/pexels-silverkblack-23225185_jgt9d1.jpg",
@@ -27,7 +30,7 @@ export default function CityBreakdown() {
   return (
     <section className="w-full bg-white py-2 md:py-5">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-    
+
         {/* Grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6">
           {cityData.map((city) => (
@@ -40,7 +43,7 @@ export default function CityBreakdown() {
                 {city.image ? (
                   <Image
                     src={city.image}
-                    alt={city.name}
+                    alt={city.alt}
                     fill
                     className="object-cover group-hover:scale-105 transition-transform duration-500"
                   />
@@ -61,8 +64,8 @@ export default function CityBreakdown() {
               {/* Content */}
               <div className="mt-2">
                 <p className="text-[10px] sm:text-[11px] text-gray-600 font-light">
-                    Image via pexels
-                  </p>
+                  Image via pexels
+                </p>
                 {/* City Name (Desktop) */}
                 <h3 className="hidden mt-3 md:flex text-[14px] md:text-[16px] font-bold text-[#2c2c2c] mb-2 items-center gap-2">
                   {city.name}

@@ -52,7 +52,7 @@ export default function PricingSection() {
             tracking-wide
             mb-4 sm:mb-6
           ">
-            PHoli Festival Tour Pricing
+            Holi Festival Tour Pricing
           </h2>
         </div>
 

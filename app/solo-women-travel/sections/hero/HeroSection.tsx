@@ -51,7 +51,7 @@ export default function Hero() {
             <p className="
               max-w-[520px]
               text-left
-              text-[11.5px] sm:text-[12.5px] md:text-[13px]
+              text-[11.5px] sm:text-[12.5px] md:text-[13.5px]
               leading-[1.5]
               tracking-[0.03em]
               text-white/82

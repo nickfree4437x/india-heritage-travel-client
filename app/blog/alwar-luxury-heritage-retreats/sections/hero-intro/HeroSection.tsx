@@ -10,7 +10,10 @@ import BlogBreadcrumb from "@/src/common/Breadcrumb/BlogBreadcrumb";
 
 export default function HeroSection() {
   const shareUrl = "https://indiaheritagetravel.com/blog/alwar-luxury-heritage-retreats";
-  const shareTitle = "Alwar Luxury Heritage Retreats: Forgotten Palaces, Wild Aravallis and Royal Stays";
+  const shareTitle = "Alwar Luxury Heritage Hotels and Retreats: Forgotten Palaces, Wild Aravallis and Royal Stays";
+  const encodedUrl = encodeURIComponent(shareUrl);
+  const encodedTitle = encodeURIComponent(shareTitle);
+  const encodedWhatsappText = encodeURIComponent(`${shareTitle} ${shareUrl}`);
 
   return (
     <section className="w-full bg-white">
@@ -18,7 +21,7 @@ export default function HeroSection() {
       <div className="relative h-[68vh] sm:h-[78vh] lg:h-[88vh] w-full overflow-hidden">
         <Image
           src="https://res.cloudinary.com/dja5yspwr/image/upload/v1791786064/pexels-jatin-chaudhary-820545799-34548994_bizxlx.jpg"
-          alt="Alwar Luxury Heritage Retreats: Forgotten Palaces, Wild Aravallis and Royal Stays"
+          alt="Siliserh Lake Palace beside its lake among the Aravalli hills near Alwar, Rajasthan, at golden hour"
           fill
           priority
           sizes="100vw"
@@ -30,7 +33,7 @@ export default function HeroSection() {
       </div>
 
       {/* Breadcrumb */}
-      <BlogBreadcrumb title="Alwar Luxury Heritage Retreats: Forgotten Palaces, Wild Aravallis and Royal Stays" />
+      <BlogBreadcrumb title="Alwar Luxury Heritage Hotels and Retreats: Forgotten Palaces, Wild Aravallis and Royal Stays" />
 
       {/* Content */}
       <div className="max-w-6xl mx-auto px-5 sm:px-6 lg:px-10">
@@ -44,8 +47,8 @@ export default function HeroSection() {
             max-w-6xl
             mx-auto
           ">
-            Alwar Luxury Heritage Retreats:
-            <br/>
+            Alwar Luxury Heritage Hotels and Retreats:
+            <br />
             Forgotten Palaces, Wild Aravallis and Royal Stays
           </h1>
 
@@ -59,8 +62,8 @@ export default function HeroSection() {
             mx-auto
             font-light
           ">
-            Discover Alwar's luxury heritage retreats, royal palaces, Siliserh Lake Palace, Hill Fort 
-            Kesroli, Tijara Fort-Palace and Sariska Tiger Reserve in this complete Rajasthan travel guide.
+            Discover luxury heritage hotels in Alwar, Rajasthan: Siliserh Lake Palace, Hill Fort
+            Kesroli, Tijara Fort Palace, Amanbagh, Bala Quila, City Palace and Sariska Tiger Reserve.
           </p>
 
           {/* Divider Line */}
@@ -100,7 +103,7 @@ export default function HeroSection() {
               <div className="flex items-center gap-4 text-black">
                 {/* Facebook */}
                 <Link
-                  href={`https://www.facebook.com/sharer/sharer.php?u=${shareUrl}`}
+                  href={`https://www.facebook.com/sharer/sharer.php?u=${encodedUrl}`}
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="Share this article on Facebook"
@@ -111,7 +114,7 @@ export default function HeroSection() {
 
                 {/* Twitter */}
                 <Link
-                  href={`https://twitter.com/intent/tweet?url=${shareUrl}&text=${shareTitle}`}
+                  href={`https://twitter.com/intent/tweet?url=${encodedUrl}&text=${encodedTitle}`}
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="Share this article on Twitter"
@@ -122,7 +125,7 @@ export default function HeroSection() {
 
                 {/* WhatsApp */}
                 <Link
-                  href={`https://wa.me/?text=${shareTitle} ${shareUrl}`}
+                  href={`https://wa.me/?text=${encodedWhatsappText}`}
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="Share this article on WhatsApp"
@@ -133,7 +136,7 @@ export default function HeroSection() {
 
                 {/* Pinterest */}
                 <Link
-                  href={`https://pinterest.com/pin/create/button/?url=${shareUrl}&description=${shareTitle}`}
+                  href={`https://pinterest.com/pin/create/button/?url=${encodedUrl}&description=${encodedTitle}`}
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="Share this article on Pinterest"

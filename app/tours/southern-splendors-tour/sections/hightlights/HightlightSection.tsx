@@ -1,3 +1,4 @@
+
 "use client";
 
 import {
@@ -13,7 +14,6 @@ import {
 } from "lucide-react";
 
 export default function HighlightsInclusions() {
-  // Highlights data
   const highlights = [
     "Cochin: A Tapestry of Time and Trade",
     "Kerala Backwaters Cruise",
@@ -24,33 +24,36 @@ export default function HighlightsInclusions() {
     "UNESCO World Heritage Sites",
   ];
 
-  // Inclusions data with icons
   const inclusions = [
-    { icon: Hotel, text: "6 nights, chosen hotels" },
-    { icon: Car, text: "Local driver, guide" },
+    { icon: Hotel, text: "6 nights in selected hotels" },
+    { icon: Car, text: "Local driver and guide" },
     { icon: Utensils, text: "Daily breakfast" },
-    { icon: CreditCard, text: "All costs covered" },
-    { icon: Wifi, text: "In Car Wi-fi" },
-    { icon: ChefHat, text: "Cooking classes, dinner" },
-    { icon: Plane, text: "Airport transfer" },
-    { icon: Bus, text: "Delhi rickshaw" },
+    { icon: CreditCard, text: "All applicable costs covered" },
+    { icon: Wifi, text: "In-car Wi-Fi" },
+    { icon: ChefHat, text: "Cooking class and dinner" },
+    { icon: Plane, text: "Airport transfers" },
+    { icon: Bus, text: "Delhi rickshaw ride" },
   ];
 
   return (
     <section>
       <div className="max-w-5xl mx-auto">
-        <div className="grid md:grid-cols-2 gap-10">
+        <div className="grid md:grid-cols-2 gap-6 md:gap-10">
+
           {/* Highlights */}
           <div className="bg-white rounded-md shadow-sm border border-[#eee7dd] p-6">
-            <h2 className="text-[18px] md:text-[20px] font-medium mb-5 text-center tracking-[0.02em]">
-              Highlights
+            <h2 className="text-lg md:text-xl font-medium mb-5 text-center tracking-[0.02em]">
+              Tour Highlights
             </h2>
 
-            <ul className="space-y-1.5 text-gray-700 text-xs font-light">
+            <ul className="space-y-3 text-gray-700 text-sm font-light">
               {highlights.map((item, index) => (
-                <li key={index} className="flex items-center gap-2">
-                  <Check className="text-[#AF956C]" size={16} />
-                  {item}
+                <li key={index} className="flex items-start gap-2.5">
+                  <Check
+                    className="text-[#AF956C] shrink-0 mt-0.5"
+                    size={16}
+                  />
+                  <span>{item}</span>
                 </li>
               ))}
             </ul>
@@ -58,17 +61,25 @@ export default function HighlightsInclusions() {
 
           {/* Inclusions */}
           <div className="bg-white rounded-md shadow-sm border border-[#eee7dd] p-6">
-            <h2 className="text-[18px] md:text-[20px] font-medium mb-5 text-center tracking-[0.02em]">
-              Inclusions
+            <h2 className="text-lg md:text-xl font-medium mb-5 text-center tracking-[0.02em]">
+              Tour Inclusions
             </h2>
 
-            <div className="grid grid-cols-4 gap-y-6 gap-x-4 text-center">
+            <div className="grid grid-cols-2 sm:grid-cols-4 gap-x-4 gap-y-7 text-center">
               {inclusions.map((item, index) => {
                 const Icon = item.icon;
+
                 return (
-                  <div key={index} className="flex flex-col items-center gap-1.5">
-                    <Icon size={18} className="text-[#AF956C]" />
-                    <p className="text-[11px] leading-tight font-light">
+                  <div
+                    key={index}
+                    className="flex flex-col items-center justify-start gap-2"
+                  >
+                    <Icon
+                      size={20}
+                      className="text-[#AF956C]"
+                      strokeWidth={1.7}
+                    />
+                    <p className="text-xs leading-relaxed font-light text-gray-700">
                       {item.text}
                     </p>
                   </div>
@@ -76,6 +87,7 @@ export default function HighlightsInclusions() {
               })}
             </div>
           </div>
+
         </div>
       </div>
     </section>

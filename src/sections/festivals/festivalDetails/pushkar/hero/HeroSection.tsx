@@ -44,6 +44,22 @@ export default function HeroSection() {
         >
           Pushkar Camel Fair<br/> Tour India
         </h1>
+        <p
+          className="
+            max-w-2xl
+            text-[12px]
+            sm:text-[13px]
+            md:text-[13.5px]
+            font-light
+            text-white/95
+            leading-relaxed
+            mb-6
+            [text-shadow:0_1px_8px_rgba(0,0,0,0.35)]
+          "
+        >
+          Experience the vibrant Pushkar Camel Fair in Rajasthan with our cultural tour 
+          featuring traditional festivities, camel trading, and authentic local experiences.
+        </p>
       </div>
     </section>
   );

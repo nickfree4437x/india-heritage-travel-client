@@ -14,8 +14,8 @@ export default function Munnar() {
       {/* Description */}
       <div className="text-gray-700 mb-4 sm:mb-5 md:mb-6 leading-relaxed font-[300] text-[12px] sm:text-[13px] md:text-[14px] text-justify space-y-3 sm:space-y-4">
         <p>
-          Munnar, the mesmerising hill-station in the <span className="font-medium">Western Ghats of Kerala</span>, 
-          is famous for its amazing rolling hills, cool climate, beautiful valleys & tea plantation. Also referred to as the "Kashmir of South India", it's a place of natural beauty. Located along the banks of three beautiful rivers – Madupetti, Nallathanni, and Periavaru, Munnar also have vast tea plantations & natural bird sanctuaries. Here you can also explore the tea museums & factories to learn more about the process of tea production. It have a rich biodiversity & breath-taking scenery, makes it a perfect getaway for trekkers & nature lovers.
+          Munnar, the mesmerising hill station in the <span className="font-medium">Western Ghats of Kerala</span>, 
+          is famous for its amazing rolling hills, cool climate, beautiful valleys & tea plantations. Also referred to as the "Kashmir of South India", it's a place of natural beauty. Located along the banks of three beautiful rivers – Madupetti, Nallathanni, and Periavaru, Munnar also have vast tea plantations & natural bird sanctuaries. Here you can also explore the tea museums & factories to learn more about the process of tea production. It have a rich biodiversity & breath-taking scenery, makes it a perfect getaway for trekkers & nature lovers.
         </p>
       </div>
 
@@ -26,6 +26,7 @@ export default function Munnar() {
           alt="Munnar tea plantations and scenic hills in Kerala"
           width={1200}
           height={800}
+          sizes="(max-width: 768px) 100vw, 960px"
           className="w-full h-auto max-h-[500px] object-cover"
         />
       </div>

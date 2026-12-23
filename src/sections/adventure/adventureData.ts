@@ -46,7 +46,7 @@ export const triangle = [
   },
   {
     title: "Royal Triangle Odyssey Tour",
-    img: "https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779534211/oddessey_qgank7.jpg",
+    img: "https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779534877/trail-tour_ypzior.png",
     days: "Days: 08",
     desc: "Explore historic cities, cultural heritage, and spiritual experiences from the Taj Mahal to Varanasi’s ghats.",
     link: "/tours/royal-triangle-odyssey-tour",

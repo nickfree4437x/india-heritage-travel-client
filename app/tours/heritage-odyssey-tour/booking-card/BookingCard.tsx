@@ -39,7 +39,7 @@ export default function BookingCard() {
           leading-snug
           tracking-[0.01em]
         ">
-          Heritage Odyssey: North to South India Tour
+          Heritage Odyssey Tour India
         </h3>
 
         {/* Price Label */}
@@ -62,15 +62,15 @@ export default function BookingCard() {
         ">
           <li className="flex justify-between items-center">
             <span>Pocket Friendly</span>
-            <span className="text-gray-700">₹45,000</span>
+            <span className="text-gray-700">$488 USD</span>
           </li>
           <li className="flex justify-between items-center">
             <span>Semi Luxury</span>
-            <span className="text-gray-700">₹65,000</span>
+            <span className="text-gray-700">$705 USD</span>
           </li>
           <li className="flex justify-between items-center">
             <span>Luxury</span>
-            <span className="text-gray-700">₹95,000</span>
+            <span className="text-gray-700">$1,030 USD</span>
           </li>
         </ul>
 

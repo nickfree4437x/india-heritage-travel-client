@@ -30,14 +30,24 @@ export const metadata: Metadata = {
     "Explore Kashmir and Ladakh with Srinagar, Leh, Pangong Lake, Nubra Valley, Himalayan monasteries and scenic landscapes on a memorable journey.",
 
   keywords: [
+    "Kashmir and Ladakh Tour Package",
+    "Kashmir Ladakh Tour Package",
     "Kashmir Tour Package",
     "Ladakh Tour Package",
     "Kashmir and Ladakh Tour",
     "Kashmir Ladakh Trip",
+    "Kashmir Ladakh Holiday Package",
     "Leh Ladakh Tour Package",
+    "Srinagar to Leh Tour",
     "Srinagar Leh Tour",
+    "Kashmir Ladakh Combo Tour",
+    "Kashmir Ladakh Tour by Road",
     "Pangong Lake Tour",
     "Nubra Valley Tour",
+    "Srinagar Gulmarg Pahalgam Tour",
+    "Kargil Leh Tour",
+    "Kashmir Ladakh Road Trip",
+    "Kashmir Ladakh Travel Package",
   ],
 
   alternates: {

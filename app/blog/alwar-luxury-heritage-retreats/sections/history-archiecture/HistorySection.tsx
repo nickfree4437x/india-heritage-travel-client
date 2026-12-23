@@ -4,7 +4,7 @@ import Image from "next/image";
 
 export default function HistorySection() {
   return (
-    <section className="w-full bg-white py-0.5 md:py-0">
+    <section id="history" className="w-full bg-white py-0.5 md:py-0" style={{ scrollMarginTop: "80px" }}>
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Heading */}
         <div className="mb-1">
@@ -16,24 +16,33 @@ export default function HistorySection() {
         {/* Content */}
         <div className="max-w-6xl">
           <p className="text-gray-700 leading-relaxed text-[12px] sm:text-[13px] md:text-[14.5px] font-light text-justify mb-2 md:mb-2">
-            This place is old indeed. It belongs to the Matsya kingdom and has been ruled by various Rajput 
-            clans, such as Nikumbhs and Yaduvanshis. The Nikumbh Rajputs have built a massive hill fort, 
-            located above the city. The legend holds that it has once welcomed the Mughal emperors Babur 
-            and Jahangir.
+            Alwar&apos;s past stretches back to the ancient Matsya kingdom and later rule by Rajput
+            clans such as the Nikumbhs and Yaduvanshis. Nikumbh Rajputs built{" "}
+            <a
+              href="https://www.incredibleindia.gov.in/en/rajasthan/alwar/bala-quila"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-[#9A7A58] hover:text-[#7C5C38] underline underline-offset-2 transition-colors"
+            >
+              Bala Quila on Incredible India
+            </a>{" "}
+            above the town, a hilltop fortress later strengthened by Hasan Khan Mewati in the 16th century.
           </p>
 
           <p className="text-gray-700 leading-relaxed text-[12px] sm:text-[13px] md:text-[14.5px] font-light text-justify mb-2 md:mb-3">
-            The city of Alwar is relatively new. The princely state was founded in 1770 when Pratap Singh 
-            Naruka, beginning as a jagirdar, took control of the hill fort in 1775. His successor, Bakhtawar 
-            Singh, lost a battle against neighbouring Jaipur and signed a treaty - brokered by the East India 
-            Company - making Alwar one of the first Rajput states to enter the British alliance.
+            The modern princely state of Alwar was founded in 1775 when Pratap Singh Naruka captured
+            Bala Quila on 23 November 1775 and established his capital. Under his successor Bakhtawar
+            Singh—who commissioned the City Palace in 1791—Alwar entered into a treaty of alliance
+            with the East India Company in 1803, making it one of the early Rajput states to join
+            that framework.
           </p>
 
           <p className="text-gray-700 leading-relaxed text-[12px] sm:text-[13px] md:text-[14.5px] font-light text-justify mb-2 md:mb-3">
-            In the late 19th century, Maharaja Vinay Singh's reign saw the creation of Siliserh Lake, 
-            formed by damming a stream in 1845. Maharaja Jai Singh, who ruled into the early 20th century, 
-            commissioned palaces and lakes including Vijai Mandir Palace (1918), Jai Samand Lake (1910), and 
-            a hunting lodge in Sariska. Alwar later became part of independent India.
+            In 1815, Maharaja Vinay Singh built Moosi Maharani Ki Chhatri, and in 1845 he dammed a
+            stream to create Siliserh Lake. Maharaja Jai Singh (who reigned from 1893 to 1937) later
+            commissioned a royal hunting lodge at Sariska; local accounts also associate early
+            20th century landmarks such as Vijai Mandir Palace (1918) and Jai Samand Lake (1910) with
+            his era. Alwar later merged into the Matsya Union in 1948 and Greater Rajasthan in 1949.
           </p>
         </div>
 
@@ -42,7 +51,7 @@ export default function HistorySection() {
           <div className="relative h-[280px] md:h-[420px] lg:h-[600px] overflow-hidden rounded-sm">
             <Image
               src="https://res.cloudinary.com/dja5yspwr/image/upload/v1791787090/pexels-shantanu09-7036815_z8anip.jpg"
-              alt="Alwar princely state history - Siliserh Lake and Vijai Mandir Palace"
+              alt="Heritage palace and lake landscape reflecting Alwar princely state history in Rajasthan"
               fill
               sizes="100vw"
               className="object-cover"

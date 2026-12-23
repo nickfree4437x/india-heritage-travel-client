@@ -32,10 +32,10 @@ export const metadata: Metadata = {
     "Leh Ladakh Road Trip",
     "Ladakh Tour Package",
     "Leh Ladakh Adventure Tour",
+    "Ladakh Road Trip Package",
     "Pangong Lake Tour",
     "Nubra Valley Tour",
-    "Khardung La Pass Tour",
-    "Leh Ladakh Bike Trip",
+    "Khardung La Pass",
   ],
 
   alternates: {

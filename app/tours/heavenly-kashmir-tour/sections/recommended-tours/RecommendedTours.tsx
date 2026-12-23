@@ -87,9 +87,9 @@ export default function RecommendedTours() {
                   src={tour.image}
                   alt={tour.alt}
                   fill
+                  sizes="(max-width: 768px) 100vw, (max-width: 1200px) 33vw, 400px"
                   className="
                     object-cover
-
                     transition-transform duration-700
                   "
                 />

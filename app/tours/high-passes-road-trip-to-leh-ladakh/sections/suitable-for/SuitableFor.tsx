@@ -28,7 +28,7 @@ export default function SuitableFor() {
     },
     {
       icon: Leaf,
-      title: "Spiritual, Cultural, Artistic & Gastronomic Interests",
+      title: "Spiritual, Cultural & Culinary Experiences",
     },
     {
       icon: Users,

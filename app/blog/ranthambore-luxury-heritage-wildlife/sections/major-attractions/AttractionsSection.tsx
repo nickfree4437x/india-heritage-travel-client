@@ -7,7 +7,7 @@ const cityData = [
   {
     name: "Ranthambore Fort",
     description:
-      `Ranthambore Fort sits on a plateau rising 700 feet above the forest, holding gates, stepwells, palaces, and temples — including the 12th–13th century Jain temples of Sumatinath and Sambhavanath, Shiva temples, Rani Haveli, Battees Khamba, and Naulakha Gate. Remember, the fort lies inside a tiger reserve.`,
+      `Ranthambore Fort sits on a plateau rising 700 feet above the forest, holding gates, stepwells, palaces, and temples - including the 12th–13th century Jain temples of Sumatinath and Sambhavanath, Shiva temples, Rani Haveli, Battees Khamba, and Naulakha Gate. Remember, the fort lies inside a tiger reserve.`,
     image: "https://res.cloudinary.com/dja5yspwr/image/upload/v1792404793/Ranthambhore_Fort_awa46y.jpg",
   },
   {

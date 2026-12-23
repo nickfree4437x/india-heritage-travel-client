@@ -29,13 +29,13 @@ export default function Itinerary() {
             </h3>
             <div  className="text-gray-700 text-[12px] md:text-[13px] font-[300] leading-relaxed text-justify">
             <p>
-             When you reach at the Delhi Airport, we’ll welcome you with a sign board and take you to your well-prepared hotel for a comfortable stay.
+             When you arrive at Delhi Airport, we’ll welcome you with a signboard and take you to your well-prepared hotel for a comfortable stay.
             </p>
             <p className="mt-2">
-             If you prefer to wake up early, you can explore more into Delhi’s rich history, politics, and spirituality. Explore everything from iconic landmarks such as India Gate, the President’s House, and Parliament House to the city’s major role in the Freedom Struggle
+             If you prefer to wake up early, you can Explore Delhi's rich history, politics, and spirituality. Explore everything from iconic landmarks such as India Gate, the President’s House, and Parliament House to the city’s major role in the Freedom Struggle
             </p>
             <p className="mt-2">
-             Dive yourself in history at Gandhi Smriti and the unique Qutub Minar. Experience the charm of Old Delhi through a rickshaw ride, uncovering treasures such as Jama Masjid, Red Fort, and Raj Ghat. Don’t forget to explore Gurudwara Bangla Sahib and the serene Nizamuddin Sufi Saint Mosque.
+             Immerse yourself in history at Gandhi Smriti and the unique Qutub Minar. Experience the charm of Old Delhi through a rickshaw ride, uncovering treasures such as Jama Masjid, Red Fort, and Raj Ghat. Don’t forget to explore Gurudwara Bangla Sahib and the serene Nizamuddin Sufi Saint Mosque.
             </p>
           </div>
 
@@ -61,7 +61,7 @@ export default function Itinerary() {
             </p>
             <p className="mt-2 md:mt-2">
               We’ll manage your journey based on your schedule and preferences,
-              inviting you to discover Delhi’s perfect mixture of history and modern
+              inviting you to discover Delhi’s unique blend of history and modern
               vibrancy. Some places will be explored as per your convenience and based
               on your personal preferences and schedule.
             </p>
@@ -151,7 +151,7 @@ export default function Itinerary() {
 
               {/* TEXT */}
               <p className="text-gray-700 text-[12px] md:text-[13px] font-[300] leading-relaxed text-justify">
-                Jaipur, also known as the Pink city, is a major sightseeing destination
+                Jaipur, also known as the Pink City, is a major sightseeing destination
                 in Rajasthan. Hawa Mahal & Jal Mahal are most famous iconic places to
                 visit. You can explore the 7th-century Jantar Mantar which is an
                 astronomical observatory. Discover the majestic Amber Fort & enrich your
@@ -168,7 +168,7 @@ export default function Itinerary() {
               </p>
 
               <p className="text-[12px] sm:text-[12px] font-[300] text-gray-700">
-                A 5-hour journey (covering 307 km) from Jaipur to Agra.
+                A 5-hour journey (covering 307 km) from Jaipur to Delhi.
               </p>
             </div>
 

@@ -26,75 +26,86 @@ export default function Itinerary() {
             <h3 className="text-[17px] md:text-lg font-medium text-red-500">
               Day 1–3: Delhi
             </h3>
+
             <div className="text-gray-700 text-[12px] md:text-[13px] font-[300] leading-relaxed text-justify">
-            <p className="mt-2">
-              Reach at the Delhi Airport, where we’ll welcome you with a sign board and take you to your well-prepared hotel for a comfortable stay.
-            </p>
-            <p className="mt-2">
-             If you prefer to wake up early, you can explore more into Delhi’s rich history, politics, and spirituality. Explore everything from iconic landmarks such as India Gate, the President’s House, and Parliament House to the city’s major role in the Freedom Struggle.
-            </p>
-            <p className="mt-2">
-             Dive yourself in history at Gandhi Smriti and the unique Qutub Minar. Experience the charm of Old Delhi through a rickshaw ride, uncovering treasures such as Jama Masjid, Red Fort, and Raj Ghat. Don’t forget to explore Gurudwara Bangla Sahib and the serene Nizamuddin Sufi Saint Mosque. Enrich your senses at Akshardham Temple, Humayun’s Tomb and Lotus Temple, and, and don’t miss the lively Chandni Chowk market for the perfect shopping.
-            </p>
-          </div>
+              <p className="mt-2">
+                Arrive at Delhi Airport, where our representative will welcome you with a name sign and transfer you to your hotel for a comfortable stay.
+              </p>
+
+              <p className="mt-2">
+                During your stay, explore Delhi's rich history, political heritage, and spiritual traditions. Discover iconic landmarks such as India Gate, Rashtrapati Bhavan, and Parliament House while learning about the city's important role in India's freedom struggle.
+              </p>
+
+              <p className="mt-2">
+                Experience Delhi sightseeing through historic attractions such as Gandhi Smriti and Qutub Minar. Discover the charm of Old Delhi with a traditional rickshaw ride through its historic streets, visiting Jama Masjid, Red Fort, and Raj Ghat. You can also explore Gurudwara Bangla Sahib, Nizamuddin Dargah, Akshardham Temple, Humayun's Tomb, and Lotus Temple. Complete your Old Delhi experience with a visit to the lively Chandni Chowk market.
+              </p>
+            </div>
 
             <div className="grid md:grid-cols-[0.85fr_1.15fr] gap-5 md:gap-6 items-start">
 
               {/* IMAGE */}
               <div className="w-full flex justify-center">
-                <div className="relative h-[240px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
-                <Image
-                  src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779531926/delhi_muhygz.jpg"
-                  alt="Historic landmarks and heritage architecture in Delhi"
-                  fill
-                  className="object-cover"
-                />
+                <div className="relative h-[240px] w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
+                  <Image
+                    src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779531926/delhi_muhygz.jpg"
+                    alt="Historic landmarks and heritage architecture in Delhi"
+                    fill
+                    sizes="(max-width: 768px) 100vw, 40vw"
+                    className="object-cover"
+                  />
+                </div>
               </div>
-            </div>
 
               {/* TEXT */}
               <div className="text-gray-700 text-[12px] md:text-[13px] font-[300] leading-relaxed text-justify">
                 <p>
-                 We’ll manage your journey based on your schedule and preferences, inviting you to discover Delhi’s perfect mixture of history and modern vibrancy.
+                  Enjoy a personalised Delhi sightseeing experience, with the flexibility to explore the city's historical landmarks and modern attractions according to your schedule and interests.
                 </p>
+
                 <p className="mt-6">
-                 Some places will be explored as per your convenience and based on your personal preferences and schedule.
+                  Your sightseeing plans can be adjusted to suit your preferences, allowing you to discover Delhi at your own pace.
                 </p>
               </div>
 
             </div>
+
             <div className="pt-2">
               <p className="font-semibold text-[14px]">Next stop: Mandawa</p>
-              <p className="text-[12px] sm:text-[13px] font-[300] text-gray-700">A mere 5.5-hour drive (260 km) from Delhi.</p>
+              <p className="text-[12px] sm:text-[13px] font-[300] text-gray-700">
+                A 5.5-hour drive covering approximately 260 km from Delhi.
+              </p>
             </div>
+
           </div>
 
           {/* ================= Day 3-5: Mandawa ================= */}
           <div className="bg-white rounded-md shadow-sm border border-[#eee7dd] p-6 space-y-5">
 
             <h3 className="text-[17px] md:text-lg font-medium text-red-500">
-              Day 3-5: Mandawa
+              Day 3–5: Mandawa
             </h3>
 
             <div className="grid md:grid-cols-[0.85fr_1.15fr] gap-5 md:gap-6 items-start">
 
               <div className="w-full flex justify-center">
-                <div className="relative h-[240px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
-                <Image
-                  src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779531962/mandawa_xptybe.jpg"
-                  alt="Fresco-painted havelis and heritage architecture in Mandawa"
-                  fill
-                  className="object-cover"
-                />
+                <div className="relative h-[240px] w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
+                  <Image
+                    src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779531962/mandawa_xptybe.jpg"
+                    alt="Fresco-painted havelis and traditional heritage architecture in Mandawa, Rajasthan"
+                    fill
+                    sizes="(max-width: 768px) 100vw, 40vw"
+                    className="object-cover"
+                  />
+                </div>
               </div>
-            </div>
 
               <div className="space-y-3 text-gray-700 text-[12px] md:text-[13px] font-[300] leading-relaxed text-justify">
                 <p>
-                  An authentic Rajasthan town that immerses you in its traditional & rural life. It’s an open-art gallery where each step uncovers unique architecture and vibrant mural paintings.
+                  Discover Mandawa, a charming town in Rajasthan's Shekhawati region, renowned for its beautifully decorated havelis and vibrant fresco paintings. Often described as an open-air art gallery, Mandawa offers a glimpse into the region's rich artistic traditions, rural life, and architectural heritage.
                 </p>
+
                 <p>
-                  Don’t miss the Heritage Walk, where you’ll see the Silk Route-era mansions known as Havelis.
+                  Enjoy a Mandawa heritage walk through its historic streets and admire the intricately painted havelis, grand mansions, and traditional architecture that reflect the town's cultural legacy and connections to historic trading routes.
                 </p>
               </div>
 
@@ -102,46 +113,51 @@ export default function Itinerary() {
 
             <div>
               <p className="font-semibold text-[14px]">Next stop: Bikaner</p>
-              <p className="text-[12px] sm:text-[13px] font-[300] text-gray-700">Just 3.5 hours’ drive (200 km) from Mandawa</p>
+              <p className="text-[12px] sm:text-[13px] font-[300] text-gray-700">
+                A 3.5-hour drive covering approximately 200 km from Mandawa.
+              </p>
             </div>
 
           </div>
 
-          {/* ================= Day 5-6: Bikaner ================= */}
+          {/* ================= Day 5-6: Bikaner ================= */}     
           <div className="bg-white rounded-md shadow-sm border border-[#eee7dd] p-6 space-y-5">
 
             <h3 className="text-[17px] md:text-lg font-medium text-red-500">
-              Day 5-6: Bikaner
+              Day 5–6: Bikaner
             </h3>
 
             <div className="text-gray-700 text-[12px] md:text-[13px] font-[300] leading-relaxed text-justify">
               <p>
-               Bikaner, also known as Camel Country, was once an important stop on ancient caravan routes, and its Old Town is still surrounded by massive walls. Bikaner’s Fort is unique in Rajasthan & experienced the influence of Rajput, Mughal, and British eras.
+                Explore Bikaner, famously known as Camel Country, a historic desert city in Rajasthan that once served as an important stop along ancient caravan routes. Its Old Town, surrounded by massive walls, reflects the city's rich heritage and the architectural influences of Rajput, Mughal, and British periods.
               </p>
-              <p>
-               Visit Junagarh Fort that holds the distinction of having never been captured. Visit the famous Rampuria Haveli built of red sandstone. After it visit National Research Center on Camel which is 8km from the city & is only one of its kind in Asia.
+
+              <p className="mt-2">
+                Discover the magnificent Junagarh Fort, renowned for its impressive architecture and history. Visit the beautiful Rampuria Haveli, known for its intricate red sandstone architecture, and explore the National Research Centre on Camel, located approximately 8 km from the city.
               </p>
             </div>
 
             <div className="grid md:grid-cols-[0.85fr_1.15fr] gap-5 md:gap-6 items-start">
 
-              <div className="w-full flex justify-center"> 
-                <div className="relative h-[240px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
-                <Image
-                  src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779531996/bikaner_glgyle.jpg"
-                  alt="Junagarh Fort and historic architecture in Bikaner"
-                  fill
-                  className="object-cover"
-                />
+              <div className="w-full flex justify-center">
+                <div className="relative h-[240px] w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
+                  <Image
+                    src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779531996/bikaner_glgyle.jpg"
+                    alt="Junagarh Fort and historic architecture in Bikaner, Rajasthan"
+                    fill
+                    sizes="(max-width: 768px) 100vw, 40vw"
+                    className="object-cover"
+                  />
+                </div>
               </div>
-            </div>
 
               <div className="text-gray-700 text-[12px] md:text-[13px] font-[300] leading-relaxed text-justify">
                 <p>
-                 The main attraction is the Karni Mata Mandir, popularly known as the Rat Temple, this temple is the most called upon tourist attractions in Bikaner.
+                  Another notable attraction is Karni Mata Temple in Deshnok, popularly known as the Rat Temple. Dedicated to Karni Mata, who is revered by devotees as an incarnation of Goddess Durga, the temple is an important religious site in Rajasthan.
                 </p>
+
                 <p className="mt-4">
-                  The temple is dedicated to Karni Mata, who the locals believe is an incarnation of Goddess Durga, the protective Mother Goddess in Hindu religion. Don’t miss strolling through the old heritage buildings in Kote Gate Market.
+                  Complete your Bikaner sightseeing experience with a stroll through Kote Gate Market, where you can discover traditional shops, local crafts, and historic architecture.
                 </p>
               </div>
 
@@ -149,7 +165,9 @@ export default function Itinerary() {
 
             <div>
               <p className="font-semibold text-[14px]">Next stop: Jaisalmer</p>
-              <p className="text-[12px] sm:text-[13px] font-[300] text-gray-700">It’s a 5-hour drive (covering 220 km) from Bikaner to the golden city of Jaisalmer.</p>
+              <p className="text-[12px] sm:text-[13px] font-[300] text-gray-700">
+                A 5-hour drive covering approximately 220 km from Bikaner to the Golden City of Jaisalmer.
+              </p>
             </div>
 
           </div>
@@ -158,233 +176,270 @@ export default function Itinerary() {
           <div className="bg-white rounded-md shadow-sm border border-[#eee7dd] p-6 space-y-5">
 
             <h3 className="text-[17px] md:text-lg font-medium text-red-500">
-              Day 6-8: Jaisalmer
+              Day 6–8: Jaisalmer
             </h3>
 
             <p className="text-gray-700 text-[12px] md:text-[13px] font-[300] leading-relaxed text-justify">
-              Known as Golden city due to its golden sand dunes & forts made of golden honey sandstone. Jaisalmer Fort is a must-see, offering a glimpse into vibrant local life within its ancient walls.
+              Discover Jaisalmer, famously known as the Golden City of Rajasthan, celebrated for its golden sandstone architecture and beautiful Thar Desert landscapes. Explore the magnificent Jaisalmer Fort, a living fort where historic architecture and everyday local life come together.
             </p>
 
             <div className="grid md:grid-cols-[0.85fr_1.15fr] gap-5 md:gap-6 items-start">
 
               <div className="w-full flex justify-center">
-                <div className="relative h-[240px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
-                <Image
-                  src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779532034/jaisalmer_zbptft.png"
-                  alt="Golden sand dunes and desert landscapes in Jaisalmer"
-                  fill
-                  className="object-cover"
-                />
+                <div className="relative h-[240px] w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
+                  <Image
+                    src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779532034/jaisalmer_zbptft.png"
+                    alt="Golden sandstone architecture and Thar Desert landscapes in Jaisalmer, Rajasthan"
+                    fill
+                    sizes="(max-width: 768px) 100vw, 40vw"
+                    className="object-cover"
+                  />
+                </div>
               </div>
-            </div>
 
               <div className="text-gray-700 text-[12px] md:text-[13px] font-[300] leading-relaxed text-justify">
                 <p>
-                 Visit the Bara Bagh Cenotaphs, Gadisar Lake, and explore the Patwo ki Haveli. As the sun sets, dive into the Thar Desert for a magical camel ride among the sand dunes.
+                  During your Jaisalmer sightseeing tour, visit the Bara Bagh Cenotaphs, Gadisar Lake, and the beautifully carved Patwon Ki Haveli. Later, head into the Thar Desert to enjoy a memorable camel ride across the golden sand dunes.
                 </p>
+
                 <p className="mt-4">
-                 Experience the starry night sky while enjoying a bonfire, traditional Marwari music, and folk dance performances at an outdoor camp. It’s a night you won’t forget.
+                  Experience an unforgettable desert evening at an outdoor camp, with a bonfire, traditional Marwari music, and Rajasthani folk dance performances under the starry night sky.
                 </p>
               </div>
+
             </div>
+
             <div>
               <p className="font-semibold text-[14px]">Next stop: Jodhpur</p>
-              <p className="text-[12px] sm:text-[13px] font-[300] text-gray-700">Embark on a 4.5-hour journey (covering 285 km) from Jaisalmer to the captivating city of Jodhpur.</p>
+              <p className="text-[12px] sm:text-[13px] font-[300] text-gray-700">
+                A 4.5-hour drive covering approximately 285 km from Jaisalmer to Jodhpur.
+              </p>
             </div>
 
           </div>
 
-          {/* ================= Day 8-9: Jodhpur ================= */}
+          {/* ================= Day 8-9: Jodhpur ================= */}  
           <div className="bg-white rounded-md shadow-sm border border-[#eee7dd] p-6 space-y-5">
 
             <h3 className="text-[17px] md:text-lg font-medium text-red-500">
-              Day 8-9: Jodhpur
+              Day 8–9: Jodhpur
             </h3>
 
             <p className="text-gray-700 text-[12px] md:text-[13px] font-[300] leading-relaxed text-justify">
-              Jodhpur, known as The Blue City & The Sun City of Rajasthan, is famous of its magnificent Mehrangarh Fort, vivid blue houses & sweets. Settled majestically atop a hill, Jodhpur’s Fort is a massive and awe-inspiring sight.
+              Explore Jodhpur, famously known as the Blue City of Rajasthan, renowned for its blue-painted houses, magnificent Mehrangarh Fort, and royal heritage. Standing majestically on a hill overlooking the old city, Mehrangarh Fort offers a remarkable glimpse into Rajasthan's royal history and architecture.
             </p>
 
             <div className="grid md:grid-cols-[0.85fr_1.15fr] gap-5 md:gap-6 items-start">
 
               <div className="w-full flex justify-center">
-                <div className="relative h-[240px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
-                <Image
-                  src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779532068/jodhpur_fqs6pg.jpg"
-                  alt="Blue-painted houses and historic architecture in Jodhpur"
-                  fill
-                  className="object-cover"
-                />
+                <div className="relative h-[240px] w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
+                  <Image
+                    src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779532068/jodhpur_fqs6pg.jpg"
+                    alt="Blue-painted houses and Mehrangarh Fort overlooking Jodhpur, Rajasthan"
+                    fill
+                    sizes="(max-width: 768px) 100vw, 40vw"
+                    className="object-cover"
+                  />
+                </div>
               </div>
-            </div>
 
               <div className="text-gray-700 text-[12px] md:text-[13px] font-[300] leading-relaxed text-justify">
                 <p>
-                 Start with a guided walk tour of the heritage Blue streets of the city. Wander near the Clock Tower, where you can admire old buildings and taste the fragrant spices in the market.
+                  Begin your Jodhpur sightseeing experience with a guided heritage walk through the Blue City's historic streets. Explore the Clock Tower and the lively Sardar Market, known for its traditional shops, local handicrafts, and aromatic spices.
                 </p>
+
                 <p className="mt-4">
-                 Depending on your schedule and interests, explore the Bishnoi Village, Ummaid Bhawan Palace, Jaswant Thada, or Mandore Garden.
+                  Depending on your schedule and interests, you can also visit Bishnoi Village, Umaid Bhawan Palace, Jaswant Thada, or Mandore Garden to discover more of Jodhpur's cultural and royal heritage.
                 </p>
               </div>
+
             </div>
+
             <div>
-              <p className="font-semibold text-[14px]">Next stop: :Udaipur</p>
-              <p className="text-[12px] sm:text-[13px] font-[300] text-gray-700">Set off on a 5-hour journey (covering 250 km) from Jodhpur to the enchanting city of Udaipur.</p>
+              <p className="font-semibold text-[14px]">Next stop: Udaipur</p>
+              <p className="text-[12px] sm:text-[13px] font-[300] text-gray-700">
+                A 5-hour drive covering approximately 250 km from Jodhpur to Udaipur.
+              </p>
             </div>
 
           </div>
 
-          {/* ================= Day 9-11: Udaipur ================= */}
+          {/* ================= Day 9-11: Udaipur ================= */}  
           <div className="bg-white rounded-md shadow-sm border border-[#eee7dd] p-6 space-y-5">
 
             <h3 className="text-[17px] md:text-lg font-medium text-red-500">
-              Day 9-11: Udaipur
+              Day 9–11: Udaipur
             </h3>
 
             <div className="grid md:grid-cols-[0.85fr_1.15fr] gap-5 md:gap-6 items-start">
 
               <div className="w-full flex justify-center">
-                <div className="relative h-[240px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
-                <Image
-                  src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779532117/udaipur_vdouwe.png"
-                  alt="Lake Pichola and royal palaces in Udaipur"
-                  fill
-                  className="object-cover"
-                />
+                <div className="relative h-[240px] w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
+                  <Image
+                    src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779532117/udaipur_vdouwe.png"
+                    alt="Lake Pichola and royal palaces in Udaipur, Rajasthan"
+                    fill
+                    sizes="(max-width: 768px) 100vw, 40vw"
+                    className="object-cover"
+                  />
+                </div>
               </div>
-            </div>
 
               <div className="text-gray-700 text-[12px] md:text-[13px] font-[300] leading-relaxed text-justify">
                 <p>
-                 Udaipur famous as City of Lakes, stands as one of India’s most stunning and romantic destinations.
+                  Discover Udaipur, famously known as the City of Lakes, celebrated for its beautiful lakes, royal palaces, and romantic atmosphere. The city offers a memorable glimpse into Rajasthan's royal heritage and architectural beauty.
                 </p>
+
                 <p className="mt-4">
-                 During your Udaipur visit, don’t miss a scenic boat ride on Lake Pichola, offering beautiful views of the city and the Jag Mandir, known as the “Lake Garden Palace”, gracefully settled on an island. Discover the serene and distinctive Princess Garden, Shilp Gram, and the Jagdish Temple.
+                  During your Udaipur sightseeing tour, enjoy a scenic boat ride on Lake Pichola, with beautiful views of the City Palace and Jag Mandir, also known as the Lake Garden Palace. You can also explore Saheliyon Ki Bari, Shilpgram, and the historic Jagdish Temple.
                 </p>
               </div>
+
             </div>
+
             <div>
               <p className="font-semibold text-[14px]">Next stop: Pushkar</p>
-              <p className="text-[12px] sm:text-[13px] font-[300] text-gray-700">Set off on a 5-hour journey (covering 250 km) from Jodhpur to the enchanting city of Udaipur.</p>
+              <p className="text-[12px] sm:text-[13px] font-[300] text-gray-700">
+                A 5-hour drive covering approximately 250 km from Udaipur to Pushkar.
+              </p>
             </div>
+
           </div>
 
-          {/* ================= Day 11-12: Pushkar ================= */}
+          {/* ================= Day 11-12: Pushkar ================= */}  
           <div className="bg-white rounded-md shadow-sm border border-[#eee7dd] p-6 space-y-5">
 
             <h3 className="text-[17px] md:text-lg font-medium text-red-500">
-              Day 11-12: Pushkar
+              Day 11–12: Pushkar
             </h3>
 
             <p className="text-gray-700 text-[12px] md:text-[13px] font-[300] leading-relaxed text-justify">
-              Pushkar is one of the popular tourist destinations in India. Connected to several stories and legends, this place is also among the most sacred pilgrim sites. The most famous tourist attraction is the Brahma temple, which attracts thousands of devotees and tourists. 
+              Discover Pushkar, one of Rajasthan's most sacred pilgrimage destinations, known for its spiritual atmosphere, ancient temples, and rich cultural traditions. Visit the famous Brahma Temple, an important place of worship that attracts devotees and visitors from across India and beyond.
             </p>
 
             <div className="grid md:grid-cols-[0.85fr_1.15fr] gap-5 md:gap-6 items-start">
 
               <div className="w-full flex justify-center">
-                <div className="relative h-[240px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
-                <Image
-                  src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779532177/pushkar_ocaweh.png"
-                  alt="Pushkar Lake and surrounding ghats in Rajasthan"
-                  fill
-                  className="object-cover"
-                />
-               </div>
-             </div>
+                <div className="relative h-[240px] w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
+                  <Image
+                    src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779532177/pushkar_ocaweh.png"
+                    alt="Pushkar Lake and historic bathing ghats in Pushkar, Rajasthan"
+                    fill
+                    sizes="(max-width: 768px) 100vw, 40vw"
+                    className="object-cover"
+                  />
+                </div>
+              </div>
 
               <div className="text-gray-700 text-[12px] md:text-[13px] font-[300] leading-relaxed text-justify">
                 <p>
-                 The Pushkar Lake is another must-see place in Pushkar. You can also trek to the top of a hill to reach the Saraswati temple and enjoy the panoramic view of the Pushkar Lake.
+                  Explore the sacred Pushkar Lake, surrounded by historic ghats and temples. You can also visit the hilltop Savitri Temple, where a climb or ropeway ride offers panoramic views of Pushkar Lake and the surrounding landscape.
                 </p>
+
                 <p className="mt-4">
-                 The Gandi Ghat in the town is a significant place as the ashes of Mahatma Gandhi were sprinkled at the ghat. Here is a list of places to visit in Pushkar.
+                  Spend time exploring Pushkar's historic ghats and spiritual landmarks while experiencing the town's peaceful atmosphere and religious traditions.
                 </p>
               </div>
+
             </div>
+
             <div>
               <p className="font-semibold text-[14px]">Next stop: Jaipur</p>
-              <p className="text-[12px] sm:text-[13px] font-[300] text-gray-700">set out on a 3-hour journey (covering 150 km) from Pushkar to the vibrant city of Jaipur.</p>
+              <p className="text-[12px] sm:text-[13px] font-[300] text-gray-700">
+                A 3-hour drive covering approximately 150 km from Pushkar to Jaipur.
+              </p>
             </div>
 
           </div>
 
-          {/* ================= Day 12-14: Jaipur ================= */}
+          {/* ================= Day 12-14: Jaipur ================= */}     
           <div className="bg-white rounded-md shadow-sm border border-[#eee7dd] p-6 space-y-5">
 
             <h3 className="text-[17px] md:text-lg font-medium text-red-500">
-              Day 12-14: Jaipur
+              Day 12–14: Jaipur
             </h3>
 
             <p className="text-gray-700 text-[12px] md:text-[13px] font-[300] leading-relaxed text-justify">
-              Jaipur is known as the Pink City and the capital of Rajasthan. Explore the the iconic Hawa Mahal (Wind Palace), beautiful City Palace, the serene Jal Mahal  
+              Discover Jaipur, famously known as the Pink City and the capital of Rajasthan. Explore its magnificent royal heritage through iconic landmarks such as Hawa Mahal, also known as the Palace of Winds, the grand City Palace, and the beautiful Jal Mahal overlooking Man Sagar Lake.
             </p>
 
             <div className="grid md:grid-cols-[0.85fr_1.15fr] gap-5 md:gap-6 items-start">
 
               <div className="w-full flex justify-center">
-                <div className="relative h-[240px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
-                <Image
-                  src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779532217/jaipur_r8eymf.png"
-                  alt="Historic forts and royal architecture in Jaipur"
-                  fill
-                  className="object-cover"
-                />
-               </div>
+                <div className="relative h-[240px] w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
+                  <Image
+                    src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779532217/jaipur_r8eymf.png"
+                    alt="Historic forts, Hawa Mahal and royal architecture in Jaipur, Rajasthan"
+                    fill
+                    sizes="(max-width: 768px) 100vw, 40vw"
+                    className="object-cover"
+                  />
+                </div>
               </div>
 
               <div className="text-gray-700 text-[12px] md:text-[13px] font-[300] leading-relaxed text-justify">
                 <p>
-                 Experience the majestic Amber Fort, steeped in countless tales, and the exquisite Birla Temple.
+                  Experience Jaipur sightseeing with a visit to the magnificent Amber Fort, known for its impressive architecture and royal history, followed by the beautiful Birla Temple.
                 </p>
+
                 <p className="mt-4">
-                 Take a walk through the vibrant markets of Johri/Bapu Bazar and Choti Chopper, known for their unique jewellery.
+                  Explore Jaipur's vibrant local markets, including Johari Bazaar and Bapu Bazaar, where you can discover traditional jewellery, textiles, handicrafts, and colourful Rajasthani souvenirs.
                 </p>
               </div>
+
             </div>
+
             <div>
               <p className="font-semibold text-[14px]">Next stop: Agra</p>
-              <p className="text-[12px] sm:text-[13px] font-[300] text-gray-700">Embark on a 4.5-hour journey (covering 240 km) from Jaipur to the historic city of Agra.</p>
+              <p className="text-[12px] sm:text-[13px] font-[300] text-gray-700">
+                A 4.5-hour drive covering approximately 240 km from Jaipur to Agra.
+              </p>
             </div>
 
           </div>
 
-          {/* ================= Day 14-15: Agra ================= */}
+          {/* ================= Day 14-15: Agra ================= */}  
           <div className="bg-white rounded-md shadow-sm border border-[#eee7dd] p-6 space-y-5">
 
             <h3 className="text-[17px] md:text-lg font-medium text-red-500">
-              Day 14-15: Agra
+              Day 14–15: Agra
             </h3>
 
             <p className="text-gray-700 text-[12px] md:text-[13px] font-[300] leading-relaxed text-justify">
-              A visit to Agra is like walking into the most romantic story ever told.
+              Discover Agra, home to the magnificent Taj Mahal and a remarkable destination for exploring India's rich Mughal heritage. Known for its timeless architecture and romantic history, Agra offers a memorable journey through India's royal past.
             </p>
 
             <div className="grid md:grid-cols-[0.85fr_1.15fr] gap-5 md:gap-6 items-start">
 
               <div className="w-full flex justify-center">
-                <div className="relative h-[240px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
-                <Image
-                  src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779532273/agra_deoidu.png"
-                  alt="Taj Mahal and Mughal architecture in Agra"
-                  fill
-                  className="object-cover"
-                />
-               </div>
+                <div className="relative h-[240px] w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
+                  <Image
+                    src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779532273/agra_deoidu.png"
+                    alt="Taj Mahal and historic Mughal architecture in Agra, India"
+                    fill
+                    sizes="(max-width: 768px) 100vw, 40vw"
+                    className="object-cover"
+                  />
+                </div>
               </div>
 
               <div className="text-gray-700 text-[12px] md:text-[13px] font-[300] leading-relaxed text-justify">
                 <p>
-                 Take in the stunning sunset view of the Taj Mahal from the banks of the Yamuna River. If time allows, you can explore the majestic Red Fort on the same day. Alternatively, consider an early morning visit the next day to witness the beautiful sunrise at the Taj Mahal.
+                  Enjoy a beautiful sunset view of the Taj Mahal from across the Yamuna River. If time permits, explore the magnificent Agra Fort on the same day. Alternatively, plan an early morning visit to witness the Taj Mahal at sunrise and admire its remarkable architecture in the soft morning light.
                 </p>
+
                 <p className="mt-4">
-                 Please note that many attractions, including the Taj Mahal, are closed on Fridays.
+                  Please note that the Taj Mahal is closed to visitors on Fridays, so plan your sightseeing accordingly.
                 </p>
               </div>
+
             </div>
+
             <div>
               <p className="font-semibold text-[14px]">Next stop: Orchha</p>
-              <p className="text-[12px] sm:text-[13px] font-[300] text-gray-700">Embark on a 4-5-hour journey (covering 253 km)</p>
+              <p className="text-[12px] sm:text-[13px] font-[300] text-gray-700">
+                A 4–5-hour drive covering approximately 253 km from Agra to Orchha.
+              </p>
             </div>
 
           </div>
@@ -393,38 +448,44 @@ export default function Itinerary() {
           <div className="bg-white rounded-md shadow-sm border border-[#eee7dd] p-6 space-y-5">
 
             <h3 className="text-[17px] md:text-lg font-medium text-red-500">
-              Day 15-16: Orchha
+              Day 15–16: Orchha
             </h3>
 
             <p className="text-gray-700 text-[12px] md:text-[13px] font-[300] leading-relaxed text-justify">
-              Orchha, a historic and one-of-a-kind town frozen in time. Explore the enchanting Jahangir mahal, Raja Mahal, Laxmi Narayan Temple , Shri Raja Ram temple and wander through royal graveyards which are fifteen cenotaphs honouring the Bundela kings and other members of their family on the right bank of the Betwa River in the south..
+              Discover Orchha, a historic town in Madhya Pradesh renowned for its magnificent palaces, ancient temples, and Bundela heritage. Explore the impressive Jahangir Mahal, Raja Mahal, Lakshmi Narayan Temple, and the famous Ram Raja Temple. Visit the riverside Orchha Chhatris, a group of royal cenotaphs built in memory of the Bundela rulers and their family members along the Betwa River.
             </p>
 
             <div className="grid md:grid-cols-[0.85fr_1.15fr] gap-5 md:gap-6 items-start">
 
               <div className="w-full flex justify-center">
-                <div className="relative h-[240px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
-                <Image
-                  src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779532314/orchha_mavmyj.jpg"
-                  alt="	Historic palaces and cenotaphs in Orchha, Madhya Pradesh"
-                  fill
-                  className="object-cover"
-                />
-               </div>
+                <div className="relative h-[240px] w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
+                  <Image
+                    src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779532314/orchha_mavmyj.jpg"
+                    alt="Historic palaces and royal cenotaphs along the Betwa River in Orchha, Madhya Pradesh"
+                    fill
+                    sizes="(max-width: 768px) 100vw, 40vw"
+                    className="object-cover"
+                  />
+                </div>
               </div>
 
               <div className="text-gray-700 text-[12px] md:text-[13px] font-[300] leading-relaxed text-justify">
                 <p>
-                 Don’t forget to have Betwa river rafting which rafting starts from the beautiful Kanchan Ghat and ends at Shiva Ghat.
+                  Enjoy an exciting Betwa River rafting experience, with the route starting from Kanchan Ghat and ending at Shiva Ghat, subject to local operating conditions and availability.
                 </p>
+
                 <p className="mt-4">
-                 You can get to see the line of Chhatris while rafting which would give you a thrilling experience of rafting while seeing such historical grandeur.
+                  As you travel along the river, admire the beautiful Orchha Chhatris and surrounding historic architecture, creating a memorable combination of adventure and heritage.
                 </p>
               </div>
+
             </div>
+
             <div>
               <p className="font-semibold text-[14px]">Next stop: Khajuraho</p>
-              <p className="text-[12px] sm:text-[13px] font-[300] text-gray-700">Your journey continues with a 4.5-hour drive, covering 200 kilometers, to the mesmerizing destination of Khajuraho.</p>
+              <p className="text-[12px] sm:text-[13px] font-[300] text-gray-700">
+                A 4.5-hour drive covering approximately 200 km from Orchha to Khajuraho.
+              </p>
             </div>
 
           </div>
@@ -433,81 +494,95 @@ export default function Itinerary() {
           <div className="bg-white rounded-md shadow-sm border border-[#eee7dd] p-6 space-y-5">
 
             <h3 className="text-[17px] md:text-lg font-medium text-red-500">
-              Day 16-17: Khajuraho
+              Day 16–17: Khajuraho
             </h3>
 
             <p className="text-gray-700 text-[12px] md:text-[13px] font-[300] leading-relaxed text-justify">
-              Khajuraho, the place known for it rich historical charm & divine artistry. It is known for the most ancient temples which contain group of Hindu, Jain & Buddhist temples. 
+              Discover Khajuraho, renowned for its magnificent Group of Monuments, a UNESCO World Heritage Site celebrated for its remarkable temple architecture and intricate stone carvings. These historic Hindu and Jain temples showcase India's rich artistic, cultural, and religious heritage.
             </p>
 
             <div className="grid md:grid-cols-[0.85fr_1.15fr] gap-5 md:gap-6 items-start">
 
               <div className="w-full flex justify-center">
-                <div className="relative h-[240px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
-                <Image
-                  src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779532345/khajuraho_sepbtl.jpg"
-                  alt="	Khajuraho temples with intricate stone carvings"
-                  fill
-                  className="object-cover"
-                />
-               </div>
+                <div className="relative h-[240px] w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
+                  <Image
+                    src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779532345/khajuraho_sepbtl.jpg"
+                    alt="Intricate stone carvings and Nagara-style temple architecture in Khajuraho, Madhya Pradesh"
+                    fill
+                    sizes="(max-width: 768px) 100vw, 40vw"
+                    className="object-cover"
+                  />
+                </div>
               </div>
 
               <div className="text-gray-700 text-[12px] md:text-[13px] font-[300] leading-relaxed text-justify">
                 <p>
-                 The temples are famous for its famous Nagara-style architecture & erotic sculptures. The most popular khajuraho things to do in evening are the Light & Sound show held by western group of temples.
+                  The Khajuraho temples are famous for their distinctive Nagara-style architecture, detailed sculptures, and intricate carvings, including their celebrated erotic sculptures. In the evening, you can enjoy the Light and Sound Show at the Western Group of Temples, which presents the history and cultural significance of these remarkable monuments.
                 </p>
+
                 <p className="mt-4">
-                 The show brings life into the tale of how these temples came into existence & various historical & religious facts of ancient times.
+                  The show brings the history of Khajuraho to life, offering insights into the temples' origins, artistic traditions, and religious heritage.
                 </p>
               </div>
+
             </div>
+
             <div>
               <p className="font-semibold text-[14px]">Next stop: Varanasi</p>
-              <p className="text-[12px] sm:text-[13px] font-[300] text-gray-700">Your journey continues with a quick 1-hour flight, transporting you to the mystical city of Varanasi.</p>
+              <p className="text-[12px] sm:text-[13px] font-[300] text-gray-700">
+                Continue your journey with a flight to the spiritual city of Varanasi. Flight duration and availability depend on the operating schedule.
+              </p>
             </div>
 
           </div>
 
-          {/* ================= Day 17-19: Varanasi ================= */}
+
+          {/* ================= Day 17-19: Varanasi ================= */}  
           <div className="bg-white rounded-md shadow-sm border border-[#eee7dd] p-6 space-y-5">
 
             <h3 className="text-[17px] md:text-lg font-medium text-red-500">
-              Day 17-19: Varanasi
+              Day 17–19: Varanasi
             </h3>
 
             <p className="text-gray-700 text-[12px] md:text-[13px] font-[300] leading-relaxed text-justify">
-              Varanasi, the land is ultimate spot of pilgrimage. It is also known as the oldest living cities in the world. Also Varansi cannot be missed without a visit to Ganga Ghats.
+              Discover Varanasi, also known as Kashi, one of India's most ancient and revered pilgrimage destinations. Situated along the sacred River Ganges, the city is renowned for its historic ghats, ancient temples, spiritual traditions, and rich cultural heritage.
             </p>
 
             <div className="grid md:grid-cols-[0.85fr_1.15fr] gap-5 md:gap-6 items-start">
 
               <div className="w-full flex justify-center">
-                <div className="relative h-[240px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
-                <Image
-                  src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779532383/varanasi_fs6c1e.png"
-                  alt="Ganga Ghats and riverside scenery in Varanasi"
-                  fill
-                  className="object-cover"
-                />
-               </div>
+                <div className="relative h-[240px] w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
+                  <Image
+                    src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779532383/varanasi_fs6c1e.png"
+                    alt="Sacred Ganga Ghats and riverside heritage in Varanasi, India"
+                    fill
+                    sizes="(max-width: 768px) 100vw, 40vw"
+                    className="object-cover"
+                  />
+                </div>
               </div>
 
               <div className="text-gray-700 text-[12px] md:text-[13px] font-[300] leading-relaxed text-justify">
                 <p>
-                 Start your day early with a boat ride along the Ganges Ghats, where you’ll see the morning rituals of bathing and prayer. In the evening, another boat ride will let you to experience the Ghats and the beautiful world famous Ganga Aarti and rituals.
+                  Begin your day with an early morning boat ride along the River Ganges, offering beautiful views of the historic Ganga Ghats and the morning rituals of prayer and worship. In the evening, experience the magnificent Ganga Aarti, a memorable spiritual ceremony celebrated along the riverbanks.
                 </p>
+
                 <p className="mt-4">
-                 Varanasi throughout the ages, held historial significance. Also it has been centre of learning, spirituality, experiencing inner divine, culture, pilgrimage
+                  Explore Varanasi's rich history as an important centre of learning, spirituality, culture, and pilgrimage. Discover the traditions and sacred atmosphere that make this ancient city a unique destination in India.
                 </p>
               </div>
+
             </div>
+
             <div>
               <p className="font-semibold text-[14px]">Next stop: Delhi</p>
-              <p className="text-[12px] sm:text-[13px] font-[300] text-gray-700">Your journey continues with a quick 1.6-hour flight to Delhi, where you can explore the vibrant capital city before concluding your unforgettable adventure.</p>
+              <p className="text-[12px] sm:text-[13px] font-[300] text-gray-700">
+                Take a flight back to Delhi, where you can explore the vibrant capital before concluding your journey. Flight duration and availability depend on the operating schedule.
+              </p>
             </div>
 
           </div>
+
 
           {/* ================= Day 19: Delhi ================= */}
           <div className="bg-white rounded-md shadow-sm border border-[#eee7dd] p-6 space-y-5">
@@ -517,61 +592,69 @@ export default function Itinerary() {
             </h3>
 
             <p className="text-gray-700 text-[12px] md:text-[13px] font-[300] leading-relaxed text-justify">
-             Reaching delhi you’ve two options, you can either relax ay your hotel for preparation of the departure of the next day. Alternatively, if you’re feeling energetic and wish to explore more, Delhi also offers a variety of markets to visit: Chandni Chowk Market, the bustling Textile Market (Wholesale Market), the Book Market, and the attracting Spice Market.
+              Return to Delhi, where you can relax at your hotel and prepare for your departure the following day. Alternatively, if you wish to explore more of the capital, discover its vibrant local markets, including Chandni Chowk, the traditional textile and wholesale markets, the famous book market, and the bustling spice market.
             </p>
 
             <div className="grid md:grid-cols-[0.85fr_1.15fr] gap-5 md:gap-6 items-start">
 
               <div className="w-full flex justify-center">
-                <div className="relative h-[240px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
-                <Image
-                  src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779532426/delhi2_daljj6.jpg"
-                  alt="Historic streets and cultural landmarks of Delhi"
-                  fill
-                  className="object-cover"
-                />
-               </div>
+                <div className="relative h-[240px] w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
+                  <Image
+                    src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779532426/delhi2_daljj6.jpg"
+                    alt="Historic streets, traditional markets and cultural heritage of Delhi, India"
+                    fill
+                    sizes="(max-width: 768px) 100vw, 40vw"
+                    className="object-cover"
+                  />
+                </div>
               </div>
 
               <div className="text-gray-700 text-[12px] md:text-[13px] font-[300] leading-relaxed text-justify">
                 <p>
-                  If your interests also lean towards art and architecture, you can consider visiting the Fateh Puri Mosque, Sis Ganj Gurudwara, Jain Temple, and the Shiva Temple, Gurudwara Bangla Sigh Saheb.
+                  If you are interested in Delhi's religious and architectural heritage, you can also visit Fatehpuri Masjid, Gurudwara Sis Ganj Sahib, the historic Jain Temple, and other notable places of worship around the city.
                 </p>
+
                 <p className="mt-4">
-                  The choice is yours, made as your pace and preferences.
+                  Enjoy your remaining time in Delhi at your own pace, choosing experiences according to your interests and preferences.
                 </p>
               </div>
+
             </div>
+
           </div>
 
-          {/* ================= Day 20 ================= */}
+
+          {/* ================= Day 20 ================= */}       
           <div className="bg-white rounded-md shadow-sm border border-[#eee7dd] p-6 space-y-5">
 
             <h3 className="text-[17px] md:text-lg font-medium text-red-500">
-              Day 20: Farewell And Departure
+              Day 20: Farewell and Departure
             </h3>
 
             <div className="grid md:grid-cols-[0.85fr_1.15fr] gap-5 md:gap-6 items-start">
 
               <div className="w-full flex justify-center">
-                <div className="relative h-[240px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
-                <Image
-                  src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779526015/farewal_quhndt.jpg"
-                  alt="Airport departure after a Rajasthan and North India tour"
-                  fill
-                  className="object-cover"
-                />
-               </div>
+                <div className="relative h-[240px] w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
+                  <Image
+                    src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779526015/farewal_quhndt.jpg"
+                    alt="Airport transfer for departure after a Rajasthan and Varanasi tour"
+                    fill
+                    sizes="(max-width: 768px) 100vw, 40vw"
+                    className="object-cover"
+                  />
+                </div>
               </div>
 
               <div className="text-gray-700 text-[12px] md:text-[13px] font-[300] leading-relaxed text-justify">
                 <p>
-                  With a sense of relaxation and readiness to journey back home, your dedicated driver will ensure you reach the airport promptly, in accordance with your flight schedule.
-                  Safe travels!
+                  As your Rajasthan and Varanasi tour comes to an end, your dedicated driver will transfer you to Delhi Airport according to your flight schedule. Take home wonderful memories of India's royal heritage, historic landmarks, and spiritual experiences. We wish you a safe and pleasant journey home!
                 </p>
               </div>
+
             </div>
+
           </div>
+
         </div>
       </div>
 

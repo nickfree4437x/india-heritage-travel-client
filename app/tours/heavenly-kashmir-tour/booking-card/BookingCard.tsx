@@ -16,7 +16,7 @@ export default function BookingCard() {
   };
 
   return (
-    <div className="ticky top-24 bg-white 
+    <div className="sticky top-24 bg-white 
                    rounded-md shadow-md p-2 
                    border border-[#eee7dd]  max-w-[350px] ml-auto">
 
@@ -46,17 +46,17 @@ export default function BookingCard() {
 
           <li className="flex justify-between items-center">
             <span>Pocket Friendly</span>
-            <span className="text-gray-700">$1810USD</span>
+            <span className="text-gray-700">$1,810 USD</span>
           </li>
 
           <li className="flex justify-between items-center">
             <span>Semi Luxury</span>
-            <span className="text-gray-700">$2320USD</span>
+            <span className="text-gray-700">$2,320 USD</span>
           </li>
 
           <li className="flex justify-between items-center">
             <span>Luxury</span>
-            <span className="text-gray-700">$3420USD</span>
+            <span className="text-gray-700">$3,420 USD</span>
           </li>
 
         </ul>

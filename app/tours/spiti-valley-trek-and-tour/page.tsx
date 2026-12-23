@@ -26,20 +26,43 @@ export const metadata: Metadata = {
   description:
     "Explore Spiti Valley's ancient monasteries, remote villages and stunning Himalayan landscapes on an unforgettable adventure.",
 
-  keywords: [
-    "Spiti Valley Tour Package",
-    "Spiti Valley Tour",
-    "Spiti Valley Trip",
-    "Spiti Valley Travel Package",
-    "Spiti Valley Adventure Tour",
-    "Spiti Valley Road Trip",
-    "Spiti Valley Trek",
-    "Spiti Valley Monastery Tour",
-    "Spiti Valley Holiday Package",
-    "Himachal Pradesh Tour Package",
-    "Kaza Spiti Tour",
-    "Spiti Valley Sightseeing Tour",
-  ],
+  
+keywords: [
+  // Primary booking-intent keywords
+  "Spiti Valley Tour Package",
+  "Spiti Valley Tour",
+  "Spiti Valley Trip",
+  "Spiti Valley Travel Package",
+  "Spiti Valley Holiday Package",
+  "Spiti Valley Adventure Tour",
+  "Spiti Valley Road Trip",
+  "Himachal Pradesh Tour Package",
+  "Spiti Valley Sightseeing Tour",
+  "Spiti Valley Travel Itinerary",
+
+  // Destination-based keywords
+  "Kaza Spiti Valley",
+  "Kaza Spiti Tour",
+  "Manali to Spiti Valley Tour",
+  "Chandratal Lake Tour",
+  "Tabo Monastery Tour",
+  "Langza Village Spiti Valley",
+  "Komic Village Spiti Valley",
+  "Hikkim Village Tour",
+  "Gue Village Spiti Valley",
+
+  // Attractions and experiences
+  "Spiti Valley Monastery Tour",
+  "Spiti Valley Buddhist Heritage",
+  "Chandratal Lake Himachal Pradesh",
+  "Spiti Valley Fossils",
+  "Langza Golden Buddha Statue",
+  "Hikkim Post Office",
+  "Himalayan Mountain Village Tour",
+  "Spiti Valley Cultural Tour",
+  "Spiti Valley Mountain Landscapes",
+  "Atal Tunnel to Spiti Valley",
+],
 
   alternates: {
     canonical: "/tours/spiti-valley-trek-and-tour",

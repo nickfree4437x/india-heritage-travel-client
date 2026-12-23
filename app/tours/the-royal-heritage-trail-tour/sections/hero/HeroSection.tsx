@@ -39,6 +39,22 @@ export default function HeroSection() {
         >
           The Royal Heritage <br/> Tour
         </h1>
+        <p
+          className="
+            max-w-2xl
+            text-[12px]
+            sm:text-[13px]
+            md:text-[13.5px]
+            font-light
+            text-white/95
+            leading-relaxed
+            mb-6
+            [text-shadow:0_1px_8px_rgba(0,0,0,0.35)]
+          "
+          >   
+          Discover the breathtaking landscapes, ancient monasteries, charming villages and unique 
+          culture of Spiti Valley on an unforgettable Himalayan journey.
+        </p>
 
       </div>
 

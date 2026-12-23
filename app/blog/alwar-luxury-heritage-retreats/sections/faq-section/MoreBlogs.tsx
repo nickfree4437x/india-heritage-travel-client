@@ -5,6 +5,8 @@ import Image from "next/image";
 import Link from "next/link";
 import { MessageCircle } from "lucide-react";
 
+
+
 // Related blogs data
 const blogs = [
   {
@@ -25,7 +27,7 @@ const blogs = [
     title:
       "Jawai Travel Guide: Where Luxury Meets Leopard Country",
     image: "https://res.cloudinary.com/dja5yspwr/image/upload/v1787455333/advik-mehta-J7g4hCd8oDo-unsplash_iouelw.jpg",
-    date: "23 Auguest",
+    date: "23 August",
     slug: "jawai-travel-guide-leopard-country-rajasthan",
   },
 ];
@@ -35,7 +37,10 @@ export default function MoreFoodSection() {
     <section className="w-full bg-white pb-14 border-t border-[#ddd4ca]">
       <div className="max-w-6xl mx-auto px-5 sm:px-6 lg:px-10">
         {/* Related Posts Title */}
-        <div className="mb-12 sm:mb-14">
+        <div className="mb-6 sm:mb-8 pt-5 sm:pt-6">
+          <h2 className="text-[20px] sm:text-[24px] md:text-[26px] font-semibold text-[#2c2c2c] tracking-wide">
+            Related Heritage Travel Guides
+          </h2>
         </div>
 
         {/* Blog Grid */}
@@ -43,7 +48,7 @@ export default function MoreFoodSection() {
           {blogs.map((blog, index) => (
             <Link
               key={index}
-              href={`/blog/${blog.slug}`}
+              href={`https://indiaheritagetravel.com/blog/${blog.slug}`}
               className="group block"
             >
               {/* Blog Image */}

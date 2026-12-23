@@ -36,7 +36,7 @@ export default function Itinerary() {
                 If you prefer to wake up early, you can explore more into Delhi’s rich history, politics, and spirituality. Explore everything from iconic landmarks such as India Gate, the President’s House, and Parliament House to the city’s major role in the Freedom Struggle.
               </p>
               <p className="mt-4">
-                You can also dive yourself in history at Gandhi Smriti and the unique Qutub Minar. Experience the charm of Old Delhi through a rickshaw ride, uncovering treasures such as Jama Masjid, Red Fort, and Raj Ghat. Don’t forget to explore Gurudwara Bangla Sahib and the serene Nizamuddin Sufi Saint Mosque. Enrich your senses at Akshardham Temple, Humayun’s Tomb and Lotus Temple, and, and don’t miss the lively Chandni Chowk market for the perfect shopping.
+                You can also dive yourself in history at Gandhi Smriti and the unique Qutub Minar. Experience the charm of Old Delhi through a rickshaw ride, uncovering treasures such as Jama Masjid, Red Fort, and Raj Ghat. Don’t forget to explore Gurudwara Bangla Sahib and the serene Nizamuddin Sufi Saint Mosque. Enrich your experience at Akshardham Temple, Humayun’s Tomb, and Lotus Temple, and don’t miss the lively Chandni Chowk market for a memorable shopping experience.
               </p>
             </div>
 
@@ -81,7 +81,7 @@ export default function Itinerary() {
             </h3>
             <div className="text-gray-700 text-[12px] md:text-[13px] font-[300] leading-relaxed text-justify">
               <p className="mt-4">
-                Often called as Gateway to the Himalayas, Chandigarh is an amazing place to take a break while venturing inti Himalayas.
+                Often called the Gateway to the Himalayas, Chandigarh is an amazing place to take a break while venturing into the Himalayas.
               </p>
             </div>
 
@@ -109,7 +109,7 @@ export default function Itinerary() {
             </div>
             <div>
               <p className="font-semibold text-[14px]">Next stop: Manali</p>
-              <p className="text-[12px] sm:text-[13px] font-[300] text-gray-700">A 6-8-hour drive (268 km) from Chandigarh..</p>
+              <p className="text-[12px] sm:text-[13px] font-[300] text-gray-700">A 6-8-hour drive (268 km) from Chandigarh.</p>
             </div>
           </div>
 
@@ -121,10 +121,10 @@ export default function Itinerary() {
             </h3>
             <div className="text-gray-700 text-[12px] md:text-[13px] font-[300] leading-relaxed text-justify">
               <p>
-               Located between the snow-capped mountains of Pir Pranjal & Dhauladhar ranges, Manali is most popular hill station in India. It has lush green forests, jaw-dropping views, rivers, constant fragrance of pines & freshness- Manali is blessed with amazing scenic beauty.
+               Located between the snow-capped Pir Panjal and Dhauladhar ranges, Manali is one of the most popular hill stations in India. It has lush green forests, jaw-dropping views, rivers, constant fragrance of pines & freshness- Manali is blessed with amazing scenic beauty.
               </p>
               <p className="mt-4">
-                You’ll be driving on the road running besides the beautiful Beas River. Visit Hadimba Temple which was built in 1553 with four-tiered pagoda roof & is famous for amazingly carved doorway & the jungle park.
+                You’ll be driving along the beautiful Beas River. Visit Hadimba Temple which was built in 1553 with four-tiered pagoda roof & is famous for amazingly carved doorway & the jungle park.
               </p>
             </div>
 
@@ -154,7 +154,7 @@ export default function Itinerary() {
 
             <div>
               <p className="font-semibold text-[14px]">Next stop: Jispa</p>
-              <p className="text-[12px] sm:text-[13px] font-[300] text-gray-700">A 3 hr-hour drive (92.4 km) from Manali.</p>
+              <p className="text-[12px] sm:text-[13px] font-[300] text-gray-700">A 3-hour drive (92.4 km) from Manali.</p>
             </div>
 
           </div>
@@ -167,7 +167,7 @@ export default function Itinerary() {
             </h3>
             <div className="text-gray-700 text-[12px] md:text-[13px] font-[300] leading-relaxed text-justify">
               <p>
-               Visit Jispa Image via Atal Tunnel which is 9.02 km & the longest tunnel above 10,000ft in the world. On the way visit Solang valley which is famous for adventure activities & a popular ski resort.
+               Travel to Jispa via the Atal Tunnel, which is 9.02 km long and is the world's longest highway tunnel above 10,000 feet. On the way visit Solang valley which is famous for adventure activities & a popular ski resort.
               </p>
             </div>
 
@@ -186,7 +186,7 @@ export default function Itinerary() {
 
               <div className="text-gray-700 text-[12px] md:text-[13px] font-[300] leading-relaxed text-justify">
                 <p>
-                   There will a change of landscapes after you cross Atul tunnel & enter Chandra River Valley. The greenery disappears & mountains become arid & brown.
+                   There will be a change in the landscape after you cross the Atal Tunnel and enter the Chandra River Valley. The greenery disappears & mountains become arid & brown.
                 </p>
                 <p className="mt-4">
                  The highway crosses many small streams of ice-cold water from snow-capped mountains. In Jispa you’ll feel relaxed in the camps gazing at the billions of stars.
@@ -241,7 +241,7 @@ export default function Itinerary() {
             </div>
             <div>
               <p className="font-semibold text-[14px]">Next stop: Nubra Valley</p>
-              <p className="text-[12px] sm:text-[13px] font-[300] text-gray-700">A 4.6 hr-hour drive (160.1 km) from Leh.</p>
+              <p className="text-[12px] sm:text-[13px] font-[300] text-gray-700">A 4.6-hour drive (160.1 km) from Leh.</p>
             </div>
 
           </div>
@@ -282,7 +282,7 @@ export default function Itinerary() {
             </div>
             <div>
               <p className="font-semibold text-[14px]">Next stop: Pangong Lake</p>
-              <p className="text-[12px] sm:text-[13px] font-[300] text-gray-700">A 7 hr-hour drive (274 km).</p>
+              <p className="text-[12px] sm:text-[13px] font-[300] text-gray-700">A 7-hour drive (274 km).</p>
             </div>
           </div>
 

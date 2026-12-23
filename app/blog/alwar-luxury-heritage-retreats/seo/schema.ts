@@ -1,15 +1,49 @@
-// ============================================
-// CONSTANTS
-// ============================================
+
+ // ============================================
+ // CONSTANTS
+ // ============================================
 const SITE_URL = "https://indiaheritagetravel.com";
 const BLOG_PATH = "/blog/alwar-luxury-heritage-retreats";
 const BLOG_URL = `${SITE_URL}${BLOG_PATH}`;
+
+const ARTICLE_ID = `${BLOG_URL}#article`;
+const WEBPAGE_ID = `${BLOG_URL}#webpage`;
+const ALWAR_ENTITY_ID = `${BLOG_URL}#alwar`;
+const ORGANIZATION_ID = `${SITE_URL}/#organization`;
+const WEBSITE_ID = `${SITE_URL}/#website`;
+
 const FEATURED_IMAGE =
   "https://res.cloudinary.com/dja5yspwr/image/upload/v1791786064/pexels-jatin-chaudhary-820545799-34548994_bizxlx.jpg";
+
 const BLOG_TITLE =
-  "Alwar Luxury Heritage Retreats: Forgotten Palaces, Wild Aravallis and Royal Stays";
+  "Alwar Heritage Hotels & Luxury Stays Guide";
+
 const BLOG_DESCRIPTION =
-  "Discover Alwar's luxury heritage retreats, royal palaces, Siliserh Lake Palace, Hill Fort Kesroli, Tijara Fort-Palace and Sariska Tiger Reserve in this complete Rajasthan travel guide.";
+  "Explore Alwar's heritage hotels, royal palaces and luxury stays, with travel tips and a practical itinerary.";
+
+// Confirm these dates against the actual article publication
+// and meaningful content update history before publishing.
+const DATE_PUBLISHED = "2026-10-12";
+const DATE_MODIFIED = "2026-12-09";
+
+// ============================================
+// DESTINATION ENTITY
+// ============================================
+const alwarDestinationEntity = {
+  "@type": "TouristDestination",
+  "@id": ALWAR_ENTITY_ID,
+  name: "Alwar, Rajasthan",
+  description:
+    "Alwar is a Rajasthan destination known for historic palaces, heritage stays, Aravalli landscapes and access to Sariska Tiger Reserve.",
+  containedInPlace: {
+    "@type": "AdministrativeArea",
+    name: "Rajasthan",
+    containedInPlace: {
+      "@type": "Country",
+      name: "India",
+    },
+  },
+};
 
 // ============================================
 // ARTICLE SCHEMA
@@ -17,45 +51,49 @@ const BLOG_DESCRIPTION =
 export const articleSchema = {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
+  "@id": ARTICLE_ID,
+  url: BLOG_URL,
   headline: BLOG_TITLE,
   description: BLOG_DESCRIPTION,
   image: [FEATURED_IMAGE],
-  url: BLOG_URL,
   inLanguage: "en",
+  datePublished: DATE_PUBLISHED,
+  dateModified: DATE_MODIFIED,
+
   mainEntityOfPage: {
     "@type": "WebPage",
-    "@id": BLOG_URL,
+    "@id": WEBPAGE_ID,
   },
+
   author: {
+    "@type": "Person",
+    name: "Isha",
+    worksFor: {
+      "@id": ORGANIZATION_ID,
+    },
+  },
+
+  publisher: {
     "@type": "Organization",
+    "@id": ORGANIZATION_ID,
     name: "India Heritage Travel",
     url: SITE_URL,
   },
-  publisher: {
-  "@id": "https://indiaheritagetravel.com/#organization",
-},
+
   articleSection: "Rajasthan Travel",
-  about: {
-    "@type": "Place",
-    name: "Alwar, Rajasthan",
-    address: {
-      "@type": "PostalAddress",
-      addressLocality: "Alwar",
-      addressRegion: "Rajasthan",
-      addressCountry: "IN",
-    },
-  },
+  about: alwarDestinationEntity,
+
   keywords: [
-    "Alwar Luxury Heritage Retreats",
     "Alwar luxury heritage hotels",
+    "heritage hotels in Alwar",
     "Alwar heritage stays",
+    "Alwar palace hotels",
     "Siliserh Lake Palace",
     "Hill Fort Kesroli",
     "Tijara Fort Palace",
+    "Amanbagh",
     "Sariska Tiger Reserve",
-    "Alwar Rajasthan travel guide",
-    "Rajasthan heritage tour",
-    "India Heritage Travel",
+    "Bala Quila",
   ],
 };
 
@@ -65,52 +103,31 @@ export const articleSchema = {
 export const webPageSchema = {
   "@context": "https://schema.org",
   "@type": "WebPage",
-  "@id": `${BLOG_URL}#webpage`,
+  "@id": WEBPAGE_ID,
   url: BLOG_URL,
   name: BLOG_TITLE,
   description: BLOG_DESCRIPTION,
   inLanguage: "en",
+  datePublished: DATE_PUBLISHED,
+  dateModified: DATE_MODIFIED,
+
   isPartOf: {
     "@type": "WebSite",
-    "@id": `${SITE_URL}/#website`,
+    "@id": WEBSITE_ID,
     url: SITE_URL,
     name: "India Heritage Travel",
   },
+
+  mainEntity: {
+    "@id": ARTICLE_ID,
+  },
+
   primaryImageOfPage: {
     "@type": "ImageObject",
     url: FEATURED_IMAGE,
   },
-  breadcrumb: {
-    "@type": "BreadcrumbList",
-    itemListElement: [
-      {
-        "@type": "ListItem",
-        position: 1,
-        name: "Home",
-        item: SITE_URL,
-      },
-      {
-        "@type": "ListItem",
-        position: 2,
-        name: "Blog",
-        item: `${SITE_URL}/blog`,
-      },
-      {
-        "@type": "ListItem",
-        position: 3,
-        name: "Alwar Luxury Heritage Retreats",
-        item: BLOG_URL,
-      },
-    ],
-  },
+
   about: {
-    "@type": "TouristDestination",
-    name: "Alwar",
-    description:
-      "A Rajasthan destination known for its royal heritage, historic palaces, Aravalli landscapes and access to Sariska Tiger Reserve.",
-    containedInPlace: {
-      "@type": "AdministrativeArea",
-      name: "Rajasthan, India",
-    },
+    "@id": ALWAR_ENTITY_ID,
   },
 };

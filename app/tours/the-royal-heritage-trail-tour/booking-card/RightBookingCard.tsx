@@ -73,11 +73,11 @@ export default function RightBookingCard() {
           </li>
           <li className="flex justify-between items-center">
             <span>Semi Luxury</span>
-            <span className="text-gray-700">$1084</span>
+            <span className="text-gray-700">$1,084</span>
           </li>
           <li className="flex justify-between items-center">
             <span>Luxury</span>
-            <span className="text-gray-700">$1991</span>
+            <span className="text-gray-700">$1,991</span>
           </li>
         </ul>
 

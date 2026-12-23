@@ -25,76 +25,97 @@ import RecommendedTours from "./sections/recommended-tours/RecommendedTours";
 // ============================================
 // SEO METADATA
 // ============================================
-export const metadata: Metadata = {
-  title:
-    "Golden Triangle with Varanasi Tour | Delhi, Agra & Jaipur",
 
-  description:
-    "Explore Delhi, Agra, Jaipur, Mandawa and Varanasi with the Taj Mahal, historic forts, heritage sites and sacred Ganges experiences.",
+const pageTitle =
+  "Golden Triangle with Varanasi Tour | India Heritage Journey";
+
+const pageDescription =
+  "Explore Delhi, Jaipur, Agra, Mandawa and Varanasi on a heritage journey featuring the Taj Mahal, historic forts, painted havelis and sacred Ganga Ghats.";
+
+const pageUrl =
+  "https://www.indiaheritagetravel.com/tours/royal-triangle-odyssey-tour";
+
+const socialImage =
+  "https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779534877/trail-tour_ypzior.png";
+
+export const metadata: Metadata = {
+  title: pageTitle,
+
+  description: pageDescription,
 
   keywords: [
+    // Primary Tour Search Intent
     "Golden Triangle with Varanasi Tour",
-    "Golden Triangle and Varanasi Tour",
-    "Delhi Agra Jaipur Varanasi Tour",
     "Golden Triangle Tour with Varanasi",
-    "Varanasi Tour Package",
-    "Delhi Agra Jaipur Tour",
-    "Varanasi Ganga Aarti Tour",
+    "Golden Triangle Varanasi Tour Package",
+    "Delhi Agra Jaipur Varanasi Tour",
+
+    // Heritage & Tour Planning Intent
+    "Golden Triangle Heritage Tour",
+    "India Heritage Tour Package",
+    "North India Heritage Tour",
+    "Delhi Agra Jaipur Tour Package",
+
+    // Destination & Experience Intent
     "Mandawa Heritage Tour",
+    "Jaipur Pink City Tour",
+    "Taj Mahal Agra Tour",
+    "Varanasi Ganga Aarti Tour",
+    "Varanasi Spiritual Tour",
   ],
 
   alternates: {
-    canonical: "/tours/royal-triangle-odyssey-tour",
+    canonical: pageUrl,
   },
 
   openGraph: {
-    title:
-      "Golden Triangle with Varanasi Tour | Delhi, Agra & Jaipur",
-
-    description:
-      "Discover Delhi, Agra, Jaipur, Mandawa and Varanasi through iconic heritage landmarks, the Taj Mahal, historic forts and sacred Ganges traditions.",
-
-    url: "https://indiaheritagetravel.com/tours/royal-triangle-odyssey-tour",
+    title: pageTitle,
+    description: pageDescription,
+    url: pageUrl,
     siteName: "India Heritage Travel",
     type: "website",
+    images: [
+      {
+        url: socialImage,
+        alt: "Royal Triangle Odyssey tour across Delhi, Rajasthan, Agra and Varanasi",
+      },
+    ],
   },
 
   twitter: {
     card: "summary_large_image",
-
-    title:
-      "Golden Triangle with Varanasi Tour | Delhi, Agra & Jaipur",
-
-    description:
-      "Experience the Taj Mahal, historic forts, Mandawa Havelis and Varanasi's sacred Ganges traditions on a memorable North India journey.",
+    title: pageTitle,
+    description: pageDescription,
+    images: [socialImage],
   },
 };
 
 // ============================================
 // PAGE COMPONENT
 // ============================================
+
 export default function GoldenTriangleVaranasiTourPage() {
   return (
     <div>
-      {/* Breadcrumb Schema - SEO */}
+      {/* Breadcrumb Schema */}
       <BreadcrumbSchema
         items={[
           {
             name: "Home",
-            url: "https://indiaheritagetravel.com",
+            url: "https://www.indiaheritagetravel.com",
           },
           {
-            name: "The Royal Heritage Trail Tour",
-            url: "https://indiaheritagetravel.com/tours/royal-triangle-odyssey-tour",
+            name: "Royal Triangle Odyssey Tour India",
+            url: pageUrl,
           },
         ]}
       />
 
-      {/* Tour Schema - SEO */}
+      {/* Tour Schema */}
       <TourSchema
-        name="Golden Triangle with Varanasi Tour"
-        description="Explore India's rich heritage, cultural landmarks, historic cities, and unforgettable experiences through a carefully curated Royal Triangle journey across iconic destinations."
-        url="https://indiaheritagetravel.com/tours/royal-triangle-odyssey-tour"
+        name="Royal Triangle Odyssey Tour India"
+        description={pageDescription}
+        url={pageUrl}
       />
 
       {/* Hero Section */}
@@ -105,6 +126,7 @@ export default function GoldenTriangleVaranasiTourPage() {
       <ToursLayout right={<RightBookingCard />}>
         <OdysseyCitiesSection />
         <OdysseyHighlightsSection />
+
         <div className="space-y-4">
           <ItinerarySection />
           <ExcludedServices />

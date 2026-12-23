@@ -44,6 +44,22 @@ export default function Hero() {
         >
           Ayurveda Wellness Tour India
         </h1>
+        <p
+          className="
+            max-w-2xl
+            text-[12px]
+            sm:text-[13px]
+            md:text-[13.5px]
+            font-light
+            text-white/95
+            leading-relaxed
+            mb-6
+            [text-shadow:0_1px_8px_rgba(0,0,0,0.35)]
+          "
+        >
+          Explore India's ancient healing traditions through Ayurveda therapies, wellness retreats, 
+          yoga, and meditation for holistic rejuvenation.
+        </p>
       </div>
     </section>
   );

@@ -81,15 +81,15 @@ export default function BookingCard() {
         ">
           <li className="flex justify-between items-center">
             <span>Pocket Friendly</span>
-            <span className="text-gray-700">$1200 USD</span>
+            <span className="text-gray-700">$1,200 USD</span>
           </li>
           <li className="flex justify-between items-center">
             <span>Semi Luxury</span>
-            <span className="text-gray-700">$1560 USD</span>
+            <span className="text-gray-700">$1,560 USD</span>
           </li>
           <li className="flex justify-between items-center">
             <span>Luxury</span>
-            <span className="text-gray-700">$2270 USD</span>
+            <span className="text-gray-700">$2,270 USD</span>
           </li>
         </ul>
 

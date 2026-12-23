@@ -7,17 +7,17 @@ import Link from "next/link";
 const tours = [
   {
     title: "Rajasthani Heritage Retreat",
-    desc: "Explore the beautiful landscapes and rich culture of this region.",
+    desc: "Discover Rajasthan’s royal heritage, historic forts, magnificent palaces and vibrant culture.",
     image: "https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779527998/heritage_b4eaqj.jpg",
     alt: "Royal palaces and historic forts of Rajasthan",
     slug: "/tours/rajasthani-heritage-retreat-tour",
   },
   {
     title: "Royal-Triangle-Odyssey",
-    desc: "Experience tours and breathtaking views on this thrilling tour.",
+    desc: "Discover India’s iconic Golden Triangle with royal Rajasthan heritage, historic forts, vibrant culture and unforgettable sightseeing experiences.",
     image: "https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779534877/trail-tour_ypzior.png",
-    alt: "Rajasthan heritage sites and the sacred Ganges River",
-    slug: "/tours/royal-rajasthan-sacred-ganges-tour",
+    alt: "Royal Triangle Odyssey tour across India’s heritage destinations",
+    slug: "/tours/royal-triangle-odyssey-tour",
   },
   {
     title: "Southern Delights: A Journey Through Time",

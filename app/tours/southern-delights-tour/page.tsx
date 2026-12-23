@@ -26,19 +26,35 @@ export const metadata: Metadata = {
   description:
     "Discover South India's historic temples, heritage sites, local traditions, authentic cuisine and scenic landscapes on a memorable cultural journey.",
 
+  
   keywords: [
+    // Primary Tour Intent
     "South India Cultural Tour",
     "South India Tour Package",
-    "South India Temple Tour",
     "South India Heritage Tour",
+
+    // Secondary Tour Intent
+    "South India Temple Tour",
     "South India Holiday Package",
     "South India Travel Package",
     "South India Spiritual Tour",
     "South India Historical Tour",
-    "South India Cultural Experience",
     "South India Sightseeing Tour",
-    "South India Religious Tour",
-    "Temple Tour India",
+    "Kerala and Tamil Nadu Tour",
+
+    // Destination & Experience Intent
+    "Cochin Heritage Tour",
+    "Alleppey Backwater Houseboat Experience",
+    "Thekkady Periyar National Park Tour",
+    "Thekkady Spice Plantation Tour",
+    "Munnar Tea Plantation Tour",
+    "Munnar Guided Trekking",
+    "Madurai Meenakshi Amman Temple Tour",
+    "Thanjavur Brihadeeswara Temple",
+    "Great Living Chola Temples Tour",
+    "Pondicherry Heritage Tour",
+    "Mahabalipuram Shore Temple Tour",
+    "Mumbai City Tour",
   ],
 
   alternates: {

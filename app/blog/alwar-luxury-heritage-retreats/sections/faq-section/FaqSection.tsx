@@ -2,7 +2,6 @@
 
 import { useState } from "react";
 import { ChevronDown } from "lucide-react";
-import Link from "next/link";
 
 import { faqs } from "./faqData";
 
@@ -10,13 +9,16 @@ export default function FAQSection() {
   const [openIndex, setOpenIndex] = useState<number | null>(0);
 
   return (
-    <section className="w-full bg-white py-2.5 md:py-2 pb-10 md:pb-12">
+    <section id="faq" className="w-full bg-white py-2.5 md:py-2 pb-10 md:pb-12" style={{ scrollMarginTop: "80px" }}>
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header */}
         <div className="mb-2 md:mb-3">
           <h2 className="text-[16px] sm:text-[20px] md:text-[22px] tracking-wide font-semibold text-[#2c2c2c]">
-            Frequently Asked Questions
+             Alwar Heritage Travel FAQ
           </h2>
+          
+          <p className="mt-1 text-[12px] sm:text-[13px] md:text-[14.5px] text-gray-600 leading-relaxed font-light" >Quick answers for planning a visit to Alwar's royal palaces, historic forts, heritage stays and the nearby Sariska Tiger Reserve.</p>
+          
         </div>
 
         {/* FAQ Accordion */}
@@ -34,22 +36,20 @@ export default function FAQSection() {
                   onClick={() => setOpenIndex(isOpen ? null : index)}
                   className="w-full flex items-center justify-between text-left p-4 bg-white hover:bg-[#faf8f5] transition-colors duration-300"
                 >
-                  <span className="text-[14px] sm:text-[15px] text-[#2c2c2c] pr-4">
+                  <span className="text-[14px] sm:text-[15px] text-[#2c2c2c] pr-4 ">
                     {faq.question}
                   </span>
 
                   <ChevronDown
-                    className={`w-5 h-5 text-[#AF956C] transition-transform duration-300 ${
-                      isOpen ? "rotate-180" : ""
-                    }`}
+                    className={`w-5 h-5 text-[#AF956C] transition-transform duration-300 ${isOpen ? "rotate-180" : ""
+                      }`}
                   />
                 </button>
 
                 {/* Answer with Animation */}
                 <div
-                  className={`grid transition-all duration-300 ease-in-out ${
-                    isOpen ? "grid-rows-[1fr]" : "grid-rows-[0fr]"
-                  }`}
+                  className={`grid transition-all duration-300 ease-in-out ${isOpen ? "grid-rows-[1fr]" : "grid-rows-[0fr]"
+                    }`}
                 >
                   <div className="overflow-hidden">
                     <div className="px-5 pb-5 pt-4 border-t border-[#ece7de]">
@@ -64,23 +64,6 @@ export default function FAQSection() {
           })}
         </div>
 
-        {/* CTA */}
-        <div className="mt-10 bg-[#faf8f5] rounded-md p-6 sm:p-8">
-          <h3 className="text-[14px] sm:text-[16px] font-semibold text-[#2c2c2c] mb-2">
-            Planning an Alwar Heritage Journey?
-          </h3>
-
-          <p className="leading-relaxed text-[12px] sm:text-[13px] md:text-[13px] text-gray-700 font-light text-justify mb-3 md:mb-4">
-            India Heritage Travel crafts private Rajasthan itineraries featuring Alwar's Bala Quila, City Palace, and Siliserh Lake - combined with Sariska Tiger Reserve, Neemrana Fort-Palace, and Jaipur.
-          </p>
-
-          <Link
-            href="/contact"
-            className="inline-flex items-center justify-center rounded-md bg-[#AF956C] px-6 py-2 md:py-2.5 text-[12px] sm:text-[13px] font-light text-white transition-colors duration-300 hover:bg-[#9d8157]"
-          >
-            Plan My Alwar Heritage Journey
-          </Link>
-        </div>
       </div>
     </section>
   );

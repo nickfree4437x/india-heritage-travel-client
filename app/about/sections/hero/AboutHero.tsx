@@ -59,7 +59,7 @@ export default function Hero() {
             max-w-xl
             text-[12px]
             sm:text-[13px]
-            md:text-[14px]
+            md:text-[13.5px]
             font-light
             leading-relaxed
           "

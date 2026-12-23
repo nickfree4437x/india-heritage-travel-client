@@ -21,11 +21,11 @@ export default function Itinerary() {
 
         <div className="space-y-12">
 
-          {/* ================= Day 1-3: Srinagar ================= */}
+          {/* ================= Days 1–3: Srinagar & Sonamarg ================= */}
           <div className="bg-white rounded-md shadow-sm border border-[#eee7dd] p-6 space-y-5">
 
             <h3 className="text-[17px]  font-semibold text-red-500">
-              Day 1-3: Srinagar
+              Days 1–3: Srinagar & Sonamarg
             </h3>
 
             <div className="text-gray-700 text-[12px] md:text-[13px] font-[300] leading-relaxed text-justify">
@@ -42,7 +42,7 @@ export default function Itinerary() {
                 It serves as the gateway of famous trekking routes leading to Amarnath caves & Thajiwas Glacier. It is heaven for nature lovers & adventure seekers to which the Sind River flows through. In it also lies the great Himalayan Glaciers of Kashmir Valley, namely kolhoi Glacier & Machoi Glacier.
               </p>
               <p className="mt-2">
-                SonaMarg was gateway of ancient silk route along with Gilgit connecting Kashmir to China & other Gulf countries. It has no permanent settlements because it is inaccessible during winter due to very heavy snowfall & avalanches.
+                Sonamarg was gateway of ancient silk route along with Gilgit connecting Kashmir to China & other Gulf countries. 
               </p>
             </div>
 
@@ -66,7 +66,7 @@ export default function Itinerary() {
                   It has no permanent settlements because it is inaccessible during winter due to very heavy snowfall & avalanches. The best time to visit Sonamarg is during summer (June to October).
                 </p>
                 <p className="mt-6">
-                  Next day visit Shankaracharya temple which is a scared Hindu temple on Shankaracharya Hill on the Zabarwan Range in Srinagar which is dedicated to Lord Shiva. Then visit famous Mughal Gardens located by Dal lake-Shalimar Bagh, Nishant Bagh & Chashme Shahi.
+                  Next day visit Shankaracharya temple which is a sacred Hindu temple on Shankaracharya Hill on the Zabarwan Range in Srinagar which is dedicated to Lord Shiva. Then visit famous Mughal Gardens located by Dal lake-Shalimar Bagh, Nishat Bagh & Chashme Shahi.
                 </p>
               </div>
 
@@ -87,7 +87,7 @@ export default function Itinerary() {
             </h3>
             <div className="text-gray-700 text-[12px] md:text-[13px] font-[300] leading-relaxed text-justify">
               <p>
-               Located in the Jammu & Kashmir, it is a picturesque hill station famous for its stunning snow-capped mountains, landscapes & lush meadows. It offers a perfect mixture of natural beauty & adventure as it is situated at an altitude of 2,650 meters. Gulmarg is world’s highest golf course & very famous ski resort which attracts thousand of tourists throughout the year.
+               Located in the Jammu & Kashmir, it is a picturesque hill station famous for its stunning snow-capped mountains, landscapes & lush meadows. It offers a perfect mixture of natural beauty & adventure as it is situated at an altitude of 2,650 meters. Gulmarg is world’s highest golf course & very famous ski resort which attracts thousands of tourists throughout the year.
               </p>
               <p className="mt-2">
                 Another famous spot is the Gulmarg Gondola which is the highest cable cars in the world, which provides amazing views of surrounding valleys & Peaks which makes it s best place for nature lover & adventure enthusiast.
@@ -130,10 +130,10 @@ export default function Itinerary() {
             </h3>
             <div className="text-gray-700 text-[12px] md:text-[13px] font-[300] leading-relaxed text-justify">
               <p>
-               Pahalgam, also known as ‘The Valley of Shephards’ is a popular hill station. This town is situated on the banks of Lidder River at an altitude of 7,200 ft. Phalgam is a beautiful valley which is located at the streams flowing from Sheshnag Lake & the Lidder River. The area of Pahalgam is surrounded by thick wooded pine forests, snow-clad-Himalayan Mountains & amazing vistas of meadows.
+               Pahalgam, also known as ‘The Valley of Shephards’ is a popular hill station. This town is situated on the banks of Lidder River at an altitude of 7,200 ft. Pahalgam is a beautiful valley which is located at the streams flowing from Sheshnag Lake & the Lidder River. The area of Pahalgam is surrounded by thick wooded pine forests, snow-clad-Himalayan Mountains & amazing vistas of meadows.
               </p>
               <p className="mt-2">
-                Pahalgam is the starting point of amaranth Yatra which is a Hindu pilgrimage that takes place every year in month of July-August. In this Yatra, devotees try their best way to reach the Mountain cave of Lord Shiva.
+                Pahalgam is the starting point of Amarnath Yatra which is a Hindu pilgrimage that takes place every year in month of July-August. In this Yatra, devotees try their best way to reach the Mountain cave of Lord Shiva.
               </p>
             </div>
 
@@ -202,7 +202,7 @@ export default function Itinerary() {
           <div className="bg-white rounded-md shadow-sm border border-[#eee7dd] p-6 space-y-5">
 
             <h3 className="text-[17px]  font-semibold text-red-500">
-              Day 15: Departure
+              Day 7: Departure
             </h3>
 
             <div className="grid md:grid-cols-[0.85fr_1.15fr] gap-5 md:gap-6 items-start">

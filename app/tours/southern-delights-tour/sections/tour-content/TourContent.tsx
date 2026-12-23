@@ -1,3 +1,4 @@
+
 "use client";
 
 import ExcludedServices from "@/app/tours/majestic-golden-triangle-tour/components/pricing/ExcludedServices";
@@ -11,82 +12,91 @@ export default function TourContent() {
   return (
     <div className="space-y-8 md:space-y-12 w-full">
 
-      <WhyChooseSection/>
+      <WhyChooseSection />
 
       <TourSection
         id="cochin"
-        title="Cochin – Where History Meets Commerce"
-        description={`Cochin, is former name of Kochi, popularly known as the Queen of the Arabian Sea, is a busy commercial hub rich in spice trading. It is the centre of world spice trade for many centuries. It is emerging cosmopolitan city with busy life on streets, on the other hand it is also financial, commercial & industrial capital of Kerela. Its great to see that Kochi is the only city to have underwater metro system which is world’s largest electric boat metro transportation infrastructure.
-        While you travel to Fort Kochi, you’ll feel a different time period. The fort is settled into history & culture through ages. Kochi is a place with beautiful monuments & variety of linguistic & ethenic community such as Arabian, Dutch, Phoenician, Portuguese, Chinese, and British influences.`}
+        title="Cochin – Where History Meets the Sea"
+        description={`Cochin, officially known as Kochi, is a historic port city in Kerala, popularly called the Queen of the Arabian Sea. For centuries, it has played an important role in maritime trade, particularly in the spice trade. Its rich history reflects the influence of Arab, Dutch, Portuguese, Chinese and British traders and settlers.
+
+        Explore Fort Kochi, where colonial-era architecture, historic streets and cultural landmarks reveal the city's fascinating past. From its waterfront heritage and traditional trading districts to its diverse communities, Kochi offers a memorable introduction to Kerala's cultural heritage. The city is also home to the Kochi Water Metro, an electric boat-based public transportation network.`}
         image="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779536028/cochin_mywjfc.png"
       />
 
       <TourSection
         id="alleppey"
-        title="Alleppey – World Of Coastal Delights"
-        description={`Alleppey, officially known as Alappuzha, famous among the travellers is also known as “Venice of East”. The is an immensely beautiful town, embraced by Arabian Sea in the west & many lakes, lagoons & freshwater rivers. Alleppey offers a unique experience with lush paddy fields, traditional houseboats in serene water & coconut groves.
-        This town is also famous for its Nehru Trophy Boat Race where tourists come across the globe. This town has rich cultural heritage & natural beauty, which makes it a must visit destination for travellers which assures peace of mind amidst nature’s beauty.`}
+        title="Alleppey – Explore Kerala's Famous Backwaters"
+        description={`Alleppey, officially known as Alappuzha, is one of Kerala's most celebrated backwater destinations and is often called the Venice of the East. Located along the Arabian Sea, the town is surrounded by interconnected lakes, lagoons, canals and freshwater waterways.
+
+        Alleppey is particularly famous for its traditional houseboats, scenic backwater cruises, lush paddy fields and coconut groves. Visitors can experience the peaceful rhythm of local life while travelling through its beautiful waterways. The town is also known for the Nehru Trophy Boat Race, a popular cultural event that attracts visitors from across India and beyond.`}
         image="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779536066/alleppey_h0vf7w.png"
       />
 
       <TourSection
         id="thekkady"
-        title="Thekkady – Where Nature Rules"
-        description={`Located in the Idukki district of Kerela, Thekkady is a beautiful hill station adorned with lush greenery, amazing landscapes & diverse wildlife. Here is the famous Periyar National Park, which is a sanctuary that has variety of animals which are even exotic in their natural habitat. The beautiful Periyar lake which is located within the park have the facilities of boat cruises which offers travellers unique experience to watch wildlife along the water edges.
-        The spice plantation of Thekkady is another famous spot where one can explore & learn more about cultivation of spices such as pepper, vanilla & cardamom. Along with these it has variety of outdoor activity too like trekking, nature walks, bamboo rafting. Thekaddy is a heaven for adventure enthusiast as well as nature lover.`}
+        title="Thekkady – Discover Kerala's Wildlife and Spice Plantations"
+        description={`Located in Kerala's Idukki district, Thekkady is a beautiful destination known for its lush landscapes, spice plantations and diverse wildlife. It is home to Periyar National Park and Tiger Reserve, where visitors can experience the region's rich natural environment.
+
+        Periyar Lake offers opportunities to enjoy boat cruises and observe wildlife around the forested surroundings. Thekkady is also famous for its aromatic spice plantations, where visitors can discover the cultivation of spices such as cardamom, black pepper and vanilla. With activities including trekking, nature walks and bamboo rafting, Thekkady offers memorable experiences for nature lovers and adventure enthusiasts.`}
         image="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779536097/thekkady_gxn8pa.png"
       />
 
       <TourSection
         id="munnar"
-        title="Munnar – South India’s Alpine Haven"
-        description={`Munnar, the mesmerising hill-station in the Western Ghats of Kerala, is famous for its amazing rolling hills, cool climate, beautiful valleys & tea plantation. Also referred to as the “Kashmir of South India”, it’s a place of natural beauty. Located along the banks of three beautiful rivers – Madupetti, Nallathanni, and Periavaru, Munnar also have vast tea plantations & natural bird sanctuaries. Here you can also explore the tea museums & factories to learn more about the process of tea production. It have a rich biodiversity & breath-taking scenery, makes it a perfect gataway dor trekkers & nature lovers.`}
+        title="Munnar – Explore South India's Scenic Tea Hills"
+        description={`Munnar is a picturesque hill station in Kerala's Western Ghats, celebrated for its rolling hills, pleasant climate, scenic valleys and extensive tea plantations. Often called the Kashmir of South India, this destination offers beautiful landscapes and a peaceful mountain atmosphere.
+
+        Munnar is famous for its sprawling tea estates, tea museums and factories, where visitors can learn about the region's tea-growing heritage and production process. Its surrounding hills, scenic viewpoints and natural landscapes also make it a popular destination for trekking, sightseeing and nature exploration.`}
         image="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779536136/munnar_dqymhf.png"
       />
 
       <TourSection
         id="madurai"
-        title="Madurai – Where Culture Means Commerce"
-        description={`During the Sangam Period Madurai was a major cultural & commercial centre & also India’s most iconic pilgrimage destination. It is famous for rich culture & vibrant festivals majorly the Meenakshi Thirukalyanam.
-        This city is also famous for fragment flowers which include sambac jasmine which fills Nandan Market with hundred of strings. Another importants places include Meenakshi Amma Temple known for it amazing Dravadian architecture.
-        culture, pilgrimage.`}
+        title="Madurai – Discover the Cultural Heritage of Tamil Nadu"
+        description={`Madurai is one of Tamil Nadu's oldest historic cities and an important centre of South Indian culture, spirituality and heritage. Its history dates back to the Sangam period, when it developed as a prominent centre of trade, literature and cultural activity.
+
+        The city is especially famous for the magnificent Meenakshi Amman Temple, renowned for its colourful gopurams and remarkable Dravidian architecture. Madurai also celebrates vibrant cultural festivals, including the Meenakshi Thirukalyanam. Its traditional flower markets, local crafts and historic landmarks offer visitors an insight into the city's enduring cultural traditions.`}
         image="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1782273001/madurai_tufaei.jpg"
       />
 
       <TourSection
         id="thanjavur"
-        title="Thanjavur – Where History Meets Culture"
-        description={`A historic city in Tamil Nadu, Thanjavor is known for its rich cultural heritage. 
-          It played an important role in development of South Indian art, architecture & literature. 
-          Thanjavor is also famous for its traditional dance Bharatnatyam, classical Tanjore paintings & Carnatic music. It also have a UNESCO world heritage site Brihadeswarar Temple which is famous for its grand architecture. Often called as “Rice Bowl of Tamil Nadu” Thanjavor have extensive rice cultivation & also known for traditional handicrafts like Tanjore dolls & intricate bronze work.`}
+        title="Thanjavur – Discover the Legacy of the Chola Dynasty"
+        description={`Thanjavur, also known as Tanjore, is a historic city in Tamil Nadu celebrated for its remarkable cultural and architectural heritage. It played an important role in the development of South Indian art, architecture, literature and classical traditions.
+
+        The city is home to the magnificent Brihadeeswara Temple, a UNESCO World Heritage Site and an outstanding example of Chola architecture. Thanjavur is also renowned for its traditional Tanjore paintings, Bharatanatyam, Carnatic music and distinctive handicrafts, including Tanjore dolls and bronze work. Often called the Rice Bowl of Tamil Nadu, the region is also known for its extensive rice cultivation.`}
         image="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1782272522/pexels-roman-saienko-1867764487-37809032_lajzgp.jpg"
       />
 
       <TourSection
         id="pondicherry"
-        title="Pondicherry – Coastal City Of South India"
-        description={`Pondicherry officially known as Puducherry is a coastal city in South India. It is famous for its French colonial heritage & Indian culture. Major sites to visit include French Quarter, Auroville (an experimental township), the Promenade Beach, and the Sri Aurobindo Ashram.`}
+        title="Pondicherry – Experience French Colonial Heritage"
+        description={`Pondicherry, officially known as Puducherry, is a coastal destination in South India known for its distinctive blend of French colonial heritage and Indian culture. Its historic French Quarter features charming colonial buildings, colourful streets and distinctive architectural influences.
+
+        Visitors can explore landmarks such as the Basilica of the Sacred Heart of Jesus, Arulmigu Manakula Vinayagar Temple and the historic Promenade Beach. The nearby Auroville township and Sri Aurobindo Ashram also add to the destination's cultural and spiritual appeal.`}
         image="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779536309/pondicherry_f8iddx.png"
       />
 
       <TourSection
         id="mahabalipuram"
-        title="Mahabalipuram – Historic Town Of Tamil Nadu"
-        description={`It is a historic coastal town in Tamil Nadu famous for its amazing rock-cut temples & monuments which are of 7th & 8th centuries. It is also considered as World Heritage Site for its ancient architecture, beautiful beaches & intricate stone craving.`}
+        title="Mahabalipuram – Explore Ancient Rock-Cut Architecture"
+        description={`Mahabalipuram, also known as Mamallapuram, is a historic coastal town in Tamil Nadu famous for its remarkable rock-cut monuments, ancient temples and stone sculptures dating primarily from the Pallava period.
+
+        Recognised as a UNESCO World Heritage Site, the town is home to celebrated landmarks such as the Shore Temple, Pancha Rathas and ancient cave temples. Its distinctive stone architecture, traditional craftsmanship and scenic coastline make Mahabalipuram an important destination for exploring South India's architectural and cultural heritage.`}
         image="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779536343/mahabalipuram_vbswys.png"
       />
 
       <TourSection
         id="mumbai"
-        title="Mumbai – A City Of Dreams"
-        description={`Mumbai, the “City of Dreams”, is a bustling financial capital of India & also the largest city in the country. The location of it along the Arabian Sea makes it a beautiful city with diverse culture, fast-paced life & historic landmark.
-        The most famous iconic landmark Gateway of India, & Chhatrapati Shivaji Maharaj Terminus,is also a UNESCO World Heritage site & architectural marvel. The most famous Marine Drive also called as “Queen’s Necklace” due to due to its twinkling night lights & another charm of Mumbai is Juhu beach provides an endless experience.`}
+        title="Mumbai – Discover India's Vibrant City of Dreams"
+        description={`Mumbai, popularly known as the City of Dreams, is India's financial capital and one of its most vibrant metropolitan cities. Located along the Arabian Sea, it is known for its diverse culture, historic architecture, bustling streets and lively coastal atmosphere.
+
+        The city is home to iconic landmarks such as the Gateway of India and Chhatrapati Shivaji Maharaj Terminus, a UNESCO World Heritage Site celebrated for its Victorian Gothic architecture. Other notable attractions include Marine Drive, popularly known as the Queen's Necklace, and Juhu Beach. Mumbai offers a fascinating blend of history, culture, architecture and modern urban life.`}
         image="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779536378/mumbai_igurwl.png"
       />
 
       <HighlightsInclusions />
 
-      {/* 🔥 CUSTOM SMALL GAP */}
       <div className="space-y-6">
         <ItinerarySection />
         <ExcludedServices />

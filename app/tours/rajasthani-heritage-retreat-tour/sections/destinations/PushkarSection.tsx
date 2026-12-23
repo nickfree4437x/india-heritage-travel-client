@@ -1,10 +1,12 @@
-"use client";
 
 import Image from "next/image";
 
 export default function PushkarSection() {
   return (
-    <div id="pushkar" className="w-full max-w-5xl mx-auto scroll-mt-20 md:scroll-mt-24">
+    <div
+      id="pushkar"
+      className="w-full max-w-5xl mx-auto scroll-mt-20 md:scroll-mt-24"
+    >
 
       {/* Heading */}
       <h2 className="text-[16px] sm:text-[20px] md:text-[20px] lg:text-[22px] tracking-wide text-[#2c2c2c] font-semibold mb-2 sm:mb-3">
@@ -14,10 +16,11 @@ export default function PushkarSection() {
       {/* Description */}
       <div className="text-gray-700 mb-4 sm:mb-5 md:mb-6 leading-relaxed text-[12px] sm:text-[13px] font-[300] md:text-[14px] text-justify space-y-3 sm:space-y-4">
         <p>
-          Pushkar is famous as one of the holiest cities of India. A journey to Pushkar is considered as the ultimate pilgrimage for Hindus that must be undertaken to attain salvation. Pushkar Camel Fair, Held each November at the time of the Kartik Purnima (full moon), is one of India's most highly-rated travel experiences attracting thousands of camels, horses and cattle and visited by over 400,000 people over a period of around fourteen days.
+          Discover Pushkar, one of Rajasthan's most renowned spiritual destinations, famous for its sacred Pushkar Lake and the revered Brahma Temple. The town holds great religious significance for Hindu pilgrims and offers a peaceful atmosphere shaped by ancient traditions, temples, and vibrant local culture.
         </p>
+
         <p>
-          For visitors it's a once-in-a-lifetime opportunity to witness the colour, spectacle and carnival of one of the last great traditional melas, which brings livestock, farmers, traders and villagers from all over Rajasthan
+          Pushkar is also famous for its annual Camel Fair, traditionally held around Kartik Purnima. This colourful cultural gathering brings together camel and livestock traders, farmers, local communities, and visitors from across Rajasthan and beyond. Experience traditional festivities, local markets, folk performances, and the unique cultural heritage of this historic town.
         </p>
       </div>
 
@@ -28,6 +31,7 @@ export default function PushkarSection() {
           alt="Pushkar Lake and Brahma Temple in Rajasthan"
           width={1200}
           height={800}
+          sizes="(max-width: 768px) 100vw, (max-width: 1024px) 90vw, 1024px"
           className="w-full h-auto max-h-[500px] object-cover"
         />
       </div>

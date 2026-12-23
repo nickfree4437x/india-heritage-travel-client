@@ -21,22 +21,24 @@ export default function Itinerary() {
 
         <div className="space-y-12">
 
-          {/* ================= Day 1: Delhi ================= */}
+          {/* ================= Day 1: Delhi ================= */}     
           <div className="bg-white rounded-md shadow-sm border border-[#eee7dd] p-6 space-y-5">
 
-            <h3 className="text-[17px]  font-semibold text-red-500">
+            <h3 className="text-[17px] font-semibold text-red-500">
               Day 1: Delhi
             </h3>
 
             <div className="text-gray-700 text-[12px] md:text-[13px] font-[300] leading-relaxed text-justify">
               <p>
-               Whenever you reach at the Delhi Airport, we’ll welcome you with a sign board and take you to your well-prepared hotel for a comfortable stay.
+                Upon your arrival at Delhi Airport, our representative will welcome you with a signboard and assist you with your transfer to the hotel for a comfortable stay.
               </p>
+
               <p className="mt-2">
-                If you prefer to wake up early, you can explore more into Delhi’s rich history, politics, and spirituality. Explore everything from iconic landmarks such as India Gate, the President’s House, and Parliament House to the city’s major role in the Freedom Struggle.
+                Depending on your arrival time, explore Delhi's rich history, political heritage and spiritual landmarks. Discover iconic attractions such as India Gate, Rashtrapati Bhavan (President's House) and Parliament House, which reflect the city's historical and national significance.
               </p>
+
               <p className="mt-2">
-                You can also dive yourself in history at Gandhi Smriti and the unique Qutub Minar. Experience the charm of Old Delhi through a rickshaw ride, uncovering treasures such as Jama Masjid, Red Fort, and Raj Ghat. Don’t forget to explore Gurudwara Bangla Sahib and the serene Nizamuddin Sufi Saint Mosque. Enrich your senses at Akshardham Temple, Humayun’s Tomb and Lotus Temple, and, and don’t miss the lively Chandni Chowk market for the perfect shopping.
+                Continue your exploration with Gandhi Smriti and the historic Qutub Minar. Experience the charm of Old Delhi with a traditional rickshaw ride through its lively streets, discovering landmarks such as Jama Masjid, Red Fort and Raj Ghat. You can also visit Gurudwara Bangla Sahib, Nizamuddin Dargah, Akshardham Temple, Humayun's Tomb and the Lotus Temple. Don't miss the vibrant Chandni Chowk market for a memorable shopping experience.
               </p>
             </div>
 
@@ -44,11 +46,12 @@ export default function Itinerary() {
 
               {/* IMAGE */}
               <div className="w-full flex justify-center">
-                <div className="relative h-[240px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
+                <div className="relative h-[240px] w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
                   <Image
                     src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779542560/i1_kgafgg.webp"
                     alt="Historic landmarks and architecture in Delhi, India"
                     fill
+                    sizes="(max-width: 768px) 100vw, 350px"
                     className="object-cover"
                   />
                 </div>
@@ -57,32 +60,37 @@ export default function Itinerary() {
               {/* TEXT */}
               <div className="text-gray-700 text-[12px] md:text-[13px] font-[300] leading-relaxed text-justify">
                 <p>
-                  We’ll manage your journey based on your schedule and preferences, inviting you to discover Delhi’s perfect mixture of history and modern vibrancy.
+                  Your sightseeing experience will be planned according to your arrival schedule and personal preferences, allowing you to discover Delhi's fascinating blend of historic heritage and modern city life.
                 </p>
+
                 <p className="mt-2">
-                  Some places will be explored as per your convenience and based on your personal preferences and schedule.
+                  The attractions covered will depend on the available time and your preferred sightseeing schedule.
                 </p>
               </div>
 
             </div>
 
             <div className="pt-2">
-              <p className="font-semibold text-[14px]">Next stop: Chandigarh</p>
-              <p className="text-[12px] sm:text-[13px] font-[300] text-gray-700">A 4-hour drive (243 km) from Delhi.</p>
+              <p className="font-semibold text-[14px]">
+                Next stop: Chandigarh
+              </p>
+              <p className="text-[12px] sm:text-[13px] font-[300] text-gray-700">
+                A 4-hour drive (243 km) from Delhi.
+              </p>
             </div>
 
           </div>
 
-          {/* ================= Day 2: Chandigarh ================= */}
+          {/* ================= Day 2: Chandigarh ================= */}          
           <div className="bg-white rounded-md shadow-sm border border-[#eee7dd] p-6 space-y-5">
 
-            <h3 className="text-[17px]  font-semibold text-red-500">
+            <h3 className="text-[17px] font-semibold text-red-500">
               Day 2: Chandigarh
             </h3>
 
             <div className="text-gray-700 text-[12px] md:text-[13px] font-[300] leading-relaxed text-justify">
               <p>
-               Often called as Gateway to the Himalayas, Chandigarh is an amazing place to take a break while venturing inti Himalayas.
+                Often regarded as a gateway to the Himalayas, Chandigarh is a beautiful planned city and a pleasant stop on your journey towards the mountains of Himachal Pradesh. Known for its modern architecture, organised urban layout and green surroundings, the city offers a refreshing introduction to your Himalayan journey.
               </p>
             </div>
 
@@ -90,11 +98,12 @@ export default function Itinerary() {
 
               {/* IMAGE */}
               <div className="w-full flex justify-center">
-                <div className="relative h-[240px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
+                <div className="relative h-[240px] w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
                   <Image
                     src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779542611/i2_r4njgs.jpg"
-                    alt="	Rock Garden and landscaped sculptures in Chandigarh"
+                    alt="Rock Garden featuring artistic sculptures made from recycled materials in Chandigarh"
                     fill
+                    sizes="(max-width: 768px) 100vw, 350px"
                     className="object-cover"
                   />
                 </div>
@@ -102,34 +111,42 @@ export default function Itinerary() {
 
               {/* TEXT */}
               <div className="text-gray-700 text-[12px] md:text-[13px] font-[300] leading-relaxed text-justify">
-                <p> 
-                 Visit famous Rock Garden which is a beautiful & huge sculpture garden which was founded by Nek chand. It was built of home waste & industrial waste & thrown-away items.
-                </p>
                 <p>
-                  Later at evening you can visit beautiful Sukhna lake which lies on the foothills of Shivalik range. There you can enjoy beauty of nature & cool breeze.
+                  Visit the famous Rock Garden of Chandigarh, an extraordinary sculpture garden created by Nek Chand using discarded household and industrial materials. Its creative installations and artistic structures make it one of the city's most distinctive attractions.
+                </p>
+
+                <p className="mt-2">
+                  Later in the evening, visit the beautiful Sukhna Lake, situated at the foothills of the Shivalik Range. Enjoy the peaceful lakeside atmosphere, scenic surroundings and refreshing breeze before continuing your Himalayan adventure.
                 </p>
               </div>
+
             </div>
+
             <div className="pt-2">
-              <p className="font-semibold text-[14px]">Next stop: Manali</p>
-              <p className="text-[12px] sm:text-[13px] font-[300] text-gray-700">A 6-8-hour drive (268 km) from Chandigarh.</p>
+              <p className="font-semibold text-[14px]">
+                Next stop: Manali
+              </p>
+              <p className="text-[12px] sm:text-[13px] font-[300] text-gray-700">
+                A 6–8-hour drive (268 km) from Chandigarh.
+              </p>
             </div>
 
           </div>
 
-          {/* ================= Day 3-4: Manali ================= */}
+          {/* ================= Day 3-4: Manali ================= */}        
           <div className="bg-white rounded-md shadow-sm border border-[#eee7dd] p-6 space-y-5">
 
-            <h3 className="text-[17px]  font-semibold text-red-500">
-              Day 3-4: Manali
+            <h3 className="text-[17px] font-semibold text-red-500">
+              Day 3–4: Manali
             </h3>
 
             <div className="text-gray-700 text-[12px] md:text-[13px] font-[300] leading-relaxed text-justify">
               <p>
-               Located between the snow-capped mountains of Pir Pranjal & Dhauladhar ranges, Manali is most popular hill station in India. It has lush green forests, jaw-dropping views, rivers, constant fragrance of pines & freshness- Manali is blessed with amazing scenic beauty.
+                Surrounded by the majestic Pir Panjal and Dhauladhar mountain ranges, Manali is one of the most popular hill stations in Himachal Pradesh. Known for its lush green forests, snow-capped peaks, scenic valleys and the refreshing atmosphere of the Himalayas, this beautiful destination offers a memorable mountain experience.
               </p>
+
               <p className="mt-2">
-                You’ll be driving on the road running besides the beautiful Beas River. Visit Hadimba Temple which was built in 1553 with four-tiered pagoda roof & is famous for amazingly carved doorway & the jungle park.
+                Enjoy a scenic drive alongside the beautiful Beas River and visit the historic Hadimba Devi Temple, built in 1553. Surrounded by cedar forests, the temple is famous for its distinctive four-tiered pagoda-style roof and intricately carved wooden entrance.
               </p>
             </div>
 
@@ -137,115 +154,147 @@ export default function Itinerary() {
 
               {/* IMAGE */}
               <div className="w-full flex justify-center">
-                <div className="relative h-[240px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
+                <div className="relative h-[240px] w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
                   <Image
                     src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779542657/i3_avnoit.jpg"
                     alt="Snow-capped Himalayan mountains and scenic landscapes in Manali"
-                  fill
-                  className="object-cover"
-                 />
+                    fill
+                    sizes="(max-width: 768px) 100vw, 350px"
+                    className="object-cover"
+                  />
                 </div>
               </div>
 
               {/* TEXT */}
               <div className="text-gray-700 text-[12px] md:text-[13px] font-[300] leading-relaxed text-justify">
-                <p> 
-                 Visit Old manali after that, it is as if you’ve stepped into another world, it looks like a retro world.
+                <p>
+                  Explore Old Manali, known for its charming streets, relaxed atmosphere and distinctive mountain-town character. Enjoy the local cafés, traditional surroundings and beautiful views of the valley.
                 </p>
+
                 <p className="mt-2">
-                 Later visit Mall Road which is the heart of the town. It has amazing hotels; restaurants & commercial center also have numerous shops & emporiums. You can have amazing shopping experience there.
+                  Later, visit Mall Road, the heart of Manali, where you can explore local markets, shops, restaurants and cafés. It is a great place to experience the lively atmosphere of this popular Himalayan hill station and enjoy some shopping.
                 </p>
               </div>
 
             </div>
 
             <div className="pt-2">
-              <p className="font-semibold text-[14px]">Next stop: Chandratal</p>
-              <p className="text-[12px] sm:text-[13px] font-[300] text-gray-700">A 3.7-hour drive (111 km) from Manali</p>
+              <p className="font-semibold text-[14px]">
+                Next stop: Chandratal
+              </p>
+              <p className="text-[12px] sm:text-[13px] font-[300] text-gray-700">
+                A 3.7-hour drive (111 km) from Manali.
+              </p>
             </div>
 
           </div>
 
-          {/* ================= Day 5: Chandratal ================= */}
+          {/* ================= Day 5: Chandratal ================= */}          
           <div className="bg-white rounded-md shadow-sm border border-[#eee7dd] p-6 space-y-5">
 
-            <h3 className="text-[17px]  font-semibold text-red-500">
+            <h3 className="text-[17px] font-semibold text-red-500">
               Day 5: Chandratal
             </h3>
+
             <div className="text-gray-700 text-[12px] md:text-[13px] font-[300] leading-relaxed text-justify">
               <p>
-               Visit ChandraTal Image via Atal Tunnel. On the way you’ll se some amazing waterfalls, snow peaks, sheeps & horses grazing in green fields. The view changes from green mountains to Rocky Mountains covered with snow which is mesmerizing.
+                Continue your journey towards Chandratal Lake via the Atal Tunnel, enjoying the spectacular Himalayan scenery along the way. As you travel, the landscape gradually changes from lush green valleys and cascading waterfalls to rugged mountains, rocky terrain and snow-covered peaks. You may also spot sheep and horses grazing in the mountain meadows.
               </p>
+
               <p className="mt-2">
-                You’ll have your lunch at Batal which is a cold-chill place with clear blue sky.  Reaching Chandratal by evening you’ll explore walking by heavenly lake & camps & enjoy night view with an amazing night sky.
+                Stop at Batal for lunch before continuing towards Chandratal. On arrival, admire the breathtaking surroundings of this high-altitude lake and enjoy the peaceful atmosphere of the nearby campsites. As evening approaches, take in the clear mountain skies and the beautiful views of the surrounding Himalayan landscape.
               </p>
+
               <p className="mt-2">
-                In the early morning you’ll experience the best sunrise of your life where silica in the dry mountain gives a silver sparkle shine.
+                Wake up early to experience the beautiful mountain sunrise, when the changing sunlight illuminates the surrounding rocky peaks and creates a spectacular natural landscape.
               </p>
             </div>
 
             <div className="grid md:grid-cols-[350px_1fr] gap-4 items-start">
+
+              {/* IMAGE */}
               <div className="w-full flex justify-center">
-                <div className="relative h-[240px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
+                <div className="relative h-[240px] w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
                   <Image
                     src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779542709/i4_zvyz7m.jpg"
-                    alt="Chandratal Lake surrounded by Himalayan mountains"
+                    alt="Chandratal Lake surrounded by the rugged Himalayan mountains in Himachal Pradesh"
                     fill
+                    sizes="(max-width: 768px) 100vw, 350px"
                     className="object-cover"
                   />
                 </div>
               </div>
 
+              {/* TEXT */}
               <div className="text-gray-700 text-[12px] md:text-[13px] font-[300] leading-relaxed text-justify">
                 <p>
-                  Later you can enjoy hiking to Chandratal lake where you’ll experience changing colors of lake.
+                  Enjoy a scenic walk or hike towards Chandratal Lake, famous for its crystal-clear waters and changing shades of blue and green. The breathtaking mountain reflections make it one of the most memorable natural attractions in Spiti Valley.
                 </p>
+
                 <p className="mt-2">
-                 On the lakeside you’ll witness hundreds of kinds of wildflowers which is a place said by legends that this is a site where fairies descended from the heaven.
+                  During the warmer months, the surrounding landscape comes alive with seasonal alpine wildflowers, adding to the beauty of this peaceful Himalayan destination.
                 </p>
               </div>
+
             </div>
-            <div>
-              <p className="font-semibold text-[14px]">Next stop: Kaza</p>
-              <p className="text-[12px] sm:text-[13px] font-[300] text-gray-700">A 3-hour drive (97.7 km) from ChandraTal.</p>
+
+            <div className="pt-2">
+              <p className="font-semibold text-[14px]">
+                Next stop: Kaza
+              </p>
+              <p className="text-[12px] sm:text-[13px] font-[300] text-gray-700">
+                A 3-hour drive (97.7 km) from Chandratal.
+              </p>
             </div>
 
           </div>
 
-          {/* ================= Day 6: Kaza ================= */}
+          {/* ================= Day 6: Kaza ================= */}          
           <div className="bg-white rounded-md shadow-sm border border-[#eee7dd] p-6 space-y-5">
 
-            <h3 className="text-[17px]  font-semibold text-red-500">
+            <h3 className="text-[17px] font-semibold text-red-500">
               Day 6: Kaza
             </h3>
+
             <div className="grid md:grid-cols-[350px_1fr] gap-4 items-start">
 
+              {/* IMAGE */}
               <div className="w-full flex justify-center">
-                <div className="relative h-[240px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
+                <div className="relative h-[240px] w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
                   <Image
                     src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779542753/i5_gfpu6g.jpg"
-                    alt="Kaza town and surrounding mountain landscapes in Spiti Valley"
+                    alt="Kaza town surrounded by rugged Himalayan mountains in Spiti Valley"
                     fill
+                    sizes="(max-width: 768px) 100vw, 350px"
                     className="object-cover"
                   />
                 </div>
               </div>
 
+              {/* TEXT */}
               <div className="text-gray-700 text-[12px] md:text-[13px] font-[300] leading-relaxed text-justify">
                 <p>
-                 Reach Kaza by crossing Kunzumla Pass which is the region’s highest pass(14,928ft) which offers spectacular views.
+                  Continue your journey towards Kaza, the main town and administrative headquarters of Spiti Valley. The route offers spectacular views of rugged mountain landscapes, remote Himalayan villages and dramatic high-altitude scenery.
                 </p>
+
                 <p className="mt-2">
-                 Kaza is capital of Spiti, it is the most significant settlement you’ll witness in this planet.
+                  Kaza is an important centre for exploring the cultural heritage and natural beauty of Spiti. Take some time to experience the peaceful mountain atmosphere, explore the local surroundings and enjoy the unique lifestyle of this Himalayan town.
                 </p>
+
                 <p className="mt-2">
-                 Have your dinner & enjoy the night here.
+                  After exploring Kaza, enjoy your dinner and relax at your hotel for an overnight stay.
                 </p>
               </div>
+
             </div>
-            <div>
-              <p className="font-semibold text-[14px]">Next stop: Tabo</p>
-              <p className="text-[12px] sm:text-[13px] font-[300] text-gray-700">A 1.5-hour drive (47.9 km) from Kaza..</p>
+
+            <div className="pt-2">
+              <p className="font-semibold text-[14px]">
+                Next stop: Tabo
+              </p>
+              <p className="text-[12px] sm:text-[13px] font-[300] text-gray-700">
+                A 1.5-hour drive (47.9 km) from Kaza.
+              </p>
             </div>
 
           </div>
@@ -293,19 +342,20 @@ export default function Itinerary() {
             </div>
           </div>
 
-          {/* ================= Day 9-10 Langza ================= */}
+          {/* ================= Day 9-10 Langza ================= */}      
           <div className="bg-white rounded-md shadow-sm border border-[#eee7dd] p-6 space-y-5">
 
-            <h3 className="text-[17px]  font-semibold text-red-500">
-              Day 9-10 Langzay
+            <h3 className="text-[17px] font-semibold text-red-500">
+              Day 9–10: Langza
             </h3>
 
             <div className="text-gray-700 text-[12px] md:text-[13px] font-[300] leading-relaxed text-justify">
-              <p className="mt-2">
-               Langza is a state surrounded by snow-clad mountains, barren landscapes & green pastures & have beautiful golden statue of Buddha & an ancient temple called ‘Lang’ & is said to be the Abode of the Deities of region.
+              <p>
+                Surrounded by snow-capped mountains, rugged landscapes and green pastures, Langza is one of the most picturesque villages in Spiti Valley. The village is famous for its magnificent golden Buddha statue, traditional Himalayan architecture and the ancient Lang Temple, which holds cultural and spiritual significance for the local community.
               </p>
+
               <p className="mt-2">
-                It is famous for its rich fossil reserve of marine plants & animals. Spiti lay submerged under Tethys sea millions years ago & the fossil of se alife can be easily found scattered close to the village.
+                Langza is also renowned for its rich marine fossil deposits. Millions of years ago, this region was part of the ancient Tethys Sea, and visitors can discover fossilised marine organisms in the surrounding landscape, offering a fascinating glimpse into the geological history of the Himalayas.
               </p>
             </div>
 
@@ -313,131 +363,171 @@ export default function Itinerary() {
 
               {/* IMAGE */}
               <div className="w-full flex justify-center">
-                <div className="relative h-[240px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
+                <div className="relative h-[240px] w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
                   <Image
                     src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779542841/i7_anuirl.jpg"
-                    alt="Golden Buddha statue and mountain landscape in Langza, Spiti Valley"
+                    alt="Golden Buddha statue overlooking the Himalayan landscape in Langza, Spiti Valley"
                     fill
-                  className="object-cover"
-                 />
+                    sizes="(max-width: 768px) 100vw, 350px"
+                    className="object-cover"
+                  />
                 </div>
               </div>
 
               {/* TEXT */}
               <div className="text-gray-700 text-[12px] md:text-[13px] font-[300] leading-relaxed text-justify">
                 <p>
-                 Later visit Komik village & hikkim which lies at an altitude of 14,830 ft & is famous for highest motorable village in Asia.
+                  Continue your exploration with visits to the nearby villages of Komic and Hikkim. Komic is known for its high-altitude location and traditional Buddhist monastery, while Hikkim is famous for its remote mountain post office, one of the region's most distinctive attractions.
                 </p>
+
                 <p className="mt-2">
-                  It has the highest Buddhist Monastery in the world which is – ‘Maitreya Buddha’ or ‘The Future Buddha’.
+                  Enjoy the spectacular mountain views, experience the traditional lifestyle of these remote Himalayan settlements and discover the unique cultural heritage of Spiti Valley.
                 </p>
               </div>
 
             </div>
 
             <div className="pt-2">
-              <p className="font-semibold text-[14px]">Next stop: Manali</p>
-              <p className="text-[12px] sm:text-[13px] font-[300] text-gray-700">A 5.7-hour drive (195.7 km) from Langza.</p>
-            </div>
-
-          </div>
-
-           {/* ================= Day 10-11: Manali  ================= */}
-          <div className="bg-white rounded-md shadow-sm border border-[#eee7dd] p-6 space-y-5">
-
-            <h3 className="text-[17px]  font-semibold text-red-500">
-              Day 10-11: Manali
-            </h3>
-            <div className="grid md:grid-cols-[350px_1fr] gap-4 items-start">
-
-              <div className="w-full flex justify-center">
-                <div className="relative h-[240px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
-                  <Image
-                    src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779542899/i7_rsld6m.jpg"
-                    alt="Scenic mountain valleys and snow-covered peaks in Manali"
-                    fill
-                    className="object-cover"
-                  />
-                </div>
-              </div>
-
-              <div className="text-gray-700 text-[12px] md:text-[13px] font-[300] leading-relaxed text-justify">
-                <p>
-                 It is a popular tourist destination which serves a gateway to Lahaul & spiti district as well as Leh Ladakh. Best time to visit here is October to February where you can witness snowfall & snow-covered mountains.
-                </p>
-                <p className="mt-2">
-                  Visit this beautiful place which has amazing views, greenery, snow-kissed peaks, lush valleys. Later visit Mall Road in the evening for shopping.
-                </p>
-              </div>
-            </div>
-            <div>
-              <p className="font-semibold text-[14px]">Next stop: Chandigarh</p>
-              <p className="text-[12px] sm:text-[13px] font-[300] text-gray-700">A 5.7-hour drive (270.7 km) from Manali..</p>
-            </div>
-          </div>
-
-          {/* ================= Day 12: Chandigarh  ================= */}
-          <div className="bg-white rounded-md shadow-sm border border-[#eee7dd] p-6 space-y-5">
-
-            <h3 className="text-[17px]  font-semibold text-red-500">
-              Day 12: Chandigarh
-            </h3>
-            <div className="text-gray-700 text-[12px] md:text-[13px] font-[300] leading-relaxed text-justify">
-              <p className="mt-2">
-               Chandigarh is located on the foothills of Shivaliks & is famous as one of the best in urban planning & modern architecture. It derives its name from the temple of “Chandi Mandir”. 
+              <p className="font-semibold text-[14px]">
+                Next stop: Manali
+              </p>
+              <p className="text-[12px] sm:text-[13px] font-[300] text-gray-700">
+                A 5.7-hour drive (195.7 km) from Langza.
               </p>
             </div>
+
+          </div>
+
+          {/* ================= Day 10-11: Manali  ================= */}         
+          <div className="bg-white rounded-md shadow-sm border border-[#eee7dd] p-6 space-y-5">
+
+            <h3 className="text-[17px] font-semibold text-red-500">
+              Day 10–11: Manali
+            </h3>
+
             <div className="grid md:grid-cols-[350px_1fr] gap-4 items-start">
 
+              {/* IMAGE */}
               <div className="w-full flex justify-center">
-                <div className="relative h-[240px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
+                <div className="relative h-[240px] w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
                   <Image
-                    src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779542963/i8_i2efml.jpg"
-                    alt="Modern architecture and landscaped gardens in Chandigarh"
+                    src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779542899/i7_rsld6m.jpg"
+                    alt="Scenic mountain valleys and snow-covered Himalayan peaks in Manali"
                     fill
+                    sizes="(max-width: 768px) 100vw, 350px"
                     className="object-cover"
                   />
                 </div>
               </div>
 
+              {/* TEXT */}
               <div className="text-gray-700 text-[12px] md:text-[13px] font-[300] leading-relaxed text-justify">
                 <p>
-                  The deity “Chandi” who was the goddess of power & a fort of ‘garh’ beyond the temple sis what gave this city the beautiful name ‘Chandigarh’
+                  Return to Manali, a popular Himalayan hill station that serves as an important gateway to the Lahaul and Spiti regions as well as Leh-Ladakh. Surrounded by beautiful mountain valleys, lush greenery and snow-covered peaks, Manali offers a refreshing atmosphere after exploring the remote landscapes of Spiti Valley.
                 </p>
+
                 <p className="mt-2">
-                  The city is famous for well kept gardens, magnificent government buildings & broad tree-lined boulevards. It is the gateway to the Himalayan foothills.
+                  Enjoy some leisure time exploring the scenic surroundings of Manali. Later, visit Mall Road in the evening, where you can explore local shops, cafés and restaurants while experiencing the lively atmosphere of this popular mountain destination.
                 </p>
               </div>
+
             </div>
+
+            <div className="pt-2">
+              <p className="font-semibold text-[14px]">
+                Next stop: Chandigarh
+              </p>
+              <p className="text-[12px] sm:text-[13px] font-[300] text-gray-700">
+                A 5.7-hour drive (270.7 km) from Manali.
+              </p>
+            </div>
+
           </div>
 
-          {/* ================= Day 15 ================= */}
+          {/* ================= Day 12: Chandigarh  ================= */}         
           <div className="bg-white rounded-md shadow-sm border border-[#eee7dd] p-6 space-y-5">
 
-            <h3 className="text-[17px]  font-semibold text-red-500">
+            <h3 className="text-[17px] font-semibold text-red-500">
+              Day 12: Chandigarh
+            </h3>
+
+            <div className="text-gray-700 text-[12px] md:text-[13px] font-[300] leading-relaxed text-justify">
+              <p>
+                Located near the foothills of the Shivalik Range, Chandigarh is renowned for its well-planned urban layout, modern architecture and beautifully maintained green spaces. The city derives its name from Chandi Mandir, a temple dedicated to Goddess Chandi, with "garh" meaning fort.
+              </p>
+            </div>
+
+            <div className="grid md:grid-cols-[350px_1fr] gap-4 items-start">
+
+              {/* IMAGE */}
+              <div className="w-full flex justify-center">
+                <div className="relative h-[240px] w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
+                  <Image
+                    src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779542963/i8_i2efml.jpg"
+                    alt="Modern architecture and landscaped gardens in Chandigarh, India"
+                    fill
+                    sizes="(max-width: 768px) 100vw, 350px"
+                    className="object-cover"
+                  />
+                </div>
+              </div>
+
+              {/* TEXT */}
+              <div className="text-gray-700 text-[12px] md:text-[13px] font-[300] leading-relaxed text-justify">
+                <p>
+                  The name Chandigarh reflects the city's connection with Goddess Chandi and the historic Chandi Mandir. Beyond its cultural roots, the city is admired for its distinctive architectural planning and organised urban design.
+                </p>
+
+                <p className="mt-2">
+                  Explore the city's broad tree-lined boulevards, landscaped gardens and impressive government buildings. Chandigarh offers a pleasant blend of cultural heritage, modern architecture and peaceful surroundings, making it a memorable stop before your onward journey.
+                </p>
+              </div>
+
+            </div>
+
+          </div>
+
+          {/* ================= Day 15 ================= */}       
+          <div className="bg-white rounded-md shadow-sm border border-[#eee7dd] p-6 space-y-5">
+
+            <h3 className="text-[17px] font-semibold text-red-500">
               Day 15: Departure
             </h3>
 
             <div className="grid md:grid-cols-[350px_1fr] gap-4 items-start">
 
+              {/* IMAGE */}
               <div className="w-full flex justify-center">
-                <div className="relative h-[240px] w-full md:w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
+                <div className="relative h-[240px] w-full rounded-md overflow-hidden shadow-sm bg-[#f8f5f0]">
                   <Image
                     src="https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779526015/farewal_quhndt.jpg"
-                    alt="Airport departure after a Spiti Valley tour"
+                    alt="Airport departure after an unforgettable Spiti Valley tour"
                     fill
+                    sizes="(max-width: 768px) 100vw, 350px"
                     className="object-cover"
                   />
                 </div>
               </div>
 
-              <p className="text-gray-700 text-[12px] md:text-[13px] font-[300] leading-relaxed text-justify">
-                After discovering & exploring & taking back the beautiful memories from India, you’re all set ready for your journey back to your home. Your dedicated driver will ensure you reach the airport promptly on time, in accordance with your flight schedule.
-                Safe travels!
-              </p>
+              {/* TEXT */}
+              <div className="text-gray-700 text-[12px] md:text-[13px] font-[300] leading-relaxed text-justify">
+                <p>
+                  After an unforgettable journey through the breathtaking landscapes, ancient monasteries and traditional villages of Spiti Valley, it is time to begin your journey back home.
+                </p>
+
+                <p className="mt-2">
+                  Your dedicated driver will ensure a comfortable transfer to the airport according to your flight schedule, bringing your Himalayan adventure to a smooth and memorable conclusion.
+                </p>
+
+                <p className="mt-2">
+                  We hope you take home wonderful memories of your Spiti Valley journey. Wishing you a safe and pleasant flight!
+                </p>
+              </div>
 
             </div>
+
           </div>
+
         </div>
       </div>
 

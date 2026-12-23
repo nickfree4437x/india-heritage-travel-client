@@ -26,7 +26,7 @@ export default function TourDetails() {
     {
       id: "pahalgam",
       title: "Pahalgam - The Valley of Shepherds",
-      desc: "Pahalgam, also known as ‘The Valley of Shephards’ is a popular hill station. This town is situated on the banks of Lidder River at an altitude of 7,200 ft. Phalgam is a beautiful valley which is located at the streams flowing from Sheshnag Lake & the Lidder River. The area of Pahalgam is surrounded by thick wooded pine forests, snow-clad-Himalayan Mountains & amazing vistas of meadows.",
+      desc: "Pahalgam, also known as ‘The Valley of Shepherds’ is a popular hill station. This town is situated on the banks of Lidder River at an altitude of 7,200 ft. Pahalgam is a beautiful valley which is located at the streams flowing from Sheshnag Lake & the Lidder River. The area of Pahalgam is surrounded by thick wooded pine forests, snow-clad-Himalayan Mountains & amazing vistas of meadows.",
       img: "https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779541920/pahalgam_uwgrf7.jpg",
       alt: "Lidder Valley and pine-covered Himalayan landscapes in Pahalgam",
     },

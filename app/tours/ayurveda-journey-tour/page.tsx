@@ -29,11 +29,11 @@ export const metadata: Metadata = {
     "Ayurveda Tour India",
     "Ayurveda Wellness Tour India",
     "Ayurveda Retreat India",
-    "Wellness Retreat India",
-    "Panchakarma Retreat India",
     "Kerala Ayurveda Tour",
+    "Panchakarma Retreat India",
+    "Ayurvedic Treatment in Kerala",
+    "Wellness Retreat India",
     "Yoga and Ayurveda Tour India",
-    "Ayurvedic Healing India",
   ],
 
   alternates: {

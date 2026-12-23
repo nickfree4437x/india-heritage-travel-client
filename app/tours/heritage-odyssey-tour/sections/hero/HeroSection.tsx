@@ -18,7 +18,7 @@ export default function Hero() {
       </div>
 
       {/* Gradient Overlay */}
-      <div className="absolute inset-0 bg-gradient-to-b from-black/50 Image via-black/25 to-black/55" />
+      <div className="absolute inset-0 bg-gradient-to-b from-black/50 via-black/25 to-black/55" />
 
       {/* Content */}
       <div className="relative z-10 flex flex-col items-center justify-center text-center px-6 text-white h-full">
@@ -28,7 +28,7 @@ export default function Hero() {
           w-full
           max-w-none
           px-2 sm:px-4
-          text-xl sm:text-3xl md:text-4xl
+          text-3xl md:text-4xl
           font-[600]
           leading-[1.15]
           tracking-[0.01em] sm:tracking-[0.03em] md:tracking-[0.04em]
@@ -46,6 +46,22 @@ export default function Hero() {
           India
         </span>
       </h1>
+      <p
+        className="
+          max-w-2xl
+          text-[12px]
+          sm:text-[13px]
+          md:text-[13.5px]
+          font-light
+          text-white/95
+          leading-relaxed
+          mb-6
+          [text-shadow:0_1px_8px_rgba(0,0,0,0.35)]
+        "
+        >
+        Discover India’s rich heritage, historic landmarks, vibrant cultures,
+        and timeless traditions on an unforgettable journey from North to South India.
+      </p>
 
       </div>
 

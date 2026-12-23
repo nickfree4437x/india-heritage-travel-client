@@ -6,45 +6,123 @@ import Image from "next/image";
 const cityData = [
   {
     name: "Bala Quila (Alwar Fort)",
-    description:
-      `Bala Quila, meaning "young fort," crowns an Aravalli ridge about 300 metres above Alwar. Its ramparts stretch for kilometres, studded with dozens of towers and gates, offering sweeping views over the plains - yet it remains surprisingly under-visited.`,
+    alt: "Bala Quila hilltop fort ramparts and Aravalli ridge views above Alwar, Rajasthan",
+    description: (
+      <>
+        <a
+          href="https://www.incredibleindia.gov.in/en/rajasthan/alwar/bala-quila"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="text-[#9A7A58] hover:text-[#7C5C38] underline underline-offset-2 transition-colors"
+        >
+          Bala Quila on Incredible India
+        </a>{" "}
+        crowns an Aravalli ridge more than 1,000 feet above Alwar. Built by Nikumbh Rajputs and
+        fortified by Hasan Khan Mewati, its ramparts open 8:00 am to 4:00 pm (confirm local access).
+      </>
+    ),
     image: "https://res.cloudinary.com/dja5yspwr/image/upload/v1791787232/Alwar_fort_or_Bala_Quila_09_kfluio.jpg",
   },
   {
     name: "Alwar City Palace and Vinay Vilas",
-    description:
-      `The City Palace, also known as Vinay Vilas Mahal, was built in the late 18th century under Raja Bakhtawar Singh and Maharaja Vinay Singh, blending Rajput and Mughal architecture. Notable for its gently sloping corridors instead of stairs, it houses a museum of weapons, paintings, documents, furniture, and a famous silver dining table.`,
+    alt: "Alwar City Palace (Vinay Vilas Mahal) courtyard architecture in Alwar, Rajasthan",
+    description: (
+      <>
+        Built in 1791 AD by Raja Bakhtawar Singh,{" "}
+        <a
+          href="https://www.incredibleindia.gov.in/en/rajasthan/alwar/alwar-city-palace"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="text-[#9A7A58] hover:text-[#7C5C38] underline underline-offset-2 transition-colors"
+        >
+          Alwar City Palace
+        </a>{" "}
+        blends Rajput and Mughal styles and houses the Government Museum upstairs (9:45 am to 5:15 pm,
+        closed Mondays).
+      </>
+    ),
     image: "https://res.cloudinary.com/dja5yspwr/image/upload/v1791787293/City-Palace-Alwar_bsleut.jpg",
   },
   {
     name: "Moosi Maharani Ki Chhatri",
-    description:
-      `Adjacent to the City Palace is a very memorable monument of Alwar. It is a cenotaph situated on a raised platform made from pink stone, which honors the memory of Raja Bakhtawar Singh along with his queen named Moosi, who burnt herself alive on his funeral pyre. The monument looks beautiful after sunset because of its domes and pavilions.`,
+    alt: "Moosi Maharani Ki Chhatri two-storeyed pink sandstone cenotaph in Alwar, Rajasthan",
+    description: (
+      <>
+        Built in 1815 CE by Maharaja Vinay Singh in memory of Raja Bakhtawar Singh and Moosi
+        Maharani,{" "}
+        <a
+          href="https://www.incredibleindia.gov.in/en/rajasthan/alwar/moosi-maharani-ki-chhatri"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="text-[#9A7A58] hover:text-[#7C5C38] underline underline-offset-2 transition-colors"
+        >
+          Moosi Maharani ki Chhatri
+        </a>{" "}
+        glows in warm pink sandstone at dusk.
+      </>
+    ),
     image: "https://res.cloudinary.com/dja5yspwr/image/upload/v1791787426/Moosi-Maharani-Ki-Chhatri_lsepxg.jpg",
   },
   {
     name: "Siliserh Lake and Lake Palace",
-    description:
-      `Siliserh Lake, about 8 miles southwest of Alwar, was built by Maharaja Vinay Singh in 1845. The lakeside palace - originally a gift for Queen Shila Devi and later a hunting lodge - now operates as a heritage hotel with lake-facing balconies, offering boating, birdwatching, and deer sightings on the surrounding slopes.`,
+    alt: "Siliserh Lake and heritage Lake Palace setting surrounded by Aravalli hills near Alwar",
+    description: (
+      <>
+        Created in 1845 by Maharaja Vinay Singh,{" "}
+        <a
+          href="https://www.incredibleindia.gov.in/en/rajasthan/alwar/siliserh-lake"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="text-[#9A7A58] hover:text-[#7C5C38] underline underline-offset-2 transition-colors"
+        >
+          Siliserh Lake
+        </a>{" "}
+        was reported in Dec 2025 as{" "}
+        <a
+          href="https://www.freepressjournal.in/amp/india/historic-siliserh-lake-in-rajasthans-alwar-declared-ramsar-site-indias-wetland-count-rises-to-96"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="text-[#9A7A58] hover:text-[#7C5C38] underline underline-offset-2 transition-colors"
+        >
+          Siliserh named a Ramsar site
+        </a>
+        , with a lakeside palace built for Queen Shila Devi.
+      </>
+    ),
     image: "https://res.cloudinary.com/dja5yspwr/image/upload/v1789729383/Mattancherry_Palace_DSC_0899_zhxgy9.jpg",
   },
   {
     name: "Sariska Palace and the Jai Singh Legacy",
+    alt: "Sariska Palace heritage retreat facade near Sariska Tiger Reserve, Alwar",
     description:
-      ` The Sariska Palace was built by Maharaja Jai Singh for his private use among the forest region which currently forms the main part of the tiger sanctuary. There have been changes to the current condition and amenities offered over the years. Please make sure to inquire about the current condition before you decide on whether you are going to stay there or not.`,
+      "Built in 1892 under Maharaja Jai Singh near the Sariska forest edge. Amenities and management have changed over time, so confirm current operating status before booking.",
     image: "https://res.cloudinary.com/dja5yspwr/image/upload/v1791787652/images_sjuwmd.jpg",
   },
   {
-    name: "Tijara Fort-Palace",
-    description:
-      `In the northern part of the town, there lies Tijara Fort-Palace that was built in the 19th century and which has been converted into a heritage hotel. This is the most refined heritage stay in Alwar and is ideal if one is traveling by car from Delhi.`,
+    name: "Tijara Fort Palace",
+    alt: "Tijara Fort Palace restored 19th century heritage hotel in Khairthal-Tijara near Alwar",
+    description: (
+      <>
+        Located ~55 km north to east of Alwar in Khairthal Tijara district; begun in 1835 by Balwant
+        Singh and opened as{" "}
+        <a
+          href="https://www.neemranahotels.com/tijara-fort-palace-alwar-rajasthan/about-us/about-us.html"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="text-[#9A7A58] hover:text-[#7C5C38] underline underline-offset-2 transition-colors"
+        >
+          Tijara Fort Palace
+        </a>{" "}
+        in January 2016.
+      </>
+    ),
     image: "https://res.cloudinary.com/dja5yspwr/image/upload/v1791787841/images_1_ctpb8b.jpg",
   },
 ];
 
 export default function CityBreakdown() {
   return (
-    <section className="w-full bg-white py-2.5 md:py-5">
+    <section id="attractions" className="w-full bg-white py-2.5 md:py-5" style={{ scrollMarginTop: "80px" }}>
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Heading */}
         <div className="mb-1">
@@ -65,7 +143,7 @@ export default function CityBreakdown() {
                 {city.image ? (
                   <Image
                     src={city.image}
-                    alt={city.name}
+                    alt={city.alt}
                     fill
                     className="object-cover group-hover:scale-105 transition-transform duration-500"
                   />

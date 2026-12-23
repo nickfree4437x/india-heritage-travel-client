@@ -17,11 +17,11 @@ export default function HighlightsInclusions() {
   const highlights = [
     "Explore Delhi's iconic landmarks, including the Red Fort and Qutub Minar.",
     "Discover Mandawa's historic havelis and beautiful fresco-painted architecture.",
-    "Experience Pushkar's spiritual atmosphere, sacred lake, and Brahma Temple.",
+    "Experience Pushkar's spiritual atmosphere, sacred lake, and famous Brahma Temple.",
     "Explore Bundi's historic palaces, intricate stepwells, and distinctive blue streets.",
-    "Enjoy thrilling wildlife safaris in Ranthambore National Park.",
-    "Explore Jaipur's magnificent forts, palaces, and vibrant Pink City heritage.",
-    "Witness the timeless beauty of the Taj Mahal and Agra's Mughal heritage.",
+    "Enjoy exciting tiger safaris in Ranthambore National Park.",
+    "Discover Jaipur's magnificent forts, royal palaces, and vibrant Pink City heritage.",
+    "Witness the iconic Taj Mahal and explore Agra's rich Mughal heritage.",
   ];
 
   // Inclusions data with icons

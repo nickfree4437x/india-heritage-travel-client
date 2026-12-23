@@ -9,7 +9,6 @@ import {
   Wifi,
   CookingPot,
   Plane,
-  Bus,
 } from "lucide-react";
 
 export default function HighlightsInclusions() {
@@ -20,7 +19,7 @@ export default function HighlightsInclusions() {
     "Daily yoga and meditation sessions",
     "Rejuvenating wellness retreat in Kumarakom",
     "Scenic Kerala backwaters and cultural experiences",
-    "Traditional Ayurvedic treatments guided by experts",
+    "Expert-guided traditional Ayurvedic healing therapies",
   ];
 
   // Inclusions data with icons

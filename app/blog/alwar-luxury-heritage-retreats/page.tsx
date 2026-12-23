@@ -65,7 +65,7 @@ const breadcrumbItems = [
     url: "https://indiaheritagetravel.com/blog",
   },
   {
-    name: "Alwar Luxury Heritage Retreats",
+    name: "Alwar Luxury Heritage Hotels and Retreats: Forgotten Palaces, Wild Aravallis and Royal Stays",
     url: "https://indiaheritagetravel.com/blog/alwar-luxury-heritage-retreats",
   },
 ];

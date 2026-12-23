@@ -7,14 +7,14 @@ import Link from "next/link";
 const tours = [
   {
     title: "Rajasthani Heritage Retreat Tour",
-    desc: "Embark on a 13-day odyssey through heritage and wildlife on the 'A Journey Through Heritage & Wildlife' tour, from the captivating blend of history in Delhi to the wildlife wonders of Ranthambore, all amidst timeless heritage, desert charm, and regal splendor.",
+    desc: "Discover Rajasthan's royal heritage on this memorable journey through historic cities, magnificent palaces, traditional havelis, and vibrant cultural destinations.",
     img: "https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779527998/heritage_b4eaqj.jpg",
     alt: "Rajasthan royal palaces and traditional heritage architecture",
     slug: "/tours/rajasthani-heritage-retreat-tour",
   },
   {
     title: "Royal Triangle Odyssey Tour",
-    desc: "Experience a 10-day 'Royal Triangle Odyssey' from the kaleidoscope of culture in Delhi to the spiritual heart of Varanasi, with enchanting heritage in Mandawa, regal splendor in Jaipur, and the historical magnificence of Agra in between.",
+    desc: "Explore India's rich cultural heritage on a journey through Delhi, Mandawa, Jaipur, Agra, and the spiritual city of Varanasi, discovering historic landmarks and royal architecture along the way.",
     img: "https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779534211/oddessey_qgank7.jpg",
     alt: "Historic architecture and cultural landmarks of North India",
     slug: "/tours/royal-triangle-odyssey-tour",

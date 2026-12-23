@@ -13,12 +13,13 @@ export default function HeroSection() {
           alt="Scenic Kerala backwaters and tea plantations in South India"
           fill
           priority
+          sizes="100vw"
           className="object-cover object-center will-change-transform"
         />
       </div>
 
       {/* Gradient Overlay (SAME AS GOLDEN TRIANGLE) */}
-      <div className="absolute inset-0 bg-gradient-to-b from-black/70 Image via-black/40 to-black/70" />
+      <div className="absolute inset-0 bg-gradient-to-b from-black/70 via-black/40 to-black/70" />
 
       {/* Content */}
       <div className="relative z-10 flex flex-col items-center justify-center text-center px-6 text-white h-full">
@@ -37,6 +38,22 @@ export default function HeroSection() {
         >
           South India Tour <br/>Package
         </h1>
+        <p
+          className="
+            max-w-2xl
+            text-[12px]
+            sm:text-[13px]
+            md:text-[13.5px]
+            font-light
+            text-white/95
+            leading-relaxed
+            mb-6
+            [text-shadow:0_1px_8px_rgba(0,0,0,0.35)]
+          "
+        >
+          Discover South India’s enchanting coastlines, lush hill stations, rich cultural heritage 
+          and breathtaking landscapes on an unforgettable journey.
+        </p>
       </div>
     </section>
   );

@@ -68,15 +68,15 @@ export default function RightBookingCard() {
         ">
           <li className="flex justify-between items-center">
             <span>Pocket Friendly</span>
-            <span className="text-gray-700">$1111 USD</span>
+            <span className="text-gray-700">$1,111 USD</span>
           </li>
           <li className="flex justify-between items-center">
             <span>Semi Luxury</span>
-            <span className="text-gray-700">$1745 USD</span>
+            <span className="text-gray-700">$1,745 USD</span>
           </li>
           <li className="flex justify-between items-center">
             <span>Luxury</span>
-            <span className="text-gray-700">$33924 USD</span>
+            <span className="text-gray-700">$3,3924 USD</span>
           </li>
         </ul>
 

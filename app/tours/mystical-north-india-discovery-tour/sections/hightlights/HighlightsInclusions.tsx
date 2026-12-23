@@ -1,3 +1,4 @@
+
 "use client";
 
 import {
@@ -13,54 +14,53 @@ import {
 } from "lucide-react";
 
 export default function HighlightsInclusions() {
-  // Highlights data
   const highlights = [
-    "Explore Delhi, Mandawa, Jaipur, Agra, Orchha, Khajuraho & Varanasi",
-    "Visit the iconic Taj Mahal and explore Mughal heritage",
-    "Discover Khajuraho's UNESCO-listed temple architecture",
-    "Experience the spiritual Ganga Aarti in Varanasi",
-    "Explore Rajasthan's fresco-painted havelis and royal palaces",
+    "Explore seven historic destinations across North India",
+    "Visit the iconic Taj Mahal and discover Mughal heritage in Agra",
+    "Admire the UNESCO-listed temples and intricate carvings of Khajuraho",
+    "Experience the spiritual Ganga Aarti along the sacred ghats of Varanasi",
+    "Discover Rajasthan's fresco-painted havelis and royal heritage",
   ];
 
-  // Inclusions data with icons
   const inclusions = [
-    { icon: Hotel, text: "11 nights, chosen hotels" },
-    { icon: Car, text: "Local driver, guide" },
-    { icon: Utensils, text: "Daily breakfast" },
-    { icon: CreditCard, text: "Tour inclusions covered" },
-    { icon: Wifi, text: "In-car Wi-Fi" },
-    { icon: ChefHat, text: "Cooking classes, dinner" },
-    { icon: Plane, text: "Airport transfer" },
-    { icon: Bus, text: "Delhi rickshaw" },
+    { icon: Hotel, text: "11 Nights' Accommodation" },
+    { icon: Car, text: "Private Car & Driver" },
+    { icon: Utensils, text: "Daily Breakfast" },
+    { icon: CreditCard, text: "Tour Inclusions" },
+    { icon: Wifi, text: "In-Car Wi-Fi" },
+    { icon: ChefHat, text: "Cooking Class & Dinner" },
+    { icon: Plane, text: "Airport Transfers" },
+    { icon: Bus, text: "Delhi Rickshaw Ride" },
   ];
 
   return (
     <section className="py-2">
       <div className="max-w-5xl mx-auto">
         <div className="grid md:grid-cols-2 gap-10">
-          {/* Highlights */}
+
+          {/* Tour Highlights */}
           <div className="bg-white rounded-md shadow-sm border border-[#eee7dd] p-6">
             <h2 className="text-[18px] md:text-[20px] font-medium mb-5 text-center tracking-[0.02em]">
-              North India Tour Highlights
+              Highlights of Our North India Tour
             </h2>
 
             <ul className="space-y-3 text-gray-700 text-xs font-light">
               {highlights.map((item, index) => (
-                <li key={index} className="flex items-center gap-2">
-                  <Check className="text-[#AF956C]" size={16} />
-                  {item}
+                <li key={index} className="flex items-start gap-2">
+                  <Check className="text-[#AF956C] shrink-0 mt-0.5" size={16} />
+                  <span>{item}</span>
                 </li>
               ))}
             </ul>
           </div>
 
-          {/* Inclusions */}
+          {/* Tour Inclusions */}
           <div className="bg-white rounded-md shadow-sm border border-[#eee7dd] p-6">
             <h2 className="text-[18px] md:text-[20px] font-medium mb-5 text-center tracking-[0.02em]">
-              Tour Inclusions
+              What's Included in This North India Tour
             </h2>
 
-            <div className="grid grid-cols-4 gap-y-6 gap-x-4 text-center">
+            <div className="grid grid-cols-2 sm:grid-cols-4 gap-y-6 gap-x-4 text-center">
               {inclusions.map((item, index) => {
                 const Icon = item.icon;
 
@@ -79,6 +79,7 @@ export default function HighlightsInclusions() {
               })}
             </div>
           </div>
+
         </div>
       </div>
     </section>

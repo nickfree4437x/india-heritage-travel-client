@@ -30,7 +30,7 @@ export default function Itinerary() {
 
             <div className="text-gray-700 text-[12px] md:text-[13px] font-[300] leading-relaxed text-justify">
               <p>
-               When you reach at the Delhi Airport, we’ll welcome you with a sign board and take you to your well-prepared hotel for a comfortable stay.
+               When you arrive at Delhi Airport, we’ll welcome you with a sign board and take you to your well-prepared hotel for a comfortable stay.
               </p>
 
               <p className="mt-2">
@@ -38,7 +38,7 @@ export default function Itinerary() {
               </p>
 
               <p className="mt-2">
-               Dive yourself in history at Gandhi Smriti and the unique Qutub Minar. Experience the charm of Old Delhi through a rickshaw ride, uncovering treasures such as Jama Masjid, Red Fort, and Raj Ghat. Don’t forget to explore Gurudwara Bangla Sahib and the serene Nizamuddin Sufi Saint Mosque. 
+               Immerse yourself in history at Gandhi Smriti and the unique Qutub Minar. Experience the charm of Old Delhi through a rickshaw ride, uncovering treasures such as Jama Masjid, Red Fort, and Raj Ghat. Don’t forget to explore Gurudwara Bangla Sahib and the serene Nizamuddin Sufi Saint Mosque. 
               </p>
             </div>
 
@@ -59,7 +59,7 @@ export default function Itinerary() {
               {/* TEXT */}
               <div className="text-gray-700 text-[12px] md:text-[13px] font-[300] leading-relaxed text-justify">
                 <p>
-                 We’ll manage your journey based on your schedule and preferences, inviting you to discover Delhi’s perfect mixture of history and modern vibrancy.
+                 We’ll manage your journey based on your schedule and preferences, inviting you to discover Delhi’s Discover Delhi's unique blend of history and modern vibrancy..
                 </p>
                 <p className="mt-6">
                   Some places will be explored as per your convenience and based on your personal preferences and schedule.
@@ -120,7 +120,7 @@ export default function Itinerary() {
               Day 4-5: Pushkar
             </h3>
             <p className="text-gray-700 text-[12px] md:text-[13px] font-[300] leading-relaxed text-justify">
-             A beautiful town in India, is the most popular tourist destination worldwide. This place is also considered among the most sacred pilgrim sites. The most famous tourist attraction here is the Brahma temple, which attracts thousands of devotees and tourists worldwide.
+             Pushkar is a beautiful town in Rajasthan and an important pilgrimage destination. It is renowned for its sacred lake and famous Brahma Temple, which attracts devotees and visitors from across the world.
             </p>
 
             <div className="grid md:grid-cols-[0.85fr_1.15fr] gap-5 md:gap-6 items-start">
@@ -158,7 +158,7 @@ export default function Itinerary() {
           <div className="bg-white rounded-md shadow-sm border border-[#eee7dd] p-6 space-y-5">
 
             <h3 className="text-[17px] md:text-lg font-medium text-red-500">
-              Day 6-7: Agra
+              Day 5-6: Bundi
             </h3>
 
             <p className="text-gray-700 text-[12px] md:text-[13px] font-[300] leading-relaxed text-justify">

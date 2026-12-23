@@ -17,7 +17,7 @@ export default function HighlightsInclusions() {
   const highlights = [
     "Explore Jaipur's royal palaces, historic forts, and Pink City heritage.",
     "Witness the timeless beauty of the Taj Mahal in Agra.",
-    "Discover the UNESCO-listed Ajanta & Ellora Caves and their remarkable heritage.",
+    "Explore the UNESCO-listed Ajanta and Ellora Caves and their ancient rock-cut heritage.",
     "Experience Mumbai's iconic landmarks and vibrant cultural heritage.",
     "Explore Thekkady's wildlife sanctuary and scenic spice plantations.",
     "Enjoy Munnar's tea gardens, rolling hills, and scenic landscapes.",
@@ -25,12 +25,12 @@ export default function HighlightsInclusions() {
 
   // Inclusions data with icons
   const inclusions = [
-    { icon: Hotel, text: "6 nights, chosen hotels" },
-    { icon: Car, text: "Local driver, guide" },
+    { icon: Hotel, text: "6 Nights' Hotel Accommodation" },
+    { icon: Car, text: "Local Driver and Guide" },
     { icon: Utensils, text: "Daily breakfast" },
     { icon: CreditCard, text: "All costs covered" },
     { icon: Wifi, text: "In-car Wi-Fi" },
-    { icon: ChefHat, text: "Cooking classes, dinner" },
+    { icon: ChefHat, text: "Cooking Classes and Dinner" },
     { icon: Plane, text: "Airport transfer" },
     { icon: Bus, text: "Local heritage experiences" },
   ];

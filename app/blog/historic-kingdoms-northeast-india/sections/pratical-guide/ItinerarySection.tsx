@@ -24,7 +24,7 @@ const ticketData = [
   {
     site: "Day 5 – Departure",
     indian: "Transfer to Jorhat or Guwahati airport according to flight schedule. Add a buffer for road conditions and flight connections.",
-    indian2: "—"
+    indian2: "-"
   },
 ];
 

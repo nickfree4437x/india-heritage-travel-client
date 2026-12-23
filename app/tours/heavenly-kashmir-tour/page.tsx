@@ -25,12 +25,14 @@ export const metadata: Metadata = {
   keywords: [
     "Kashmir Tour Package",
     "Kashmir Holiday Package",
-    "Kashmir Trip",
+    "Kashmir Sightseeing Tour",
+    "Srinagar Gulmarg Pahalgam Tour Package",
     "Srinagar Tour Package",
     "Gulmarg Tour Package",
     "Pahalgam Tour Package",
     "Sonamarg Tour Package",
-    "Kashmir Sightseeing Tour",
+    "Kashmir Houseboat Tour",
+    "Kashmir Valley Tour"
   ],
 
   alternates: {

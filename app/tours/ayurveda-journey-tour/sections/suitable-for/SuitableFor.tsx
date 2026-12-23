@@ -37,7 +37,7 @@ export default function SuitableFor() {
     { name: "Alleppey", id: "alleppey" },
     { name: "Thekkady", id: "thekkady" },
     { name: "Munnar", id: "munnar" },
-    { name: "Mumbai", id: "mumbai2" },
+    // { name: "Mumbai", id: "mumbai2" },
   ];
 
   return (

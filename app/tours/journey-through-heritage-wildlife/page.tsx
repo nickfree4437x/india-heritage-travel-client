@@ -32,14 +32,16 @@ export const metadata: Metadata = {
     "Explore India through thrilling tiger safaris, national parks, historic landmarks, UNESCO heritage sites and rich cultural experiences.",
 
   keywords: [
+    "India Heritage and Wildlife Tour",
     "India Wildlife Tour",
+    "Rajasthan Heritage Tour",
+    "Rajasthan Wildlife Tour",
     "Wildlife Safari Tour India",
     "Tiger Safari Tour India",
-    "India Heritage and Wildlife Tour",
     "Ranthambore Safari Tour",
-    "Bandhavgarh Safari Tour",
-    "National Parks Tour India",
-    "India Cultural and Wildlife Tour",
+    "Ranthambore National Park Safari",
+    "Rajasthan Cultural Tour",
+    "India Heritage Tour",
   ],
 
   alternates: {

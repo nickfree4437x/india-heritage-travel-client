@@ -10,21 +10,21 @@ import Link from "next/link";
 const tours = [
   {
     title: "The Royal Heritage Trail Tour",
-    desc: "An 8-day journey through Delhi, Mandawa, Jaipur, and Agra, immersing you in a captivating blend of history, timeless heritage, regal splendor, and historical grandeur.",
+    desc: "Enjoy an 8-day journey through Delhi, Mandawa, Jaipur, and Agra, exploring magnificent forts, historic havelis, royal architecture, and the rich cultural heritage of Rajasthan.",
     image: "https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779525489/tour1_pkzz1n.webp",
     alt: "Historic forts and royal heritage architecture of Rajasthan",
     slug: "/tours/the-royal-heritage-trail-tour",
   },
   {
     title: "Royal Rajasthan & Sacred Ganges",
-    desc: "Experience a 20-day journey through the heart of India on the 'Royal Rajasthan & Sacred Ganges' tour. From historic Delhi to spiritual Varanasi, explore a rich tapestry of heritage and culture.",
+    desc: "Experience a 20-day journey through India's royal and spiritual heritage, travelling from historic Delhi to sacred Varanasi while discovering magnificent palaces, cultural landmarks, and timeless traditions.",
     image: "https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779525516/tour2_cjzckz.webp",
     alt: "Historic architecture and cultural heritage of Rajasthan and Varanasi",
     slug: "/tours/royal-rajasthan-sacred-ganges-tour",
   },
   {
     title: "Southern Delights: A Journey Through Time",
-    desc: "Discover the essence of Southern India on the 'Southern Delights' 17-day tour, from Cochin's history to Mumbai's vibrant dreams, with coastal delights, natural majesty, and timeless wonders in between.",
+    desc: "Discover the beauty of Southern India on a 17-day journey through historic cities, scenic coastal destinations, Kerala's backwaters, and remarkable cultural and natural attractions.",
     image: "https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779536598/delights_g6wjjy.jpg",
     alt: "Kerala backwaters and scenic landscapes of South India",
     slug: "/tours/southern-delights-tour",
@@ -81,6 +81,7 @@ export default function RecommendedTours() {
                   src={tour.image}
                   alt={tour.alt}
                   fill
+                  sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
                   className="object-cover transition-transform duration-700"
                 />
 

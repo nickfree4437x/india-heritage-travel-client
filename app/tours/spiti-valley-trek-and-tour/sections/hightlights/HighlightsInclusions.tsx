@@ -1,3 +1,4 @@
+
 "use client";
 
 import {
@@ -7,46 +8,44 @@ import {
   Utensils,
   CreditCard,
   Wifi,
-  CookingPot,
-  Plane,
-  Bus,
+  Mountain,
+  MapPin,
 } from "lucide-react";
 
 export default function HighlightsInclusions() {
-  // Highlights data
   const highlights = [
-    "Vibrant mix of history and modernity, with lively Old Delhi.",
-    "Renowned for urban planning, designed by Le Corbusier.",
-    "Beautiful views, lush valleys, and a gateway to Lahaul-Spiti and Leh-Ladakh.",
-    "High-altitude crescent-shaped lake known for its crystal-clear waters.",
-    "Capital of Spiti, featuring stunning scenery and historic monasteries.",
-    "Home to the ancient Tabo Monastery, a protected cultural site.",
-    "Surrounded by mountains, famous for fossils and a golden Buddha statue.",
+    "Explore the dramatic mountain landscapes and scenic valleys of Spiti.",
+    "Discover the charming Himalayan villages of Kaza and Langza.",
+    "Visit the ancient Tabo Monastery, known for its rich Buddhist heritage.",
+    "Experience the peaceful surroundings of Key Monastery.",
+    "Admire the crystal-clear waters and high-altitude beauty of Chandratal Lake.",
+    "Discover the fossil-rich village of Langza and its iconic Buddha statue.",
+    "Enjoy breathtaking views of the rugged Himalayan mountains and remote landscapes.",
   ];
 
-  // Inclusions data with icons
   const inclusions = [
-    { icon: Hotel, text: "14 nights, chosen hotels" },
-    { icon: Car, text: "Local driver, guide" },
+    { icon: Hotel, text: "14 nights in selected hotels" },
+    { icon: Car, text: "Private vehicle and driver" },
     { icon: Utensils, text: "Daily breakfast" },
-    { icon: CreditCard, text: "All costs covered" },
-    { icon: Wifi, text: "In Car Wi-fi" },
-    { icon: CookingPot, text: "Cooking classes, dinner" },
-    { icon: Plane, text: "Airport transfer" },
-    { icon: Bus, text: "Delhi rickshaw" },
+    { icon: CreditCard, text: "Applicable trip costs" },
+    { icon: Wifi, text: "In-car Wi-Fi" },
+    { icon: Mountain, text: "Scenic mountain journeys" },
+    { icon: MapPin, text: "Sightseeing as per itinerary" },
+    { icon: Car, text: "Airport transfers" },
   ];
 
   return (
     <section>
       <div className="max-w-5xl mx-auto">
         <div className="grid md:grid-cols-2 gap-8 md:gap-10">
+
           {/* Highlights */}
           <div className="bg-white rounded-md shadow-sm border border-[#eee7dd] p-5 sm:p-6">
             <h2 className="text-[18px] md:text-[20px] font-medium text-center tracking-[0.02em] text-[#2c2c2c] mb-5">
-              Highlights
+              Spiti Valley Tour Highlights
             </h2>
 
-            <ul className="space-y-1.5 text-[12px] sm:text-[12px] text-gray-700 font-light">
+            <ul className="space-y-2 text-[12px] sm:text-[12px] text-gray-700 font-light">
               {highlights.map((item, index) => (
                 <li key={index} className="flex items-start gap-2">
                   <Check
@@ -62,14 +61,18 @@ export default function HighlightsInclusions() {
           {/* Inclusions */}
           <div className="bg-white rounded-md shadow-sm border border-[#eee7dd] p-5 sm:p-6">
             <h2 className="text-[18px] md:text-[20px] font-medium text-center tracking-[0.02em] text-[#2c2c2c] mb-6">
-              Inclusions
+              Tour Inclusions
             </h2>
 
             <div className="grid grid-cols-4 gap-y-6 gap-x-4 text-center">
               {inclusions.map((item, index) => {
                 const Icon = item.icon;
+
                 return (
-                  <div key={index} className="flex flex-col items-center gap-1.5">
+                  <div
+                    key={index}
+                    className="flex flex-col items-center gap-1.5"
+                  >
                     <Icon size={18} className="text-[#AF956C]" />
                     <p className="text-[11px] leading-tight font-light text-gray-700">
                       {item.text}
@@ -79,6 +82,7 @@ export default function HighlightsInclusions() {
               })}
             </div>
           </div>
+
         </div>
       </div>
     </section>

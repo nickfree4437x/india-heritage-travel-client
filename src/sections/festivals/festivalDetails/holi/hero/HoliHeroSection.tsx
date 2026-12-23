@@ -17,7 +17,7 @@ export default function HeroSection() {
       </div>
 
       {/* Gradient Overlay */}
-      <div className="absolute inset-0 bg-gradient-to-b from-black/50 Image via-black/25 to-black/50" />
+      <div className="absolute inset-0 bg-gradient-to-b from-black/50 via-black/25 to-black/50" />
 
       {/* Content */}
       <div
@@ -42,8 +42,24 @@ export default function HeroSection() {
             animate-[fadeUp_1.2s_ease-out_0.3s_forwards]
           "
         >
-          Holi Festival Tour India, Celebrate the Festival of Colors
+          Holi Festival Tour India
         </h1>
+        <p
+          className="
+            max-w-2xl
+            text-[12px]
+            sm:text-[13px]
+            md:text-[13.5px]
+            font-light
+            text-white/95
+            leading-relaxed
+            mb-6
+            [text-shadow:0_1px_8px_rgba(0,0,0,0.35)]
+          "
+        >
+          Experience a Holi Festival Tour in India with vibrant celebrations, traditional 
+          rituals, and unforgettable cultural experiences in Mathura and Vrindavan.
+        </p>
       </div>
     </section>
   );
