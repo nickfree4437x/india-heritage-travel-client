@@ -33,12 +33,12 @@ export const metadata: Metadata = {
 
   keywords: [
     "Golden Triangle with Mandawa Tour",
+    "Golden Triangle Tour with Mandawa",
     "Delhi Agra Jaipur Mandawa Tour",
     "Golden Triangle Tour India",
-    "Golden Triangle Tour with Mandawa",
+    "Delhi Agra Jaipur Tour",
     "Mandawa Heritage Tour",
     "Mandawa Haveli Tour",
-    "Delhi Agra Jaipur Tour",
     "Golden Triangle Heritage Tour",
     "North India Heritage Tour",
     "Rajasthan Heritage Tour",

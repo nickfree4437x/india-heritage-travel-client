@@ -4,7 +4,7 @@ import Image from "next/image";
 
 export default function DetailedItinerary() {
   return (
-    <section className="py-4">
+    <section className="py-2">
 
       <div className="max-w-5xl mx-auto">
 

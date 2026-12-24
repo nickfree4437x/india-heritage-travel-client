@@ -1,3 +1,4 @@
+
 "use client";
 
 import {
@@ -9,27 +10,27 @@ import {
 import Breadcrumb from "@/src/common/Breadcrumb/Breadcrumb";
 
 export default function YogaSuitableFor() {
-  // Suitable for items data
+  // Suitable For Items
   const items = [
     {
       icon: Briefcase,
-      title: "Corporate Travel",
+      title: "Corporate Wellness Retreats",
     },
     {
       icon: Leaf,
-      title: "Spiritual, Cultural, Artistic & Gastronomic Interests",
+      title: "Yoga, Meditation & Spiritual Experiences",
     },
     {
       icon: Users,
-      title: "Friends & Family Travel",
+      title: "Friends & Family Wellness Holidays",
     },
     {
       icon: PersonStanding,
-      title: "Solo Travel",
+      title: "Solo Wellness & Yoga Travel",
     },
   ];
 
-  // Navigation locations
+  // Navigation Locations
   const locations = [
     { name: "Delhi", id: "delhi" },
     { name: "Agra", id: "agra" },
@@ -40,73 +41,94 @@ export default function YogaSuitableFor() {
   return (
     <>
       {/* Sticky Navigation */}
-      <div className="
-        sticky top-0 z-30
-        bg-[#9A7A58]
-        text-white
-        overflow-x-auto
-      ">
-        <div className="
-          max-w-6xl mx-auto
-          px-4 sm:px-6
-          py-4
-          flex justify-center items-center
-          gap-4 sm:gap-6
-          text-[12px] sm:text-[13px] md:text-[15px]
-          font-medium
-          whitespace-nowrap
-        ">
+      <nav
+        aria-label="Yoga Escapes Tour destinations"
+        className="
+          sticky top-0 z-30
+          bg-[#9A7A58]
+          text-white
+          overflow-x-auto
+        "
+      >
+        <div
+          className="
+            max-w-6xl mx-auto
+            px-4 sm:px-6
+            py-4
+            flex justify-center items-center
+            gap-4 sm:gap-6
+            text-[12px] sm:text-[13px] md:text-[15px]
+            font-medium
+            whitespace-nowrap
+          "
+        >
           {locations.map((loc, index) => (
             <span key={loc.id} className="flex items-center gap-2">
               <a
                 href={`#${loc.id}`}
-                className="relative group hover:underline transition-all duration-300"
+                className="
+                  relative group
+                  hover:underline
+                  transition-all duration-300
+                  focus-visible:outline focus-visible:outline-2
+                  focus-visible:outline-offset-4
+                "
               >
                 {loc.name}
               </a>
+
               {index !== locations.length - 1 && (
-                <span className="opacity-60">|</span>
+                <span className="opacity-60" aria-hidden="true">
+                  |
+                </span>
               )}
             </span>
           ))}
         </div>
-      </div>
+      </nav>
 
       {/* Breadcrumb */}
       <Breadcrumb title="Yoga Escapes Tour" />
 
       {/* Main Section */}
-      <section className="
-        bg-white
-        pt-8 sm:pt-8
-        pb-8 sm:pb-10
-        px-4 sm:px-6
-      ">
+      <section
+        className="
+          bg-white
+          pt-8 sm:pt-8
+          pb-8 sm:pb-10
+          px-4 sm:px-6
+        "
+      >
         <div className="max-w-7xl mx-auto">
           {/* Section Heading */}
-          <h2 className="
-            text-[20px] sm:text-[24px] md:text-[26px]
-            font-semibold
-            tracking-wide
-            text-center
-            text-[#2c2c2c]
-            mb-6 sm:mb-8
-          ">
+          <h2
+            className="
+              text-[20px] sm:text-[24px] md:text-[26px]
+              font-semibold
+              tracking-wide
+              text-center
+              text-[#2c2c2c]
+              mb-6 sm:mb-8
+            "
+          >
             Suitable For
           </h2>
 
           {/* Cards Grid */}
-          <div className="
-            grid grid-cols-2 md:grid-cols-4
-            gap-x-4 sm:gap-x-8 md:gap-x-12
-            gap-y-8 sm:gap-y-10
-            text-center
-          ">
+          <div
+            className="
+              grid grid-cols-2 md:grid-cols-4
+              gap-x-4 sm:gap-x-8 md:gap-x-12
+              gap-y-8 sm:gap-y-10
+              text-center
+            "
+          >
             {items.map((item, index) => {
               const Icon = item.icon;
+
               return (
                 <div
-                  key={index}
+                  key={item.title}
                   className="
                     group
                     flex flex-col items-center
@@ -120,6 +142,7 @@ export default function YogaSuitableFor() {
                   {/* Icon */}
                   <Icon
                     size={34}
+                    aria-hidden="true"
                     className="
                       text-[#9A7A58]
                       transition-all duration-500
@@ -129,13 +152,15 @@ export default function YogaSuitableFor() {
                   />
 
                   {/* Title */}
-                  <p className="
-                    font-light
-                    text-[#3a3a3a]
-                    text-[12px] sm:text-[13px] md:text-[13px]
-                    leading-relaxed
-                    max-w-[220px]
-                  ">
+                  <p
+                    className="
+                      font-light
+                      text-[#3a3a3a]
+                      text-[12px] sm:text-[13px] md:text-[13px]
+                      leading-relaxed
+                      max-w-[220px]
+                    "
+                  >
                     {item.title}
                   </p>
                 </div>

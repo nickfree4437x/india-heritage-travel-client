@@ -41,7 +41,7 @@ export default function HighlightsInclusions() {
           {/* Tour Highlights */}
           <div className="bg-white rounded-md shadow-sm border border-[#eee7dd] p-6">
             <h2 className="text-[18px] md:text-[20px] font-medium mb-5 text-center tracking-[0.02em]">
-              Highlights of Our North India Tour
+              Tour Highlights
             </h2>
 
             <ul className="space-y-3 text-gray-700 text-xs font-light">
@@ -57,7 +57,7 @@ export default function HighlightsInclusions() {
           {/* Tour Inclusions */}
           <div className="bg-white rounded-md shadow-sm border border-[#eee7dd] p-6">
             <h2 className="text-[18px] md:text-[20px] font-medium mb-5 text-center tracking-[0.02em]">
-              What's Included in This North India Tour
+              Tour Inclusions
             </h2>
 
             <div className="grid grid-cols-2 sm:grid-cols-4 gap-y-6 gap-x-4 text-center">

@@ -45,7 +45,7 @@ export default function BookingCard() {
           leading-snug
           tracking-[0.01em]
         ">
-          Yoga Escapes Tour
+          Yoga Retreat Tour India
         </h3>
 
         {/* Price Label */}
@@ -68,15 +68,15 @@ export default function BookingCard() {
         ">
           <li className="flex justify-between items-center">
             <span>Pocket Friendly</span>
-            <span className="text-gray-700">$1538USD</span>
+            <span className="text-gray-700">$1,538USD</span>
           </li>
           <li className="flex justify-between items-center">
             <span>Semi Luxury</span>
-            <span className="text-gray-700">$2097USD</span>
+            <span className="text-gray-700">$2,097USD</span>
           </li>
           <li className="flex justify-between items-center">
             <span>Luxury</span>
-            <span className="text-gray-700">$3962USD</span>
+            <span className="text-gray-700">$3,962USD</span>
           </li>
         </ul>
 

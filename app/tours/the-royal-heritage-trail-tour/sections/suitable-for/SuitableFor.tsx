@@ -1,10 +1,17 @@
+
 "use client";
 
-import { Briefcase, Flower2, Users, PersonStanding } from "lucide-react";
+import {
+  Briefcase,
+  Flower2,
+  Users,
+  PersonStanding,
+} from "lucide-react";
+
 import Breadcrumb from "@/src/common/Breadcrumb/Breadcrumb";
 
 export default function SuitableFor() {
-  // Navigation links
+  // Navigation Links
   const navLinks = [
     { name: "Delhi", id: "delhi" },
     { name: "Mandawa", id: "mandawa" },
@@ -12,15 +19,15 @@ export default function SuitableFor() {
     { name: "Agra", id: "agra" },
   ];
 
-  // Suitable for items data
+  // Suitable For Items
   const items = [
     {
       icon: Briefcase,
-      title: "Corporate Travel",
+      title: "Corporate & Group Heritage Tours",
     },
     {
       icon: Flower2,
-      title: "Spiritual, Cultural, Artistic & Gastronomic Interests",
+      title: "Cultural, Historical & Heritage Experiences",
     },
     {
       icon: Users,
@@ -28,80 +35,105 @@ export default function SuitableFor() {
     },
     {
       icon: PersonStanding,
-      title: "Solo Travel",
+      title: "Solo Heritage Travel",
     },
   ];
-
-  // Scroll to section
-  const handleScroll = (id: string) => {
-    const el = document.getElementById(id);
-    if (el) {
-      el.scrollIntoView({
-        behavior: "smooth",
-      });
-    }
-  };
 
   return (
     <>
       {/* Sticky Navigation */}
-      <div className="sticky top-0 z-30 bg-[#9A7A58] text-white overflow-x-auto">
-        <div className="
-          max-w-6xl mx-auto
-          px-4 sm:px-6
-          py-4
-          flex justify-center items-center
-          gap-4 sm:gap-6
-          text-[12px] sm:text-[13px] md:text-[15px]
-          font-medium
-          whitespace-nowrap
-        ">
-          {navLinks.map((link, i) => (
-            <div key={i} className="flex items-center gap-4 sm:gap-6">
-              <span
-                onClick={() => handleScroll(link.id)}
-                className="relative group cursor-pointer hover:underline"
+      <nav
+        aria-label="Royal Heritage Trail Tour destinations"
+        className="
+          sticky top-0 z-30
+          bg-[#9A7A58]
+          text-white
+          overflow-x-auto
+        "
+      >
+        <div
+          className="
+            max-w-6xl mx-auto
+            px-4 sm:px-6
+            py-4
+            flex justify-center items-center
+            gap-4 sm:gap-6
+            text-[12px] sm:text-[13px] md:text-[15px]
+            font-medium
+            whitespace-nowrap
+          "
+        >
+          {navLinks.map((link, index) => (
+            <div
+              key={link.id}
+              className="flex items-center gap-4 sm:gap-6"
+            >
+              <a
+                href={`#${link.id}`}
+                className="
+                  relative group
+                  hover:underline
+                  transition-all duration-300
+                  focus-visible:outline
+                  focus-visible:outline-2
+                  focus-visible:outline-offset-4
+                "
               >
                 {link.name}
-              </span>
-              {i !== navLinks.length - 1 && (
-                <span className="opacity-60">|</span>
+              </a>
+
+              {index !== navLinks.length - 1 && (
+                <span className="opacity-60" aria-hidden="true">
+                  |
+                </span>
               )}
             </div>
           ))}
         </div>
-      </div>
+      </nav>
 
       {/* Breadcrumb */}
       <Breadcrumb title="The Royal Heritage Trail Tour" />
 
       {/* Main Section */}
-      <section className="bg-white pt-8 sm:pt-8 pb-8 sm:pb-10 px-4 sm:px-6">
+      <section
+        className="
+          bg-white
+          pt-8 sm:pt-8
+          pb-8 sm:pb-10
+          px-4 sm:px-6
+        "
+      >
         {/* Section Heading */}
-        <h2 className="
-          text-[20px] sm:text-[24px] md:text-[26px]
-          font-semibold
-          text-center
-          text-[#2c2c2c]
-          tracking-wide
-          mb-6 sm:mb-8
-        ">
+        <h2
+          className="
+            text-[20px] sm:text-[24px] md:text-[26px]
+            font-semibold
+            text-center
+            text-[#2c2c2c]
+            tracking-wide
+            mb-6 sm:mb-8
+          "
+        >
           Suitable For
         </h2>
 
         {/* Cards Grid */}
-        <div className="
-          grid grid-cols-2 md:grid-cols-4
-          gap-x-4 sm:gap-x-8 md:gap-x-12
-          gap-y-8 sm:gap-y-10
-          max-w-7xl mx-auto
-          text-center
-        ">
-          {items.map((item, index) => {
+        <div
+          className="
+            grid grid-cols-2 md:grid-cols-4
+            gap-x-4 sm:gap-x-8 md:gap-x-12
+            gap-y-8 sm:gap-y-10
+            max-w-7xl mx-auto
+            text-center
+          "
+        >
+          {items.map((item) => {
             const Icon = item.icon;
+
             return (
               <div
-                key={index}
+                key={item.title}
                 className="
                   group
                   flex flex-col items-center
@@ -112,8 +144,10 @@ export default function SuitableFor() {
                   transition-all duration-500
                 "
               >
+                {/* Icon */}
                 <Icon
                   size={34}
+                  aria-hidden="true"
                   className="
                     text-[#9A7A58]
                     transition-all duration-500
@@ -121,12 +155,16 @@ export default function SuitableFor() {
                     md:w-[42px] md:h-[42px]
                   "
                 />
-                <p className="
-                  font-light
-                  text-[#3a3a3a]
-                  text-[12px] sm:text-[13px] md:text-[13px]
-                  leading-relaxed
-                ">
+
+                {/* Title */}
+                <p
+                  className="
+                    font-light
+                    text-[#3a3a3a]
+                    text-[12px] sm:text-[13px] md:text-[13px]
+                    leading-relaxed
+                  "
+                >
                   {item.title}
                 </p>
               </div>

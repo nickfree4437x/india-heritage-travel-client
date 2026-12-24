@@ -1,3 +1,4 @@
+
 "use client";
 
 import Image from "next/image";
@@ -8,26 +9,30 @@ export default function TourDetails() {
     {
       id: "delhi",
       title: "Delhi – History, Heritage & Modern Culture",
-      desc: "Discover Delhi, where history and modernity intertwine in a captivating dance. Vibrant, contemporary, and bursting with colors. In Old Delhi, you’ll experience the rich tapestry of humanity in all its hues and sensations.",
+      desc: "Discover India's capital, where centuries of history meet modern city life. Explore magnificent monuments, historic landmarks and vibrant local markets. From the impressive Red Fort and Qutub Minar to the lively streets of Old Delhi, experience the rich heritage, culture and traditions of this fascinating city.",
       img: "https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779545616/delhi_pls0k0.jpg",
+      alt: "Historic monuments and cultural heritage of Delhi, India",
     },
     {
       id: "agra",
       title: "Agra – Taj Mahal & Mughal Heritage",
-      desc: "Enter a realm where the echoes of the Mughal empire still linger, and uncover a marvel born from a timeless love tale: The Taj Mahal. Explore intriguing tombs, stately forts, and vibrant marketplaces that eagerly await your presence",
+      desc: "Explore Agra, a historic city renowned for its magnificent Mughal architecture and timeless heritage. Discover the iconic Taj Mahal, a symbol of eternal love, along with the impressive Agra Fort and other historic monuments. Experience the artistic beauty and fascinating stories of India's Mughal past.",
       img: "https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779545653/agra_f9nytr.webp",
+      alt: "Taj Mahal and magnificent Mughal architecture in Agra",
     },
     {
       id: "jaipur",
       title: "Jaipur – The Pink City & Royal Heritage",
-      desc: "Discover the heart of Rajasthan, where the historical and vibrant Pink City, once home to the Jaipur Royal Family, seamlessly blends the past with the present in a truly unique experience.",
+      desc: "Discover Jaipur, the beautiful capital of Rajasthan, known for its royal heritage, magnificent forts and colourful markets. Explore architectural landmarks such as Amber Fort, Hawa Mahal and City Palace while experiencing traditional Rajasthani culture, local handicrafts and the timeless charm of the Pink City.",
       img: "https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779545725/jaipur_br1zcy.jpg",
+      alt: "Jaipur Pink City with its historic royal architecture and heritage",
     },
     {
       id: "rishikesh",
       title: "Rishikesh – Yoga, Meditation & Spiritual Wellness",
-      desc: "Rishikesh is a serene town in northern India, nestled in the Himalayan foothills. It’s renowned as the “Yoga Capital of the World,” attracting yoga enthusiasts and spiritual seekers. Situated along the sacred Ganges River, it’s also a hub for adventure tourism, offering activities like white-water rafting and trekking. The city’s spiritual significance and breathtaking natural beauty make it a popular destination for those seeking both inner peace and outdoor adventure",
+      desc: "Experience the peaceful atmosphere of Rishikesh, nestled in the Himalayan foothills along the sacred River Ganges. Known as the Yoga Capital of the World, this spiritual destination attracts visitors seeking yoga, meditation and wellness experiences. Explore traditional ashrams, discover ancient spiritual practices and enjoy the natural beauty of this remarkable Himalayan town.",
       img: "https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779545778/rishikesh_bgk7ym.webp",
+      alt: "Rishikesh spiritual town along the River Ganges in the Himalayan foothills",
     },
   ];
 
@@ -43,7 +48,6 @@ export default function TourDetails() {
           id={city.id}
           className="w-full scroll-mt-24 md:scroll-mt-28"
         >
-
           {/* TITLE */}
           <h3 className="text-[16px] sm:text-[20px] md:text-[22px] tracking-wide text-[#2c2c2c] font-semibold mb-4">
             {city.title}
@@ -58,13 +62,13 @@ export default function TourDetails() {
           <div className="relative w-full rounded-md overflow-hidden shadow-md -mb-2 md:mb-0">
             <Image
               src={city.img}
-              alt={city.title}
+              alt={city.alt}
               width={1200}
               height={800}
+              sizes="(max-width: 768px) 100vw, 1200px"
               className="w-full h-auto max-h-[500px] object-cover"
             />
           </div>
-
         </div>
       ))}
 

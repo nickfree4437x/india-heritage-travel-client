@@ -7,52 +7,31 @@ import Image from "next/image";
 const cities = [
   {
     id: "delhi",
-    title: "Delhi – History, Heritage & Modern Culture",
-    desc: "Begin your journey in India's capital, a city where history and modern life come together. Explore its historic monuments, vibrant streets and cultural landmarks before heading towards the Himalayan landscapes of Spiti Valley.",
-    img: "https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779542152/delhi_x74w1o.jpg",
-    alt: "Delhi historic landmarks and city architecture",
+    title: "Delhi – Historic Landmarks, Culture & Heritage",
+    desc: "Begin your journey in India's capital, a city where centuries of history meet modern life. Explore iconic landmarks such as the Red Fort, Jama Masjid, Qutub Minar and Humayun's Tomb. Experience the charm of Old Delhi through its traditional markets, lively streets and rich cultural heritage.",
+    img: "https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779534424/delhi_xcp2n1.jpg",
+    alt: "Historic landmarks, monuments and cultural heritage of Delhi",
   },
   {
-    id: "chandigarh",
-    title: "Chandigarh – Modern Architecture & Green Spaces",
-    desc: "Discover Chandigarh, a beautifully planned city known for its modern architecture, organised layout and green spaces. Visit the creative Rock Garden and enjoy the peaceful surroundings of Sukhna Lake before continuing towards the mountains.",
-    img: "https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779542249/chandigarh_dtlwll.jpg",
-    alt: "Chandigarh city architecture and landscaped surroundings",
+    id: "mandawa",
+    title: "Mandawa – Painted Havelis & Shekhawati Heritage",
+    desc: "Discover Mandawa, a historic town in Rajasthan's Shekhawati region, renowned for its beautifully painted havelis and intricate frescoes. Walk through its traditional streets, admire the artistic details of historic mansions and experience the region's distinctive architecture, local culture and heritage.",
+    img: "https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779534461/mandawa_vgoahc.jpg",
+    alt: "Traditional painted havelis and fresco architecture in Mandawa Rajasthan",
   },
   {
-    id: "manali",
-    title: "Manali – Himalayan Landscapes & Mountain Charm",
-    desc: "Surrounded by the majestic Himalayas, Manali welcomes you with scenic mountain views, the flowing Beas River and charming local streets. Explore Hadimba Devi Temple, Old Manali and Mall Road while experiencing the natural beauty and culture of this popular hill station.",
-    img: "https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779542288/manali_a5vjkq.jpg",
-    alt: "Manali hill station surrounded by Himalayan mountains",
+    id: "jaipur",
+    title: "Jaipur – Royal Palaces, Historic Forts & Pink City",
+    desc: "Explore Jaipur, the famous Pink City of Rajasthan, known for its royal architecture, vibrant markets and cultural traditions. Discover magnificent attractions such as Amber Fort, Hawa Mahal, City Palace, Jantar Mantar and Jal Mahal. Experience the city's colourful bazaars and the legacy of its royal past.",
+    img: "https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779534507/jaipur_bvgekd.jpg",
+    alt: "Jaipur Pink City with its historic palaces, forts and heritage architecture",
   },
   {
-    id: "chandratal",
-    title: "Chandratal – The Mesmerising Moon Lake",
-    desc: "Experience the breathtaking beauty of Chandratal Lake, a high-altitude Himalayan lake surrounded by dramatic mountain landscapes. Enjoy the peaceful atmosphere, scenic surroundings and unforgettable views of this remarkable destination in Himachal Pradesh.",
-    img: "https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779542330/chandratal_wbcvan.jpg",
-    alt: "Chandratal Lake surrounded by the Himalayan mountains",
-  },
-  {
-    id: "kaza",
-    title: "Kaza – The Heart of Spiti Valley",
-    desc: "Explore Kaza, the main town of Spiti Valley, known for its rugged mountain scenery, traditional settlements and unique Himalayan culture. Experience the local atmosphere and discover the charm of this remote mountain destination.",
-    img: "https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779542371/kaza_bd6oix.jpg",
-    alt: "Kaza town and rugged mountain landscapes in Spiti Valley",
-  },
-  {
-    id: "tabo",
-    title: "Tabo – Ancient Buddhist Heritage & Monastery",
-    desc: "Step into the spiritual heritage of Tabo, home to the historic Tabo Monastery, founded in 996 CE. Discover its ancient murals, traditional Buddhist artwork and peaceful surroundings, offering a glimpse into the rich cultural and spiritual history of Spiti Valley.",
-    img: "https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779542416/tabo_f01iq9.jpg",
-    alt: "Ancient Tabo Monastery and Buddhist heritage in Spiti Valley",
-  },
-  {
-    id: "langza",
-    title: "Langza – Fossils, Mountain Views & Golden Buddha",
-    desc: "Visit the beautiful Himalayan village of Langza, famous for its golden Buddha statue, traditional village life and fossil-rich surroundings. Enjoy spectacular mountain views and explore nearby Komic and Hikkim to experience the distinctive culture and landscapes of Spiti Valley.",
-    img: "https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779542458/langza_zi9ccp.webp",
-    alt: "Golden Buddha statue and Himalayan landscape in Langza village",
+    id: "agra",
+    title: "Agra – Taj Mahal & Mughal Heritage",
+    desc: "Continue to Agra, home to the world-famous Taj Mahal and remarkable Mughal architecture. Admire the beauty of the Taj Mahal, explore the historic Agra Fort and discover the artistic and architectural heritage that makes this city an important part of India's cultural history.",
+    img: "https://res.cloudinary.com/dhfsyt4x9/image/upload/v1779534537/agra_my5ltf.jpg",
+    alt: "Taj Mahal and historic Mughal architecture in Agra",
   },
 ];
 
@@ -73,20 +52,22 @@ export default function CitiesSection() {
           </h3>
 
           {/* DESCRIPTION */}
-          <p className="text-gray-700 mb-6 leading-relaxed text-[12px] sm:text-[13px] font-[300] md:text-[14px] text-justify">
+          <p className="text-gray-700 mb-6 leading-relaxed text-[12px] sm:text-[13px] font-light md:text-[14px] text-justify">
             {city.desc}
           </p>
 
           {/* IMAGE */}
           <div className="relative w-full rounded-md overflow-hidden shadow-md -mb-2 md:mb-0">
-            <Image
-              src={city.img}
-              alt={city.alt}
-              width={1200}
-              height={800}
-              sizes="(max-width: 768px) 100vw, 1200px"
-              className="w-full h-auto max-h-[500px] object-cover"
-            />
+            {city.img && (
+              <Image
+                src={city.img}
+                alt={city.alt}
+                width={1200}
+                height={800}
+                sizes="(max-width: 768px) 100vw, 1200px"
+                className="w-full h-auto max-h-[500px] object-cover"
+              />
+            )}
           </div>
         </div>
       ))}

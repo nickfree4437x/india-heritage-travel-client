@@ -1,3 +1,4 @@
+
 "use client";
 
 import {
@@ -15,28 +16,29 @@ import {
 export default function HighlightsInclusions() {
   // Highlights data
   const highlights = [
-    "Delhi's vibrant culture, historic landmarks.",
-    "Taj Mahal's enchantment at sunrise and sunset.",
-    "Jaipur's royal palaces, markets, and architectural wonders.",
-    "Yoga and meditation in the Yoga Capital of the World.",
+    "Experience peaceful yoga sessions and mindful practices.",
+    "Reconnect with yourself through meditation and relaxation.",
+    "Discover India's spiritual traditions and cultural heritage.",
+    "Enjoy rejuvenating wellness experiences for mind, body and soul.",
   ];
 
   // Inclusions data with icons
   const inclusions = [
-    { icon: Hotel, text: "14 nights, chosen hotels" },
-    { icon: Car, text: "Local driver, guide" },
+    { icon: Hotel, text: "14 nights in selected hotels" },
+    { icon: Car, text: "Local driver and guide" },
     { icon: Utensils, text: "Daily breakfast" },
     { icon: CreditCard, text: "All costs covered" },
-    { icon: Wifi, text: "In Car Wi-fi" },
-    { icon: CookingPot, text: "Cooking classes, dinner" },
-    { icon: Plane, text: "Airport transfer" },
-    { icon: Bus, text: "Delhi rickshaw" },
+    { icon: Wifi, text: "In-car Wi-Fi" },
+    { icon: CookingPot, text: "Cooking classes and dinner" },
+    { icon: Plane, text: "Airport transfers" },
+    { icon: Bus, text: "Delhi rickshaw ride" },
   ];
 
   return (
     <section className="md:-mt-8 -mt-2">
       <div className="max-w-5xl mx-auto">
         <div className="grid md:grid-cols-2 gap-10">
+
           {/* Highlights */}
           <div className="
             bg-white rounded-md
@@ -85,8 +87,12 @@ export default function HighlightsInclusions() {
             <div className="grid grid-cols-4 gap-y-6 gap-x-4 text-center">
               {inclusions.map((item, index) => {
                 const Icon = item.icon;
+
                 return (
-                  <div key={index} className="flex flex-col items-center gap-1.5">
+                  <div
+                    key={index}
+                    className="flex flex-col items-center gap-1.5"
+                  >
                     <Icon size={18} className="text-[#AF956C]" />
                     <p className="text-[11px] font-light leading-tight">
                       {item.text}
@@ -96,6 +102,7 @@ export default function HighlightsInclusions() {
               })}
             </div>
           </div>
+
         </div>
       </div>
     </section>

@@ -26,20 +26,41 @@ export const metadata: Metadata = {
   description:
     "Experience yoga, meditation and wellness retreats in India with peaceful settings, mindful practices and rejuvenating experiences.",
 
+  
   keywords: [
+    // Primary booking-intent keywords
     "Yoga Retreat India",
     "Yoga Tour India",
     "Yoga Retreat Tour India",
+    "Yoga Retreat Package India",
+    "Yoga Holiday India",
     "Yoga and Meditation Retreat India",
     "Wellness Retreat India",
-    "Spiritual Retreat India",
-    "Yoga Holiday India",
+    "Yoga and Wellness Tour India",
     "Meditation Retreat India",
-    "Yoga Wellness Tour",
-    "Yoga Retreat Package India",
-    "Mindfulness Retreat India",
-    "Holistic Wellness Retreat India",
+    "Spiritual Retreat India",
+
+    // Destination-based keywords
+    "Yoga Retreat in Rishikesh",
+    "Rishikesh Yoga Retreat",
+    "Rishikesh Yoga and Meditation",
+    "Yoga Tour in Rishikesh India",
+    "Delhi Agra Jaipur Rishikesh Tour",
+    "India Yoga and Heritage Tour",
+
+    // Informational and experience-based keywords
+    "Yoga and Meditation in India",
+    "Types of Yoga in India",
+    "Traditional Indian Yoga",
+    "Yoga Practices and Meditation",
+    "Hatha Yoga",
+    "Vinyasa Yoga",
+    "Ashtanga Yoga",
+    "Kundalini Yoga",
+    "Mindfulness and Meditation",
+    "Holistic Wellness Experiences India",
   ],
+
 
   alternates: {
     canonical: "/tours/yoga-escapes-tour",
