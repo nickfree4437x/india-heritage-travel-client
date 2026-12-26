@@ -55,7 +55,7 @@ const caveGroups = [
 
 export default function AjantaArchitectureSection() {
   return (
-    <section id="ajanta-must-see" className="w-full bg-white pt-0 pb-7 sm:pt-1 sm:pb-10">
+    <section id="ajanta-must-see" className="w-full bg-white pt-0 pb-7 sm:pt-1 sm:pb-10 scroll-mt-20">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <h2 className="text-[16px] sm:text-[20px] md:text-[22px] font-semibold text-[#2c2c2c] tracking-wide mb-2 md:mb-3">
           Ajanta&apos;s Must See Caves
@@ -69,7 +69,7 @@ export default function AjantaArchitectureSection() {
               alt="Architectural floor plan of Cave 6 monastery (vihara) at Ajanta Caves showing central hall and cells"
               fill
               sizes="(max-width: 1152px) 100vw, 1152px"
-              className="object-cover"
+              className="object-contain"
             />
           </div>
           <figcaption className="mt-2 text-[11px] md:text-[12px] text-gray-600 font-light leading-relaxed">

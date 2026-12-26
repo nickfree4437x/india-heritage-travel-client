@@ -17,9 +17,25 @@ import { metadata as pageMetadata } from "./components/metadata";
 
 type BlogsPageProps = {
   searchParams?: Promise<{
-    page?: string;
+    page?: string | string[];
   }>;
 };
+
+// ============================================
+// PAGINATION HELPER
+// ============================================
+
+function getCurrentPage(page?: string | string[]): number {
+  const rawPage = Array.isArray(page) ? page[0] : page;
+
+  if (!rawPage || !/^[1-9]\d*$/.test(rawPage)) {
+    return 1;
+  }
+
+  const parsedPage = Number(rawPage);
+
+  return Number.isSafeInteger(parsedPage) ? parsedPage : 1;
+}
 
 // ============================================
 // DYNAMIC SEO METADATA
@@ -29,13 +45,7 @@ export async function generateMetadata({
   searchParams,
 }: BlogsPageProps): Promise<Metadata> {
   const params = await searchParams;
-
-  const requestedPage = Number(params?.page || "1");
-
-  const currentPage =
-    Number.isInteger(requestedPage) && requestedPage > 0
-      ? requestedPage
-      : 1;
+  const currentPage = getCurrentPage(params?.page);
 
   const canonicalUrl =
     currentPage === 1
@@ -60,13 +70,7 @@ export default async function BlogsPage({
   searchParams,
 }: BlogsPageProps) {
   const params = await searchParams;
-
-  const requestedPage = Number(params?.page || "1");
-
-  const currentPage =
-    Number.isInteger(requestedPage) && requestedPage > 0
-      ? requestedPage
-      : 1;
+  const currentPage = getCurrentPage(params?.page);
 
   return (
     <main className="w-full bg-white">

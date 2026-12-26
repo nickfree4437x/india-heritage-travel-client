@@ -1,3 +1,4 @@
+
 import type { Metadata } from "next";
 
 // Metadata & Unified JSON-LD Graph
@@ -27,23 +28,33 @@ import MoreBlog from "./sections/more-blogs/MoreBlogs";
 // Common
 import Footer from "@/src/sections/footer/Footer";
 
+// ============================================
+// SEO METADATA
+// ============================================
+
 export const metadata: Metadata = pageMetadata;
 
+// ============================================
+// BLOG PAGE
+// ============================================
+
 export default function AjantaElloraGuidePage() {
+  const jsonLd = JSON.stringify(pageSchemaGraph).replace(/</g, "\\u003c");
+
   return (
     <>
-      {/* Unified JSON-LD @graph (Organization, Person, BreadcrumbList, WebPage, BlogPosting, FAQPage) */}
+      {/* Unified JSON-LD Schema Graph */}
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
-          __html: JSON.stringify(pageSchemaGraph),
+          __html: jsonLd,
         }}
       />
 
-      {/* Hero */}
-      <HeroSection />
-
       <main>
+        {/* Hero */}
+        <HeroSection />
+
         <IntroSection />
         <AjantaVsElloraSection />
         <AjantaHistorySection />

@@ -9,14 +9,14 @@ const highlights = [
 
 export default function WhyChooseSection() {
   return (
-    <section id="heritage-specialist" className="w-full bg-white pt-0 pb-7 sm:pt-0 sm:pb-10">
+    <section id="heritage-specialist" className="w-full bg-white pt-0 pb-7 sm:pt-0 sm:pb-10 scroll-mt-20">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="rounded-md border border-[#e3dbd0] bg-[#faf8f5] p-6 sm:p-10">
+        <div className="rounded-md border border-[#e3dbd0] bg-[#faf8f5] p-6 sm:p-8">
           <h2 className="text-[16px] sm:text-[20px] md:text-[22px] font-semibold text-[#2c2c2c] tracking-wide mb-2 md:mb-2">
             Plan It with a Heritage Specialist
           </h2>
 
-          <p className="text-[12px] sm:text-[13px] md:text-[14.5px] text-gray-700 leading-relaxed font-light mb-5">
+          <p className="text-[11.5px] sm:text-[13px] md:text-[14.5px] text-gray-700 leading-relaxed font-light mb-5">
             We design private Maharashtra heritage itineraries for international
             and domestic travellers whether you want a focused two day
             Ajanta Ellora circuit or{" "}

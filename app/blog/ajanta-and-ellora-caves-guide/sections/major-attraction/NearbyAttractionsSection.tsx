@@ -33,7 +33,7 @@ const nearbyAttractions = [
 
 export default function NearbyAttractionsSection() {
   return (
-    <section id="nearby-attractions" className="w-full bg-white pt-0 pb-7 sm:pt-2 sm:pb-10">
+    <section id="nearby-attractions" className="w-full bg-white pt-0 pb-7 sm:pt-2 sm:pb-10 scroll-mt-24">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <h2 className="text-[16px] sm:text-[20px] md:text-[22px] font-semibold text-[#2c2c2c] tracking-wide mb-2 md:mb-2">
           Nearby Attractions: Daulatabad Fort, Bibi ka Maqbara, Panchakki,
@@ -50,7 +50,8 @@ export default function NearbyAttractionsSection() {
                   alt={item.alt}
                   fill
                   sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
-                  className="object-cover group-hover:scale-105 transition-transform duration-500"
+                  quality={80}
+                  className="object-cover object-center group-hover:scale-105 transition-transform duration-500"
                 />
               </div>
 

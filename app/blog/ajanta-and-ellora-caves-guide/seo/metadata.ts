@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 // ============================================================
-// METADATA
+// AJANTA & ELLORA BLOG METADATA
 // ============================================================
 
 export const metadata: Metadata = {
@@ -19,15 +19,14 @@ export const metadata: Metadata = {
 
   // ----- BASIC SEO -----
   title: {
-    absolute:
-      "Ajanta & Ellora Caves Guide: Tickets & 2-Day Trip",
+    absolute: "Ajanta & Ellora Caves Guide: Tickets & Timings",
   },
 
   description:
-    "Plan your Ajanta and Ellora visit with ticket details, timings, cave highlights and a practical 2-day itinerary.",
+    "Plan your Ajanta and Ellora Caves visit with ticket information, timings, historic cave highlights, travel tips and a practical 2-day itinerary.",
 
   keywords: [
-    // --- Existing ---
+    // Blog keyword targets
     "Ajanta Caves",
     "Ellora Caves",
     "Ajanta Ellora Guide",
@@ -43,7 +42,6 @@ export const metadata: Metadata = {
     "Ajanta Cave Paintings",
     "Ellora Jain Caves",
     "India Heritage Travel",
-    
   ],
 
   // ----- AUTHOR & PUBLISHER -----
@@ -77,18 +75,17 @@ export const metadata: Metadata = {
     },
   },
 
-  // ----- OPEN GRAPH (Facebook / LinkedIn) -----
+  // ----- OPEN GRAPH -----
   openGraph: {
     type: "article",
     locale: "en_IN",
     url: "https://indiaheritagetravel.com/blog/ajanta-and-ellora-caves-guide",
     siteName: "India Heritage Travel",
 
-    title:
-      "Ajanta & Ellora Caves Guide: Tickets & 2-Day Trip",
+    title: "Ajanta & Ellora Caves Guide: Tickets & Timings",
 
     description:
-      "Plan your Ajanta and Ellora visit with ticket details, timings, cave highlights and a practical 2-day itinerary.",
+      "Explore Ajanta and Ellora Caves with practical information on tickets, timings, historic cave highlights, travel tips and a 2-day itinerary.",
 
     images: [
       {
@@ -100,12 +97,15 @@ export const metadata: Metadata = {
     ],
   },
 
-  // ----- TWITTER (X) -----
+  // ----- TWITTER / X -----
   twitter: {
     card: "summary_large_image",
-    title: "Ajanta & Ellora Caves Guide: Tickets & 2-Day Trip",
+
+    title: "Ajanta & Ellora Caves Guide: Tickets & Timings",
+
     description:
-      "Plan your Ajanta and Ellora visit with ticket details, timings, cave highlights and a practical 2-day itinerary.",
+      "Plan your Ajanta and Ellora visit with ticket information, timings, historic cave highlights and a practical 2-day itinerary.",
+
     images: [
       "https://res.cloudinary.com/dja5yspwr/image/upload/v1783592350/pexels-roman-saienko-1867764487-36098238_kouz4s.jpg",
     ],

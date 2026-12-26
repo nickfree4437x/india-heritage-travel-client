@@ -11,6 +11,11 @@ const BREADCRUMB_ID = `${CANONICAL_URL}#breadcrumb`;
 const ARTICLE_ID = `${CANONICAL_URL}#article`;
 const FAQ_ID = `${CANONICAL_URL}#faq`;
 
+const PAGE_TITLE = "Ajanta & Ellora Caves Guide: Tickets & Timings";
+
+const PAGE_DESCRIPTION =
+  "Plan your Ajanta and Ellora Caves visit with ticket information, timings, historic cave highlights, travel tips and a practical 2-day itinerary.";
+
 export const pageSchemaGraph = {
   "@context": "https://schema.org",
   "@graph": [
@@ -58,9 +63,8 @@ export const pageSchemaGraph = {
       "@type": "WebPage",
       "@id": WEBPAGE_ID,
       url: CANONICAL_URL,
-      name: "Ajanta & Ellora Caves Guide: Tickets & 2-Day Trip",
-      description:
-        "Plan your Ajanta and Ellora visit with ticket details, timings, cave highlights and a practical 2-day itinerary.",
+      name: PAGE_TITLE,
+      description: PAGE_DESCRIPTION,
       inLanguage: "en-IN",
       isPartOf: {
         "@id": ORGANIZATION_ID,
@@ -80,10 +84,8 @@ export const pageSchemaGraph = {
     {
       "@type": "BlogPosting",
       "@id": ARTICLE_ID,
-      headline:
-        "Ajanta & Ellora Caves Guide: Tickets & 2-Day Trip",
-      description:
-        "Plan your Ajanta and Ellora visit with ticket details, timings, cave highlights and a practical 2-day itinerary.",
+      headline: PAGE_TITLE,
+      description: PAGE_DESCRIPTION,
       image: {
         "@id": PRIMARY_IMAGE_ID,
       },

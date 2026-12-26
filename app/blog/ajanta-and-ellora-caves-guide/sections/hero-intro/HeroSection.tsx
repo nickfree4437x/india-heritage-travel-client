@@ -23,7 +23,8 @@ export default function HeroSection() {
           fill
           priority
           sizes="100vw"
-          className="object-cover"
+          quality={80}
+          className="object-cover object-center"
         />
 
         {/* Overlay */}

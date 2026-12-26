@@ -33,7 +33,7 @@ const seasons = [
 
 export default function BestTimeSection() {
   return (
-    <section id="best-time" className="w-full bg-white pt-0 pb-7 sm:pt-2 sm:pb-10">
+    <section id="best-time" className="w-full bg-white pt-0 pb-7 sm:pt-2 sm:pb-10 scroll-mt-20">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <h2 className="text-[16px] sm:text-[20px] md:text-[22px] font-semibold text-[#2c2c2c] tracking-wide mb-2 md:mb-2">
           Best Time to Visit Ajanta and Ellora

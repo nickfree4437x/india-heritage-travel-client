@@ -16,7 +16,8 @@ export default function ArchitectureSection() {
               alt="Ellora Cave 10 Vishvakarma Chaitya interior with teaching Buddha and carved vaulted ceiling"
               fill
               sizes="(max-width: 1152px) 100vw, 1152px"
-              className="object-cover"
+              quality={80}
+              className="object-cover object-center"
             />
           </div>
           <figcaption className="mt-2 text-[12px] text-gray-600 font-light leading-relaxed">

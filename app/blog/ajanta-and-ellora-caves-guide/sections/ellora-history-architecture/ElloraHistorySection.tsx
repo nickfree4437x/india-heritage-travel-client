@@ -3,7 +3,7 @@ import Link from "next/link";
 
 export default function ElloraHistorySection() {
   return (
-    <section id="ellora-caves" className="w-full bg-white pt-0 pb-7 sm:pt-2 sm:pb-10">
+    <section id="ellora-caves" className="w-full bg-white pt-0 pb-7 sm:pt-2 sm:pb-10 scroll-mt-20">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <h2 className="text-[16px] sm:text-[20px] md:text-[22px] font-semibold text-[#2c2c2c] tracking-wide mb-2 md:mb-3">
           Ellora Caves: Three Faiths on One Cliff
@@ -17,7 +17,8 @@ export default function ElloraHistorySection() {
               alt="Cave 10 Vishvakarma Chaitya at Ellora Caves with vaulted ceiling ribs and seated Buddha over the stupa"
               fill
               sizes="(max-width: 1152px) 100vw, 1152px"
-              className="object-cover"
+              quality={80}
+              className="object-cover object-center"
             />
           </div>
           <figcaption className="mt-2 text-[11px] md:text-[12px] text-gray-600 font-light leading-relaxed">

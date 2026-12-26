@@ -142,7 +142,8 @@ export default function IntroSection() {
               alt="Rock-cut Buddhist cave facade and pillared gallery at Ajanta Caves, Maharashtra"
               fill
               sizes="(max-width: 1152px) 100vw, 1152px"
-              className="object-cover"
+              quality={80}
+              className="object-cover object-center"
             />
           </div>
           <figcaption className="mt-2 text-[11px] md:text-[12px] text-gray-600 font-light leading-relaxed">

@@ -44,7 +44,7 @@ export default function MoreBlogs() {
       className="w-full bg-white py-8 sm:py-10 border-t border-[#ddd4ca]"
     >
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-        <h2 className="text-[19px] sm:text-[22px] md:text-[24px] font-semibold text-[#2c2c2c] tracking-wide mb-6">
+        <h2 className="text-[20px] sm:text-[22px] md:text-[24px] font-semibold text-[#2c2c2c] tracking-wide mb-6">
           Related Heritage Travel Guides
         </h2>
 
@@ -62,7 +62,8 @@ export default function MoreBlogs() {
                     alt={blog.alt}
                     fill
                     sizes="(max-width: 768px) 100vw, (max-width: 1280px) 50vw, 33vw"
-                    className="object-cover transition-transform duration-700 group-hover:scale-[1.03]"
+                    quality={80}
+                    className="object-cover object-center transition-transform duration-700 group-hover:scale-[1.03]"
                   />
                 ) : (
                   <div className="flex h-full w-full flex-col items-center justify-center p-6 text-center">
