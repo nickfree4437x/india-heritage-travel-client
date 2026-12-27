@@ -1,4 +1,4 @@
-// app/blogs/india-food-guide/components/HeroSection.tsx
+
 "use client";
 
 import Image from "next/image";
@@ -9,11 +9,17 @@ import { FaWhatsapp, FaPinterestP } from "react-icons/fa";
 import BlogBreadcrumb from "@/src/common/Breadcrumb/BlogBreadcrumb";
 
 export default function HeroSection() {
-  const shareUrl = "https://indiaheritagetravel.com/blog/alwar-luxury-heritage-retreats";
-  const shareTitle = "Alwar Luxury Heritage Hotels and Retreats: Forgotten Palaces, Wild Aravallis and Royal Stays";
+  const shareUrl =
+    "https://indiaheritagetravel.com/blog/alwar-luxury-heritage-retreats";
+
+  const shareTitle =
+    "Alwar Luxury Heritage Hotels and Retreats: Forgotten Palaces, Wild Aravallis and Royal Stays";
+
   const encodedUrl = encodeURIComponent(shareUrl);
   const encodedTitle = encodeURIComponent(shareTitle);
-  const encodedWhatsappText = encodeURIComponent(`${shareTitle} ${shareUrl}`);
+  const encodedWhatsappText = encodeURIComponent(
+    `${shareTitle} ${shareUrl}`
+  );
 
   return (
     <section className="w-full bg-white">
@@ -25,7 +31,7 @@ export default function HeroSection() {
           fill
           priority
           sizes="100vw"
-          className="object-cover"
+          className="object-cover object-center"
         />
 
         {/* Overlay */}
@@ -39,29 +45,33 @@ export default function HeroSection() {
       <div className="max-w-6xl mx-auto px-5 sm:px-6 lg:px-10">
         <div className="py-6 sm:py-8 lg:py-8 text-center">
           {/* Title */}
-          <h1 className="
-            text-[18px] sm:text-[22px] md:text-[26px]
-            tracking-wide
-            text-[#2c2c2c]
-            font-semibold
-            max-w-6xl
-            mx-auto
-          ">
+          <h1
+            className="
+              text-[18px] sm:text-[22px] md:text-[26px]
+              tracking-wide
+              text-[#2c2c2c]
+              font-semibold
+              max-w-6xl
+              mx-auto
+            "
+          >
             Alwar Luxury Heritage Hotels and Retreats:
             <br />
             Forgotten Palaces, Wild Aravallis and Royal Stays
           </h1>
 
           {/* Description */}
-          <p className="
-            mt-2
-            text-[#5f5f5f]
-            text-[12px] leading-5
-            sm:text-[13px]
-            max-w-4xl
-            mx-auto
-            font-light
-          ">
+          <p
+            className="
+              mt-2
+              text-[#5f5f5f]
+              text-[12px] leading-5
+              sm:text-[13px]
+              max-w-4xl
+              mx-auto
+              font-light
+            "
+          >
             Discover luxury heritage hotels in Alwar, Rajasthan: Siliserh Lake Palace, Hill Fort
             Kesroli, Tijara Fort Palace, Amanbagh, Bala Quila, City Palace and Sariska Tiger Reserve.
           </p>
@@ -70,24 +80,34 @@ export default function HeroSection() {
           <div className="w-full h-[1px] bg-[#1f1f1f] mt-4 sm:mt-6" />
 
           {/* Meta Info */}
-          <div className="
-            mt-2
-            flex flex-col gap-5
-            sm:flex-row sm:items-center sm:justify-between
-          ">
-            {/* Left Side - Author Info */}
-            <div className="flex items-center gap-5 text-[#6a6a6a] justify-center sm:justify-start">
+          <div
+            className="
+              mt-2
+              flex flex-col gap-4
+              sm:flex-row sm:items-center sm:justify-between
+            "
+          >
+            {/* Left Side - Author & Freshness Info */}
+            <div className="flex flex-wrap items-center gap-x-5 gap-y-2 text-[#5f5f5f] justify-center sm:justify-start">
               <div className="flex items-center gap-2">
-                <MessageCircle size={15} strokeWidth={1.7} />
-                <span className="text-[12px] md:text-[13px] font-light">0</span>
+                <MessageCircle size={15} strokeWidth={1.7} aria-hidden="true" />
+                <span className="text-[13px] font-light">0</span>
               </div>
 
-              <span className="text-[12px] md:text-[13px] font-light">
-                12 Oct
+              <time
+                dateTime="2026-07-09"
+                className="text-[13px] font-light"
+              >
+                12 October 2026
+              </time>
+
+              <span className="text-[13px] md:text-[14px] font-light text-[#7C5C38]">
+                Last reviewed:{" "}
+                <time dateTime="2026-12-03">27 December 2026</time>
               </span>
 
-              <div className="flex items-center justify-center gap-1.5 xs:gap-2 text-xs xs:text-sm font-[350] text-gray-600">
-                <UserPen className="h-3.5 w-3.5 xs:h-4 xs:w-4 text-gray-600" />
+              <div className="flex items-center justify-center gap-1.5 text-[13px] font-light text-gray-700">
+                <UserPen className="h-4 w-4 text-gray-600" aria-hidden="true" />
                 <span className="whitespace-nowrap">
                   By Isha, India Heritage Travel
                 </span>
@@ -96,12 +116,11 @@ export default function HeroSection() {
 
             {/* Right Side - Social Share */}
             <div className="flex items-center gap-5 justify-center sm:justify-end">
-              <span className="text-[#555] text-[12px] md:text-[13px] font-light">
+              <span className="text-[#555] text-[13px] font-light">
                 Shares :
               </span>
 
               <div className="flex items-center gap-4 text-black">
-                {/* Facebook */}
                 <Link
                   href={`https://www.facebook.com/sharer/sharer.php?u=${encodedUrl}`}
                   target="_blank"
@@ -112,7 +131,6 @@ export default function HeroSection() {
                   <Facebook size={15} strokeWidth={2} />
                 </Link>
 
-                {/* Twitter */}
                 <Link
                   href={`https://twitter.com/intent/tweet?url=${encodedUrl}&text=${encodedTitle}`}
                   target="_blank"
@@ -123,9 +141,8 @@ export default function HeroSection() {
                   <Twitter size={15} strokeWidth={2} />
                 </Link>
 
-                {/* WhatsApp */}
                 <Link
-                  href={`https://wa.me/?text=${encodedWhatsappText}`}
+                  href={`https://wa.me/?text=${encodedTitle}%20${encodedUrl}`}
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="Share this article on WhatsApp"
@@ -134,7 +151,6 @@ export default function HeroSection() {
                   <FaWhatsapp size={15} />
                 </Link>
 
-                {/* Pinterest */}
                 <Link
                   href={`https://pinterest.com/pin/create/button/?url=${encodedUrl}&description=${encodedTitle}`}
                   target="_blank"

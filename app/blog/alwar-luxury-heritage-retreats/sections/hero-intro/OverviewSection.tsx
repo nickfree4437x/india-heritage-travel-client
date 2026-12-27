@@ -61,14 +61,14 @@ export default function OverviewSection() {
         <div className="bg-[#FAF8F5] border border-[#e2d9d0] rounded-lg overflow-hidden mb-4 md:mb-6">
 
           {/* Heading */}
-          <div className="px-5 pt-5 pb-3">
+          <div className="px-5 pt-5 pb-1">
             <h2 className="text-[16px] sm:text-[20px] md:text-[22px] font-semibold text-[#2c2c2c] tracking-wide">
               Alwar at a Glance
             </h2>
           </div>
 
           {/* 4-column grid */}
-          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 divide-y-0 md:divide-x divide-[#e2d9d0] px-2 pb-4">
+          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 divide-y-0 md:divide-x divide-[#e2d9d0] px-2 pb-3">
             {glanceData.map((col) => (
               <div key={col.label} className="px-4 py-3">
                 <p className="text-[14px] sm:text-[15px] text-[#2c2c2c] mb-1.5">
@@ -103,8 +103,9 @@ export default function OverviewSection() {
               src="https://res.cloudinary.com/dja5yspwr/image/upload/v1791786751/pexels-roman-saienko-1867764487-29112883_zjvfxj.jpg"
               alt="Scenic overview of heritage palaces, Aravalli hills, and luxury heritage hotel settings in Alwar, Rajasthan"
               fill
-              sizes="100vw"
-              className="object-cover"
+              sizes="(max-width: 1152px) 100vw, 1152px"
+              quality={80}
+              className="object-cover object-center"
             />
           </div>
           <p className="mt-1 md:mt-2 text-[11px] sm:text-[12px] text-gray-600 font-light leading-relaxed">

@@ -38,7 +38,7 @@ export default function KailasaTempleSection() {
               href="https://indianculture.gov.in/stories/kailasa-majestic-temple-ellora"
               target="_blank"
               rel="noopener noreferrer"
-              className="hover:underline font-normal text-[#7C5C38]"
+              className="hover:underline font-normal text-[#7C5C38] underline"
             >
               Indian Culture&apos;s Kailasa story
             </Link>
@@ -63,7 +63,7 @@ export default function KailasaTempleSection() {
             {" "}
             <Link
               href="https://indiaheritagetravel.com/blog/mahabalipuram-travel-guide"
-              className="hover:underline font-normal text-[#7C5C38]"
+              className="hover:underline font-normal text-[#7C5C38] underline"
             >
               rock cut temples at Mahabalipuram
             </Link>

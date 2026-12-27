@@ -2,7 +2,7 @@
 
 export default function HistorySection() {
   return (
-    <section id="cultural-significance" className="w-full bg-white py-2 md:py-0" style={{ scrollMarginTop: "80px" }}>
+    <section id="cultural-significance" className="w-full bg-white py-2 md:py-2" style={{ scrollMarginTop: "80px" }}>
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Heading */}
         <div className="mb-1">

@@ -22,7 +22,7 @@ export default function WhyChooseSection() {
             Ajanta Ellora circuit or{" "}
             <Link
               href="https://indiaheritagetravel.com/blog/women-only-heritage-tours-india"
-              className="hover:underline font-normal text-[#7C5C38]"
+              className="hover:underline font-normal text-[#7C5C38] underline"
             >
               women only heritage tours
             </Link>{" "}

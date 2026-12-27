@@ -40,7 +40,7 @@ export default function AjantaHistorySection() {
                 href="https://whc.unesco.org/en/list/242/"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="hover:underline font-normal text-[#7C5C38]"
+                className="hover:underline font-normal text-[#7C5C38] underline"
               >
                 UNESCO&apos;s Ajanta Caves listing
               </Link>
@@ -49,7 +49,7 @@ export default function AjantaHistorySection() {
               {" "}
               <Link
                 href="https://indiaheritagetravel.com/blog/sanchi-stupa-travel-guide"
-                className="hover:underline font-normal text-[#7C5C38]"
+                className="hover:underline font-normal text-[#7C5C38] underline"
               >
                 Buddhist heritage at Sanchi
               </Link>
@@ -72,7 +72,7 @@ export default function AjantaHistorySection() {
                 href="https://www.incredibleindia.gov.in/en/maharashtra/chhatrapati-sambhaji-nagar/ajanta-caves"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="hover:underline font-normal text-[#7C5C38]"
+                className="hover:underline font-normal text-[#7C5C38] underline"
               >
                 Incredible India&apos;s Ajanta page
               </Link> 

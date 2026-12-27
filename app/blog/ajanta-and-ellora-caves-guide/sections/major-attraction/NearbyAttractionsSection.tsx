@@ -33,7 +33,7 @@ const nearbyAttractions = [
 
 export default function NearbyAttractionsSection() {
   return (
-    <section id="nearby-attractions" className="w-full bg-white pt-0 pb-7 sm:pt-2 sm:pb-10 scroll-mt-24">
+    <section id="nearby-attractions" className="w-full bg-white pt-0 pb-7 sm:pt-0 sm:pb-10 scroll-mt-24">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <h2 className="text-[16px] sm:text-[20px] md:text-[22px] font-semibold text-[#2c2c2c] tracking-wide mb-2 md:mb-2">
           Nearby Attractions: Daulatabad Fort, Bibi ka Maqbara, Panchakki,
@@ -104,7 +104,7 @@ export default function NearbyAttractionsSection() {
           Continuing beyond Maharashtra? Explore more{" "}
           <Link
             href="https://indiaheritagetravel.com/blog/hidden-unesco-heritage-sites-in-india"
-            className="hover:underline font-normal text-[#7C5C38]"
+            className="hover:underline font-normal text-[#7C5C38] underline"
           >
             lesser known UNESCO sites
           </Link>{" "}

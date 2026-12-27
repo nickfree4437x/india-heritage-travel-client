@@ -40,7 +40,7 @@ export default function FoodExperiencesSection() {
               {" "}
               <Link
                 href="https://indiaheritagetravel.com/blog/top-heritage-hotel-in-india"
-                className="hover:underline font-normal text-[#7C5C38]"
+                className="hover:underline font-normal text-[#7C5C38] underline"
               >
                 heritage hotels in India
               </Link>
@@ -62,7 +62,7 @@ export default function FoodExperiencesSection() {
               {" "}
               <Link
                 href="https://indiaheritagetravel.com/blog/india-food-guide"
-                className="hover:underline font-normal text-[#7C5C38]"
+                className="hover:underline font-normal text-[#7C5C38] underline"
               >
                 what to try in Indian food
               </Link>

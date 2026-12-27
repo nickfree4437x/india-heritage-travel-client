@@ -16,21 +16,21 @@ export default function TicketInformationSection() {
             href="https://asi.nic.in/pages/WorldHeritageAjantaCaves"
             target="_blank"
             rel="noopener noreferrer"
-            className="hover:underline font-normal text-[#7C5C38]"
+            className="hover:underline font-normal text-[#7C5C38] underline"
           >
             ASI&apos;s Ajanta page
           </Link>
           . International travellers should also check our{" "}
           <Link
             href="https://indiaheritagetravel.com/blog/india-visa-guide-for-foreign-tourists"
-            className="hover:underline font-normal text-[#7C5C38]"
+            className="hover:underline font-normal text-[#7C5C38] underline"
           >
             India visa guide
           </Link>{" "}
           and practical tips on{" "}
           <Link
             href="https://indiaheritagetravel.com/blog/india-currency-guide"
-            className="hover:underline font-normal text-[#7C5C38]"
+            className="hover:underline font-normal text-[#7C5C38] underline"
           >
             cash, cards and UPI in India
           </Link>{" "}

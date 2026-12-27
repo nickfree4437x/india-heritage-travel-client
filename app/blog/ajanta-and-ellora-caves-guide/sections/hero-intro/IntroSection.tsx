@@ -29,7 +29,7 @@ export default function IntroSection() {
             Ajanta and Ellora Caves are two {" "}
             <Link
               href="https://indiaheritagetravel.com/blog/unesco-world-heritage-sites-in-india"
-              className="hover:underline font-normal text-[#7C5C38]"
+              className="hover:underline font-normal text-[#7C5C38] underline"
             >
               India&apos;s UNESCO World Heritage Sites
             </Link>{" "}
@@ -42,7 +42,7 @@ export default function IntroSection() {
               href="https://whc.unesco.org/en/list/242/"
               target="_blank"
               rel="noopener noreferrer"
-              className="hover:underline font-normal text-[#7C5C38]"
+              className="hover:underline font-normal text-[#7C5C38] underline"
             >
               UNESCO&apos;s Ajanta Caves listing
             </Link>
@@ -53,7 +53,7 @@ export default function IntroSection() {
               href="https://whc.unesco.org/en/list/243/"
               target="_blank"
               rel="noopener noreferrer"
-              className="hover:underline font-normal text-[#7C5C38]"
+              className="hover:underline font-normal text-[#7C5C38] underline"
             >
               UNESCO&apos;s Ellora Caves listing
             </Link>
@@ -104,7 +104,7 @@ export default function IntroSection() {
               href="https://www.lokmattimes.com/aurangabad/domestic-tourist-giving-miss-to-unesco-heritage-marvel-ajanta-caves"
               target="_blank"
               rel="noopener noreferrer"
-              className="hover:underline font-normal text-[#7C5C38]"
+              className="hover:underline font-normal text-[#7C5C38] underline"
             >
               Lokmat Times
             </Link>
@@ -125,7 +125,7 @@ export default function IntroSection() {
               <li key={item.href}>
                 <a
                   href={item.href}
-                  className="hover:underline text-[#7C5C38] font-light"
+                  className="text-[12px] font-light sm:text-[14px] text-[#9A7A58] hover:text-[#7C5C38] hover:underline transition-colors duration-150 leading-snug"
                 >
                   {item.label}
                 </a>

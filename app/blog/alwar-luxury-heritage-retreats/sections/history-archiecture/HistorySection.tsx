@@ -32,7 +32,7 @@ export default function HistorySection() {
           <p className="text-gray-700 leading-relaxed text-[12px] sm:text-[13px] md:text-[14.5px] font-light text-justify mb-2 md:mb-3">
             The modern princely state of Alwar was founded in 1775 when Pratap Singh Naruka captured
             Bala Quila on 23 November 1775 and established his capital. Under his successor Bakhtawar
-            Singh—who commissioned the City Palace in 1791—Alwar entered into a treaty of alliance
+            Singh - who commissioned the City Palace in 1791 - Alwar entered into a treaty of alliance
             with the East India Company in 1803, making it one of the early Rajput states to join
             that framework.
           </p>
@@ -53,8 +53,9 @@ export default function HistorySection() {
               src="https://res.cloudinary.com/dja5yspwr/image/upload/v1791787090/pexels-shantanu09-7036815_z8anip.jpg"
               alt="Heritage palace and lake landscape reflecting Alwar princely state history in Rajasthan"
               fill
-              sizes="100vw"
-              className="object-cover"
+              sizes="(max-width: 1152px) 100vw, 1152px"
+              quality={80}
+              className="object-cover object-center"
             />
           </div>
           <p className="mt-1 md:mt-2 text-[11px] sm:text-[12px] text-gray-600 font-light leading-relaxed">

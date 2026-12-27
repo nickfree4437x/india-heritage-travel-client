@@ -29,7 +29,7 @@ export default function SariskaSection() {
             </a>
             , the reserve spans 1,203.34 sq km in the Aravalli hills (881.11 sq km core and 322.23 sq
             km buffer). Declared a tiger reserve in 1978 and a national park in 1982, Sariska lost its
-            tigers by early 2005 before pioneering aerial translocations from Ranthambhore in 2008—marking{" "}
+            tigers by early 2005 before pioneering aerial translocations from Ranthambhore in 2008 - marking{" "}
             <a
               href="https://newsonair.gov.in/union-minister-bhupender-yadav-congratulates-on-completion-of-18-years-of-tiger-reintroduction-in-sariska-tiger-reserve/"
               target="_blank"

@@ -36,8 +36,9 @@ export default function FoodSection() {
               src="https://res.cloudinary.com/dja5yspwr/image/upload/v1791788062/pexels-thebioscopeguy-20000876_wmrnqx.jpg"
               alt="Rajput and Mughal architectural details in Alwar forts and heritage palaces, Rajasthan"
               fill
-              sizes="100vw"
-              className="object-cover"
+              sizes="(max-width: 1152px) 100vw, 1152px"
+              quality={80}
+              className="object-cover object-center"
             />
           </div>
           <p className="mt-1 md:mt-2 text-[11px] sm:text-[12px] text-gray-600 font-light leading-relaxed">

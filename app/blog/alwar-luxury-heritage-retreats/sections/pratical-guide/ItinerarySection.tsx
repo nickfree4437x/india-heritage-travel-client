@@ -29,7 +29,7 @@ const ticketData = [
 
 export default function TicketPricesSection() {
   return (
-    <section id="itineraries" className="bg-white py-0 sm:py-0" style={{ scrollMarginTop: "80px" }}>
+    <section id="itineraries" className="bg-white py-0 sm:py-2" style={{ scrollMarginTop: "80px" }}>
       <div className="max-w-6xl mx-auto px-5">
 
         {/* Heading */}

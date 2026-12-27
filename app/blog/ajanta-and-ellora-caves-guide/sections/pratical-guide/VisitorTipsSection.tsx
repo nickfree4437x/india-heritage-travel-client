@@ -55,7 +55,7 @@ export default function VisitorTipsSection() {
               temple etiquette on footwear and dress; see our guide on{" "}
               <Link
                 href="https://indiaheritagetravel.com/blog/cultural-etiquette-for-women-travellers-india"
-                className="hover:underline font-normal text-[#7C5C38]"
+                className="hover:underline font-normal text-[#7C5C38] underline"
               >
                 what to wear in India
               </Link>

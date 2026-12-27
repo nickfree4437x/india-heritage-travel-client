@@ -38,12 +38,13 @@ export default function IntroSection() {
         <div className="mb-2">
           <div className="relative h-[280px] md:h-[420px] lg:h-[600px] overflow-hidden rounded-sm">
             <Image
-              src="https://res.cloudinary.com/dja5yspwr/image/upload/v1791786576/pexels-axp-photography-500641970-19149575_mmx02m.jpg"
-              alt="Royal Aravalli heritage architecture in Alwar, Rajasthan, featuring historic palaces and forts"
-              fill
-              sizes="100vw"
-              className="object-cover"
-            />
+                src="https://res.cloudinary.com/dja5yspwr/image/upload/v1791786576/pexels-axp-photography-500641970-19149575_mmx02m.jpg"
+                alt="Royal Aravalli heritage architecture in Alwar, Rajasthan, featuring historic palaces and forts"
+                fill
+                sizes="(max-width: 1152px) 100vw, 1152px"
+                quality={80}
+                className="object-cover object-center"
+              />
           </div>
           <p className="mt-1 md:mt-2 text-[11px] sm:text-[12px] text-gray-600 font-light leading-relaxed">
             Image via pexels

@@ -38,7 +38,7 @@ export default function ElloraHistorySection() {
             href="https://whc.unesco.org/en/list/243/"
             target="_blank"
             rel="noopener noreferrer"
-            className="hover:underline font-normal text-[#7C5C38]"
+            className="hover:underline font-normal text-[#7C5C38] underline"
           >
             UNESCO&apos;s Ellora Caves listing
           </Link>
@@ -49,7 +49,7 @@ export default function ElloraHistorySection() {
             href="https://www.incredibleindia.gov.in/en/maharashtra/chhatrapati-sambhaji-nagar/ellora-caves"
             target="_blank"
             rel="noopener noreferrer"
-            className="hover:underline font-normal text-[#7C5C38]"
+            className="hover:underline font-normal text-[#7C5C38] underline"
           >
             Incredible India&apos;s Ellora page
           </Link>{" "}
@@ -58,7 +58,7 @@ export default function ElloraHistorySection() {
             href="https://www.britannica.com/EBchecked/topic/185156/Ellora-Caves"
             target="_blank"
             rel="noopener noreferrer"
-            className="hover:underline font-normal text-[#7C5C38]"
+            className="hover:underline font-normal text-[#7C5C38] underline"
           >
             Britannica on Ellora
           </Link>

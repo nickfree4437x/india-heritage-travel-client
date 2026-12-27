@@ -4,7 +4,7 @@ import Image from "next/image";
 
 export default function FoodSection() {
   return (
-    <section id="what-to-eat" className="w-full bg-white py-2 md:py-4" style={{ scrollMarginTop: "80px" }}>
+    <section id="what-to-eat" className="w-full bg-white py-2 md:py-5" style={{ scrollMarginTop: "80px" }}>
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Heading */}
         <div className="mb-1">
@@ -28,12 +28,13 @@ export default function FoodSection() {
         <div className="">
           <div className="relative h-[280px] md:h-[420px] lg:h-[600px] overflow-hidden rounded-sm">
             <Image
-              src="https://res.cloudinary.com/dja5yspwr/image/upload/v1791789892/images_3_gq9aba.jpg"
-              alt="Traditional Alwar ka mawa milk sweet and Rajasthani heritage cuisine served in Alwar"
-              fill
-              sizes="100vw"
-              className="object-cover"
-            />
+                src="https://res.cloudinary.com/dja5yspwr/image/upload/v1791789892/images_3_gq9aba.jpg"
+                alt="Traditional Alwar ka mawa milk sweet and Rajasthani heritage cuisine served in Alwar"
+                fill
+                sizes="(max-width: 1152px) 100vw, 1152px"
+                quality={80}
+                className="object-cover object-center"
+              />
           </div>
           <p className="mt-1 md:mt-2 text-[11px] sm:text-[12px] text-gray-600 font-light leading-relaxed">
             Image via encrypted tbn0.gstatic.com

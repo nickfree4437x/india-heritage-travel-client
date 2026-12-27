@@ -95,7 +95,7 @@ export default function HeroSection() {
 
               <span className="text-[13px] md:text-[14px] font-light text-[#7C5C38]">
                 Last reviewed:{" "}
-                <time dateTime="2026-12-03">3 December 2026</time>
+                <time dateTime="2026-12-03">26 December 2026</time>
               </span>
 
               <div className="flex items-center justify-center gap-1.5 text-[13px] font-light text-gray-700">

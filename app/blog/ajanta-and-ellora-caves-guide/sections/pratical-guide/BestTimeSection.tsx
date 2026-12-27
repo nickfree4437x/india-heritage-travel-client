@@ -45,14 +45,14 @@ export default function BestTimeSection() {
           temperatures. For wider regional planning across seasons, compare the{" "}
           <Link
             href="https://indiaheritagetravel.com/blog/best-time-to-visit-india"
-            className="hover:underline font-normal text-[#7C5C38]"
+            className="hover:underline font-normal text-[#7C5C38] underline"
           >
             best time to visit India
           </Link>{" "}
           and{" "}
           <Link
             href="https://indiaheritagetravel.com/blog/india-weather-by-month"
-            className="hover:underline font-normal text-[#7C5C38]"
+            className="hover:underline font-normal text-[#7C5C38] underline"
           >
             India weather by month
           </Link>

@@ -24,7 +24,7 @@ const BLOG_DESCRIPTION =
 // Confirm these dates against the actual article publication
 // and meaningful content update history before publishing.
 const DATE_PUBLISHED = "2026-10-12";
-const DATE_MODIFIED = "2026-12-09";
+const DATE_MODIFIED = "2026-12-27";
 
 // ============================================
 // DESTINATION ENTITY

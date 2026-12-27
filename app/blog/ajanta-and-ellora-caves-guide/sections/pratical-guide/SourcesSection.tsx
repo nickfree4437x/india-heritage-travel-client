@@ -59,7 +59,7 @@ export default function SourcesSection() {
 
           <p className="text-[12px] sm:text-[13px] md:text-[14.5px] text-gray-700 font-light mb-5">
             <strong>Last reviewed:</strong>{" "}
-            <time dateTime="2026-12-03">3 December 2026</time>.  Ticket prices, shuttle services, restrictions on camera use,
+            <time dateTime="2026-12-03">26 December 2026</time>.  Ticket prices, shuttle services, restrictions on camera use,
              and operating hours during national holidays are all subject to change at the discretion of 
              Archaeological Survey of India (ASI)
               Aurangabad Circle.

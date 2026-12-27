@@ -95,7 +95,7 @@ const cityData = [
     name: "Sariska Palace and the Jai Singh Legacy",
     alt: "Sariska Palace heritage retreat facade near Sariska Tiger Reserve, Alwar",
     description:
-      "Built in 1892 under Maharaja Jai Singh near the Sariska forest edge. Amenities and management have changed over time, so confirm current operating status before booking.",
+      "Built in 1892 under Maharaja Jai Singh near Sariska. Amenities and management have changed over time, so confirm current operating status before booking.",
     image: "https://res.cloudinary.com/dja5yspwr/image/upload/v1791787652/images_sjuwmd.jpg",
   },
   {
