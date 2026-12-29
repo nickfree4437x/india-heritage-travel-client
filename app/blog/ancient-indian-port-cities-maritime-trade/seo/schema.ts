@@ -1,91 +1,134 @@
+
 const SITE_URL = "https://indiaheritagetravel.com";
 const BLOG_PATH = "/blog/ancient-indian-port-cities-maritime-trade";
 const BLOG_URL = `${SITE_URL}${BLOG_PATH}`;
 
+const ORGANIZATION_ID = `${SITE_URL}/#organization`;
+const WEBSITE_ID = `${SITE_URL}/#website`;
+
+const PRIMARY_IMAGE_ID = `${BLOG_URL}#primaryimage`;
+const WEBPAGE_ID = `${BLOG_URL}#webpage`;
+const BREADCRUMB_ID = `${BLOG_URL}#breadcrumb`;
+const ARTICLE_ID = `${BLOG_URL}#article`;
+
+// Same title and description as metadata.ts
 const BLOG_TITLE =
-  "Ancient Indian Port Cities and Maritime Trade | India Heritage Travel";
+  "Ancient Indian Port Cities & Maritime Trade: A Heritage Guide";
 
 const BLOG_DESCRIPTION =
-  "Explore ancient Indian port cities and maritime trade, from Lothal and Muziris to Arikamedu, Puhar, Tamralipta, Bharuch and Sopara.";
-
-const FEATURED_IMAGE =
-  "https://res.cloudinary.com/dja5yspwr/image/upload/v1793181024/pexels-ibrahim-poonawala-53441506-11195186_x9zcfm.jpg";
+  "Explore India's ancient port cities, maritime trade routes, historic trading centres and coastal heritage, from Lothal to Muziris and Arikamedu.";
+  
+// ============================================================
+// ARTICLE SCHEMA
+// ============================================================
 
 export const articleSchema = {
   "@context": "https://schema.org",
-  "@type": "Article",
-  "@id": `${BLOG_URL}#article`,
+  "@type": "BlogPosting",
+  "@id": ARTICLE_ID,
+
   headline: BLOG_TITLE,
   description: BLOG_DESCRIPTION,
-  image: [FEATURED_IMAGE],
-  mainEntityOfPage: {
-    "@type": "WebPage",
-    "@id": BLOG_URL,
+
+  image: {
+    "@id": PRIMARY_IMAGE_ID,
   },
+
   url: BLOG_URL,
   inLanguage: "en-IN",
+  articleSection: "Indian Heritage and History",
+
   author: {
     "@type": "Organization",
     name: "India Heritage Travel",
     url: SITE_URL,
   },
+
   publisher: {
-  "@id": "https://indiaheritagetravel.com/#organization",
-},
-  articleSection: "Indian Heritage and History",
-  keywords: [
-    "ancient Indian port cities",
-    "maritime trade in ancient India",
-    "Indian Ocean trade routes",
-    "Lothal",
-    "Muziris",
-    "Arikamedu",
-    "Puhar",
-    "Tamralipta",
-    "Bharuch",
-    "Sopara",
+    "@id": ORGANIZATION_ID,
+  },
+
+  mainEntityOfPage: {
+    "@id": WEBPAGE_ID,
+  },
+
+  about: [
+    {
+      "@type": "Place",
+      name: "Lothal",
+      sameAs: "https://whc.unesco.org/en/tentativelists/5918/",
+    },
+    {
+      "@type": "Place",
+      name: "Muziris",
+      sameAs: "https://www.keralatourism.org/muziris",
+    },
+    {
+      "@type": "Place",
+      name: "Pattanam",
+      sameAs:
+        "https://www.keralatourism.org/muziris/historical-sites/pattanam",
+    },
+    {
+      "@type": "Place",
+      name: "Arikamedu",
+      sameAs:
+        "https://www.incredibleindia.gov.in/en/puducherry/puducherry/arikamedu",
+    },
+    {
+      "@type": "Place",
+      name: "Mahabalipuram",
+      sameAs: "https://whc.unesco.org/en/list/249/",
+    },
+    {
+      "@type": "Thing",
+      name: "Ancient Indian Maritime Trade",
+    },
+    {
+      "@type": "Thing",
+      name: "Indian Ocean Trade Routes",
+    },
   ],
+
 };
+
+// ============================================================
+// WEBPAGE SCHEMA
+// ============================================================
 
 export const webPageSchema = {
   "@context": "https://schema.org",
   "@type": "WebPage",
-  "@id": `${BLOG_URL}#webpage`,
+  "@id": WEBPAGE_ID,
+
   url: BLOG_URL,
   name: BLOG_TITLE,
   description: BLOG_DESCRIPTION,
   inLanguage: "en-IN",
+
   isPartOf: {
     "@type": "WebSite",
-    "@id": `${SITE_URL}/#website`,
+    "@id": WEBSITE_ID,
     name: "India Heritage Travel",
     url: SITE_URL,
+    publisher: {
+      "@id": ORGANIZATION_ID,
+    },
   },
+
+  publisher: {
+    "@id": ORGANIZATION_ID,
+  },
+
   primaryImageOfPage: {
-    "@type": "ImageObject",
-    url: FEATURED_IMAGE,
+    "@id": PRIMARY_IMAGE_ID,
   },
+
   breadcrumb: {
-    "@type": "BreadcrumbList",
-    itemListElement: [
-      {
-        "@type": "ListItem",
-        position: 1,
-        name: "Home",
-        item: SITE_URL,
-      },
-      {
-        "@type": "ListItem",
-        position: 2,
-        name: "Blog",
-        item: `${SITE_URL}/blog`,
-      },
-      {
-        "@type": "ListItem",
-        position: 3,
-        name: "Ancient Indian Port Cities and Maritime Trade",
-        item: BLOG_URL,
-      },
-    ],
+    "@id": BREADCRUMB_ID,
+  },
+
+  mainEntity: {
+    "@id": ARTICLE_ID,
   },
 };

@@ -1,8 +1,9 @@
+
 import { BLOG_AUTHORS } from "@/src/common/seo/authors";
 import { faqs } from "../sections/faq-section/faqData";
 
 export const CANONICAL_URL =
-  "https://indiaheritagetravel.com/blog/ajanta-and-ellora-caves-guide";
+  "https://indiaheritagetravel.com/blog/ancient-indian-port-cities-maritime-trade";
 
 const ORGANIZATION_ID = "https://indiaheritagetravel.com/#organization";
 const PRIMARY_IMAGE_ID = `${CANONICAL_URL}#primaryimage`;
@@ -11,10 +12,11 @@ const BREADCRUMB_ID = `${CANONICAL_URL}#breadcrumb`;
 const ARTICLE_ID = `${CANONICAL_URL}#article`;
 const FAQ_ID = `${CANONICAL_URL}#faq`;
 
-const PAGE_TITLE = "Ajanta & Ellora Caves Guide: Tickets & Timings";
+const PAGE_TITLE =
+  "Ancient Indian Port Cities & Maritime Trade: A Heritage Guide";
 
 const PAGE_DESCRIPTION =
-  "Plan your Ajanta and Ellora Caves visit with ticket information, timings, historic cave highlights, travel tips and a practical 2-day itinerary.";
+  "Explore India's ancient port cities, maritime trade routes, historic trading centres and coastal heritage, from Lothal to Muziris and Arikamedu.";
 
 export const pageSchemaGraph = {
   "@context": "https://schema.org",
@@ -29,11 +31,11 @@ export const pageSchemaGraph = {
     {
       "@type": "ImageObject",
       "@id": PRIMARY_IMAGE_ID,
-      url: "https://res.cloudinary.com/dja5yspwr/image/upload/v1783592350/pexels-roman-saienko-1867764487-36098238_kouz4s.jpg",
+      url: "https://res.cloudinary.com/dja5yspwr/image/upload/v1793181024/pexels-ibrahim-poonawala-53441506-11195186_x9zcfm.jpg",
       width: 1200,
       height: 630,
       caption:
-        "Ancient Buddhist murals in Ajanta Caves, UNESCO World Heritage Site, Maharashtra, India",
+        "Ancient Indian port cities and maritime trade routes connecting historic coastal trading centres",
     },
     {
       "@type": "BreadcrumbList",
@@ -54,7 +56,7 @@ export const pageSchemaGraph = {
         {
           "@type": "ListItem",
           position: 3,
-          name: "Ajanta & Ellora Caves Guide",
+          name: "Ancient Indian Port Cities and Maritime Trade",
           item: CANONICAL_URL,
         },
       ],
@@ -78,8 +80,6 @@ export const pageSchemaGraph = {
       mainEntity: {
         "@id": ARTICLE_ID,
       },
-      datePublished: "2026-07-09",
-      dateModified: "2026-12-03",
     },
     {
       "@type": "BlogPosting",
@@ -89,8 +89,6 @@ export const pageSchemaGraph = {
       image: {
         "@id": PRIMARY_IMAGE_ID,
       },
-      datePublished: "2026-07-09",
-      dateModified: "2026-12-03",
       inLanguage: "en-IN",
       author: BLOG_AUTHORS.isha,
       publisher: {
@@ -102,13 +100,44 @@ export const pageSchemaGraph = {
       about: [
         {
           "@type": "Place",
-          name: "Ajanta Caves",
-          sameAs: "https://whc.unesco.org/en/list/242/",
+          name: "Lothal",
+          sameAs: "https://whc.unesco.org/en/tentativelists/5918/",
         },
         {
           "@type": "Place",
-          name: "Ellora Caves",
-          sameAs: "https://whc.unesco.org/en/list/243/",
+          name: "Muziris",
+        },
+        {
+          "@type": "Place",
+          name: "Pattanam",
+        },
+        {
+          "@type": "Place",
+          name: "Arikamedu",
+        },
+        {
+          "@type": "Place",
+          name: "Kaveripattinam",
+        },
+        {
+          "@type": "Place",
+          name: "Tamralipta",
+        },
+        {
+          "@type": "Place",
+          name: "Bharuch",
+        },
+        {
+          "@type": "Place",
+          name: "Sopara",
+        },
+        {
+          "@type": "Thing",
+          name: "Ancient Indian Maritime Trade",
+        },
+        {
+          "@type": "Thing",
+          name: "Indian Ocean Trade Routes",
         },
       ],
     },

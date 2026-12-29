@@ -34,11 +34,14 @@ import PracticalGuideSection from "./sections/pratical-guide/PracticalGuideSecti
 import WhyChooseSection from "./sections/pratical-guide/WhyTravelSection";
 import FAQSection from "./sections/faq-section/FaqSection";
 
+
 // ============================================
 // COMMON COMPONENTS
 // ============================================
 import MoreBlogs from "./sections/faq-section/MoreBlogs";
 import Footer from "@/src/sections/footer/Footer";
+import SourcesSection from "./sections/pratical-guide/SourcesSection";
+import GuideOverviewSection from "./sections/hero-intro/GuideOverviewSection";
 
 // ============================================
 // SEO METADATA
@@ -96,6 +99,7 @@ export default function AncientIndianPortCitiesPage() {
 
       {/* Hero */}
       <HeroSection />
+      <GuideOverviewSection/>
 
       {/* Main Blog Content */}
       <main>
@@ -108,6 +112,7 @@ export default function AncientIndianPortCitiesPage() {
         <PracticalGuideSection />
         <WhyChooseSection />
         <FAQSection />
+        <SourcesSection/>
       </main>
 
       {/* More Blogs */}
