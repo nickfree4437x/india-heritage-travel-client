@@ -11,13 +11,55 @@ const WEBPAGE_ID = `${BLOG_URL}#webpage`;
 const BREADCRUMB_ID = `${BLOG_URL}#breadcrumb`;
 const ARTICLE_ID = `${BLOG_URL}#article`;
 
-// Same title and description as metadata.ts
 const BLOG_TITLE =
   "Ancient Indian Port Cities & Maritime Trade: A Heritage Guide";
 
 const BLOG_DESCRIPTION =
   "Explore India's ancient port cities, maritime trade routes, historic trading centres and coastal heritage, from Lothal to Muziris and Arikamedu.";
-  
+
+const FEATURED_IMAGE =
+  "https://res.cloudinary.com/dja5yspwr/image/upload/v1793181024/pexels-ibrahim-poonawala-53441506-11195186_x9zcfm.jpg";
+
+// ============================================================
+// ORGANIZATION SCHEMA
+// ============================================================
+
+const organizationSchema = {
+  "@type": "Organization",
+  "@id": ORGANIZATION_ID,
+  name: "India Heritage Travel",
+  url: SITE_URL,
+};
+
+// ============================================================
+// BREADCRUMB SCHEMA
+// ============================================================
+
+export const breadcrumbSchema = {
+  "@type": "BreadcrumbList",
+  "@id": BREADCRUMB_ID,
+  itemListElement: [
+    {
+      "@type": "ListItem",
+      position: 1,
+      name: "Home",
+      item: SITE_URL,
+    },
+    {
+      "@type": "ListItem",
+      position: 2,
+      name: "Blog",
+      item: `${SITE_URL}/blog`,
+    },
+    {
+      "@type": "ListItem",
+      position: 3,
+      name: "Ancient Indian Port Cities and Maritime Trade",
+      item: BLOG_URL,
+    },
+  ],
+};
+
 // ============================================================
 // ARTICLE SCHEMA
 // ============================================================
@@ -89,7 +131,6 @@ export const articleSchema = {
       name: "Indian Ocean Trade Routes",
     },
   ],
-
 };
 
 // ============================================================
@@ -107,13 +148,7 @@ export const webPageSchema = {
   inLanguage: "en-IN",
 
   isPartOf: {
-    "@type": "WebSite",
     "@id": WEBSITE_ID,
-    name: "India Heritage Travel",
-    url: SITE_URL,
-    publisher: {
-      "@id": ORGANIZATION_ID,
-    },
   },
 
   publisher: {
@@ -131,4 +166,33 @@ export const webPageSchema = {
   mainEntity: {
     "@id": ARTICLE_ID,
   },
+};
+
+// ============================================================
+// COMPLETE STRUCTURED DATA GRAPH
+// ============================================================
+
+export const pageSchemaGraph = {
+  "@context": "https://schema.org",
+  "@graph": [
+    organizationSchema,
+    {
+      "@type": "ImageObject",
+      "@id": PRIMARY_IMAGE_ID,
+      url: FEATURED_IMAGE,
+      width: 1200,
+      height: 630,
+      caption:
+        "Ancient Indian port cities and maritime trade routes connecting historic coastal trading centres",
+    },
+    breadcrumbSchema,
+    {
+      ...webPageSchema,
+      "@context": undefined,
+    },
+    {
+      ...articleSchema,
+      "@context": undefined,
+    },
+  ],
 };

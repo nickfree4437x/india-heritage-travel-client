@@ -1,10 +1,10 @@
+
 import type { Metadata } from "next";
 import Script from "next/script";
 
 // ============================================
 // SEO COMPONENTS
 // ============================================
-import BreadcrumbSchema from "@/src/common/seo/BreadcrumbSchema";
 import FAQSchema from "./sections/faq-section/FaqSchema";
 
 // ============================================
@@ -13,12 +13,9 @@ import FAQSchema from "./sections/faq-section/FaqSchema";
 import { metadata } from "./seo/metadata";
 
 // ============================================
-// SEO SCHEMAS
+// SEO SCHEMA
 // ============================================
-import {
-  articleSchema,
-  webPageSchema,
-} from "./seo/schema";
+import { pageSchemaGraph } from "./seo/schema";
 
 // ============================================
 // PAGE SECTIONS
@@ -34,7 +31,6 @@ import PracticalGuideSection from "./sections/pratical-guide/PracticalGuideSecti
 import WhyChooseSection from "./sections/pratical-guide/WhyTravelSection";
 import FAQSection from "./sections/faq-section/FaqSection";
 
-
 // ============================================
 // COMMON COMPONENTS
 // ============================================
@@ -49,57 +45,26 @@ import GuideOverviewSection from "./sections/hero-intro/GuideOverviewSection";
 export { metadata };
 
 // ============================================
-// CONSTANTS
-// ============================================
-const SITE_URL = "https://indiaheritagetravel.com";
-const BLOG_PATH = "/blog/ancient-indian-port-cities-maritime-trade";
-
-const breadcrumbItems = [
-  {
-    name: "Home",
-    url: SITE_URL,
-  },
-  {
-    name: "Blog",
-    url: `${SITE_URL}/blog`,
-  },
-  {
-    name: "Ancient Indian Port Cities and Maritime Trade",
-    url: `${SITE_URL}${BLOG_PATH}`,
-  },
-];
-
-// ============================================
 // PAGE COMPONENT
 // ============================================
 export default function AncientIndianPortCitiesPage() {
   return (
     <>
-      {/* SEO Schemas */}
-      <BreadcrumbSchema items={breadcrumbItems} />
-
+      {/* Complete SEO Schema Graph */}
       <Script
-        id="ancient-ports-article-schema"
+        id="ancient-ports-schema"
         type="application/ld+json"
         dangerouslySetInnerHTML={{
-          __html: JSON.stringify(articleSchema),
+          __html: JSON.stringify(pageSchemaGraph),
         }}
       />
 
-      <Script
-        id="ancient-ports-webpage-schema"
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify(webPageSchema),
-        }}
-      />
-
-
+      {/* FAQ Schema */}
       <FAQSchema />
 
       {/* Hero */}
       <HeroSection />
-      <GuideOverviewSection/>
+      <GuideOverviewSection />
 
       {/* Main Blog Content */}
       <main>
@@ -112,7 +77,7 @@ export default function AncientIndianPortCitiesPage() {
         <PracticalGuideSection />
         <WhyChooseSection />
         <FAQSection />
-        <SourcesSection/>
+        <SourcesSection />
       </main>
 
       {/* More Blogs */}
