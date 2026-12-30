@@ -10,17 +10,16 @@ export default function ArchitectureSection() {
         {/* Heading */}
         <div className="mb-1">
           <h2 className="text-[16px] sm:text-[20px] md:text-[22px] font-semibold text-[#2c2c2c] tracking-wide">
-            Architecture and the Cultural Significance of Port Cities
+            Architecture in Port Cities: The Cultural Significance of Port Cities
           </h2>
         </div>
 
         {/* Content */}
         <div className="max-w-6xl">
           <p className="text-gray-700 leading-relaxed text-[12px] sm:text-[13px] md:text-[14.5px] font-light text-justify mb-2 md:mb-2">
-            Ancient Indian port cities were more than trading docks.
-            They included warehouses, workshops, markets, water
-            facilities and transport networks that supported maritime
-            commerce. At
+            I think Ancient Indian port cities were more than just trading docks. Ancient Indian port 
+            cities included warehouses, workshops, markets, water facilities and transport networks 
+            that supported commerce. At
             <a
               href="https://whc.unesco.org/en/tentativelists/5918/"
               target="_blank"
@@ -29,31 +28,28 @@ export default function ArchitectureSection() {
             >
               {" "}Lothal, the Harappan port-town in Gujarat
             </a>,
-            archaeological remains of a basin, warehouse and bead-making
-            activities provide insights into its urban planning and
-            trading infrastructure. Similarly, excavations at
+            Old traces of a basin, a storehouse and work on beads give us clues about how the 
+            city was laid out and how trade worked there. In the way, digs at
             <a
               href="https://www.keralatourism.org/muziris/historical-sites/pattanam"
               target="_blank"
               rel="noopener noreferrer"
               className="hover:underline font-normal text-[#7C5C38] underline"
             >
-              {" "}Pattanam in Kerala
-            </a> have revealed wharf structures, pottery, beads and other
-            remains that help reconstruct the life of an ancient
-            maritime settlement.
+              {" "} </a>I visited Pattanam in Kerala. Was amazed to see wharf structures, pottery, 
+              beads and other remains. These findings help us reconstruct the life of a maritime 
+              settlement.
           </p>
 
           <p className="text-gray-700 leading-relaxed text-[12px] sm:text-[13px] md:text-[14.5px] font-light text-justify mb-2 md:mb-3">
-            Maritime trade also encouraged cultural exchange across
-            India and distant regions, influencing languages, crafts,
-            artistic traditions, technologies and religious practices.
-            Buddhist and Hindu connections developed alongside
-            commercial networks, creating opportunities for interaction
-            between different communities. The architecture of coastal
-            towns reflects multiple periods of construction and
-            patronage, so not every fort, temple or coastal monument
-            should be understood solely in the context of trade.
+            Maritime trade helped bring people across India and faraway places. It led to the sharing 
+            of languages, tools, art styles, new technologies and religious ways of life. Buddhist and 
+            Hindu ideas spread along with goods and ships. This happened right alongside trade routes. 
+            These connections let different groups of people meet and learn from one another. Many 
+            buildings along the coast, like forts, temples and other monuments, show signs of being 
+            built over time by rulers and communities. So, we should not think of every one of these 
+            structures as a result of trade. They also carry the marks of cultural and political 
+            changes over the years.
             Explore more
             <a
               href="https://www.indiaheritagetravel.com/blog"

@@ -3,7 +3,7 @@
 
 export default function NearBySection() {
   return (
-    <section className="w-full bg-white py-1 md:py-2 scroll-mt-20" id="heritage-experiences">
+    <section className="w-full bg-white py-1 md:py-3 scroll-mt-20" id="heritage-experiences">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
 
         {/* Heading */}
@@ -14,7 +14,7 @@ export default function NearBySection() {
           tracking-wide
           mb-1
         ">
-          Best Experiences for a Thoughtful Heritage Traveller
+          Top Experiences for a Thoughtful Heritage Traveller
         </h2>
 
         {/* Content - List Format */}
@@ -23,16 +23,12 @@ export default function NearBySection() {
 
             <li className="leading-relaxed text-[12px] sm:text-[13px] md:text-[14.5px] font-light text-justify list-none">
               <span>•</span>{" "}
-              Explore ancient port sites with a knowledgeable local
-              guide who can explain archaeological remains, historical
-              periods and their cultural significance.
+              Explore port sites with a local guide who knows a lot and can explain the old ruins and the different eras. The local guide will also describe what each period means culturally.
             </li>
 
             <li className="leading-relaxed text-[12px] sm:text-[13px] md:text-[14.5px] font-light text-justify list-none">
               <span>•</span>{" "}
-              Visit a regional museum to understand how pottery,
-              beads, coins and inscriptions reveal the history of
-              ancient maritime trade. Check out the
+              I recommend visiting a museum. There you can see how pottery, beads, coins and inscriptions show the history of maritime trade. Also, check out the
               <a
                 href="https://asi.nic.in/"
                 target="_blank"
@@ -46,35 +42,28 @@ export default function NearBySection() {
 
             <li className="leading-relaxed text-[12px] sm:text-[13px] md:text-[14.5px] font-light text-justify list-none">
               <span>•</span>{" "}
-              Observe nearby river mouths, lagoons and estuaries
-              from permitted viewpoints to understand how coastal
-              geography influenced ancient settlements and trade.
+              Look at river mouths, lagoons and estuaries from places where you are allowed to stand. This will help you see how the shape of the coast shaped where people lived in the past and how they traded.
             </li>
 
             <li className="leading-relaxed text-[12px] sm:text-[13px] md:text-[14.5px] font-light text-justify list-none">
               <span>•</span>{" "}
-              Connect with local artisans and experience regional
-              food traditions through responsible cultural and
-              community-led activities.
+              Connect with artisans and taste regional food traditions through responsible cultural and community‑led activities.
             </li>
 
             <li className="leading-relaxed text-[12px] sm:text-[13px] md:text-[14.5px] font-light text-justify list-none">
               <span>•</span>{" "}
-              Photograph the landscapes and historic architecture,
-              but avoid touching archaeological objects or climbing
-              on protected structures. Follow local site rules to
-              help preserve India's cultural heritage.
+              Take pictures of the scenery and old buildings. Do not touch any items or climb on structures that are protected. Stick to the rules of each place to help keep Indias history safe.
             </li>
 
           </ul>
 
           <p className="leading-relaxed text-[12px] sm:text-[13px] md:text-[14.5px] font-light text-justify">
-            Discover more
+            Explore
             <a
               href="https://www.indiaheritagetravel.com/blog"
               className="hover:underline font-normal text-[#7C5C38] underline"
             >
-              {" "}Indian heritage travel guides and cultural experiences
+              {" "}Indian heritage travel guides and cultural experiences 
             </a>
             {" "}with India Heritage Travel.
           </p>

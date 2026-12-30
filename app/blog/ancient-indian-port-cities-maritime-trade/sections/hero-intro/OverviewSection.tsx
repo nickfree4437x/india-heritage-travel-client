@@ -10,21 +10,21 @@ export default function OverviewSection() {
         {/* Main Heading */}
         <div className="mb-1">
           <h2 className="text-[16px] sm:text-[20px] md:text-[22px] font-semibold text-[#2c2c2c] tracking-wide">
-            How Maritime Trade Connected Ancient India
+            How Sea Trade Tied Ancient India Together
           </h2>
         </div>
 
         {/* Content */}
         <div className="max-w-6xl">
           <p className="text-gray-700 leading-relaxed text-[12px] sm:text-[13px] md:text-[14.5px] font-light text-justify mb-2 md:mb-3">
-            Maritime trade in ancient India developed over several
-            centuries rather than during a single golden age. The
-            Harappan Civilization maintained trade connections with
-            neighbouring regions during the third and second millennia
-            BCE, with archaeological evidence pointing to overseas
-            contacts. In later centuries, ports along India's western
-            and southern coasts became important centres of Indian
-            Ocean trade, connecting merchants and markets across
+            Maritime trade in India grew over many centuries
+            instead of blooming during one brief golden age.
+            The Harappan Civilization kept trade ties with regions
+            during the third and second millennia BCE and archaeological
+            finds show that they reached overseas.
+            Later, ports on Indias southern coasts became key
+            hubs of Indian Ocean trade, linking merchants and markets
+            in faraway lands.
             distant regions. Explore the
             <a
               href="https://drs.nio.res.in/drs/bitstream/handle/2264/7782/Curr_Sci_113_1618a.pdf"
@@ -44,41 +44,38 @@ export default function OverviewSection() {
           </div>
 
           <p className="text-gray-700 leading-relaxed text-[12px] sm:text-[13px] md:text-[14.5px] font-light text-justify mb-2 md:mb-3">
-            Seasonal monsoon winds played an important role in ancient
-            Indian maritime trade, helping sailors plan their sea
-            journeys around changing wind patterns. Coastal routes and
-            river networks also connected major ports with smaller
-            trading settlements and inland markets. Ships often stopped
-            at several ports along the way, allowing merchants to
-            exchange goods and build wider commercial networks. Read
-            more about the
+            Seasonal monsoon winds have guided Indian maritime trade for centuries. They show 
+            sailors when to sail and when to wait, turning wind patterns into a timetable. 
+            Coastal routes and river networks link the ports to tiny trading settlements and 
+            to markets far inland. Ships make stops at ports on their journeys, giving merchants 
+            a chance to swap goods and grow their commercial reach. The story of these maritime 
+            networks across the Indian Ocean is fascinating. Read more about the
             <a
               href="https://www.ignca.gov.in/PDF_data/Mausam_Concept.pdf"
               target="_blank"
               rel="noopener noreferrer"
               className="hover:underline font-normal text-[#7C5C38] underline"
             >
-              {" "}historical maritime networks of the Indian Ocean
+              {" "}maritime networks of the Indian Ocean
             </a>.
           </p>
 
           {/* Subheading */}
           <div className="mb-1">
             <h3 className="text-[14px] sm:text-[16px] md:text-[18px] font-semibold text-[#2c2c2c] tracking-wide">
-              What Travelled Across the Sea?
+              What travelled across the sea?
             </h3>
           </div>
 
           <p className="text-gray-700 leading-relaxed text-[12px] sm:text-[13px] md:text-[14.5px] font-light text-justify mb-2 md:mb-3">
-            Ancient Indian maritime trade involved a wide range of
-            goods. Malabar pepper, cotton textiles, beads, precious
-            stones, ivory and aromatic products were among the
-            important exports. Imported goods included wine jars,
-            glassware, metals, pottery and coins, depending on the
-            period and trading region. These exchanges were not
-            driven by foreign demand alone; Indian merchants and
-            sailors actively shaped commercial networks across the
-            Arabian Sea and Bay of Bengal. Explore
+            In times, Indian maritime trade moved many goods across the waters. Spices like Malabar 
+            pepper, soft cotton textiles, colorful beads, precious stones, ivory and aromatic items 
+            were some of the exports. On the hand, goods coming into India included wine jars, glass 
+            items, metals, pottery and coins. These imports changed over time. Depended on the region 
+            involved. The trade was not about foreign buyers. Indian merchants and sailors played a 
+            role in building and maintaining trade networks across the Arabian Sea and the Bay of 
+            Bengal. They were not just passing through. They were shaping the flow of goods and ideas. 
+            Explore
             <a
               href="https://egyankosh.ac.in/bitstream/123456789/67195/1/Block-2.pdf"
               target="_blank"

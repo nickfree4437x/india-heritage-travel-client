@@ -14,27 +14,25 @@ export default function IntroSection() {
             mb-1
           "
         >
-          Why Choose India Heritage Travel
+          Why Pick India Heritage Travel
         </h2>
 
         <div className="space-y-4 text-gray-700">
           <p className="leading-relaxed text-[12px] sm:text-[13px] md:text-[14.5px] font-light text-justify">
-            India Heritage Travel creates personalised heritage tours in India
-            that go beyond standard holiday packages. We design tailor-made
-            itineraries with private chauffeur-driven travel, realistic journey
-            times, carefully selected stays and knowledgeable local experts.
-            From Harappan heritage and ancient spice routes to Indo-Roman trade,
-            coastal temples and regional food traditions, each journey is shaped
-            around your interests. Our planning and concierge support help
-            couples, families and culture-focused travellers explore India's
-            history with comfort and confidence.{" "}
+            India Heritage Travel makes custom history trips in India. These are not your holiday 
+            packages. We build trips for you. You get a car with a driver, real travel times, 
+            hand-picked places to stay and local experts who know their stuff. Maybe you are into 
+            Harappan history or old spice roads. Maybe Roman trade, temples by the sea or local food 
+            ways. Each trip is built around what you like. Our planning and support team helps couples, 
+            families and travellers who care about culture see Indias past with ease and confidence.
+            {" "}
             <a
               href="https://indiaheritagetravel.com/blog/indian-traveller-guide"
               className="hover:underline font-normal text-[#7C5C38] underline"
             >
-              Explore our India heritage travel guides
+              Check out our India heritage travel guides
             </a>{" "}
-            for more inspiration.
+            for ideas.
           </p>
         </div>
       </div>

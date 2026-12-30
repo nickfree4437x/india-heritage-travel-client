@@ -57,13 +57,13 @@ export default function GuideOverviewSection() {
         {/* At a Glance */}
         <div className="rounded-lg border border-[#dedbd5] bg-[#faf8f5] p-5 sm:p-6">
           <h2 className="text-[16px] sm:text-[19px] font-semibold text-[#2c2c2c] mb-5">
-            Ancient Indian Port Cities at a Glance
+            Old Indian Port Towns You Should Know
           </h2>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
             <div>
               <h3 className="text-[13px] sm:text-[14px] font-semibold text-[#2c2c2c] mb-1">
-                Important Port Sites
+                Key Port Spots
               </h3>
               <p className="text-[12px] sm:text-[13px] text-gray-600 leading-relaxed font-light">
                 Lothal, Muziris, Arikamedu, Kaveripattinam and Tamralipta.
@@ -72,7 +72,7 @@ export default function GuideOverviewSection() {
 
             <div>
               <h3 className="text-[13px] sm:text-[14px] font-semibold text-[#2c2c2c] mb-1">
-                Coastal Regions
+                Where They Sat on the Coast
               </h3>
               <p className="text-[12px] sm:text-[13px] text-gray-600 leading-relaxed font-light">
                 Gujarat, Kerala, Tamil Nadu and Bengal.
@@ -81,19 +81,19 @@ export default function GuideOverviewSection() {
 
             <div>
               <h3 className="text-[13px] sm:text-[14px] font-semibold text-[#2c2c2c] mb-1">
-                Historic Trade Goods
+                What Traders Carried Long Ago
               </h3>
               <p className="text-[12px] sm:text-[13px] text-gray-600 leading-relaxed font-light">
-                Pepper, spices, cotton textiles, beads, gemstones and aromatics.
+                Pepper, spices, cotton cloth, beads, gemstones and fragrant items.
               </p>
             </div>
 
             <div>
               <h3 className="text-[13px] sm:text-[14px] font-semibold text-[#2c2c2c] mb-1">
-                Historical Connections
+                Old Links Across the Sea
               </h3>
               <p className="text-[12px] sm:text-[13px] text-gray-600 leading-relaxed font-light">
-                Maritime links with Arabia, East Africa, the Mediterranean and Southeast Asia.
+                Routes to Arabia, East Africa, the Mediterranean and Southeast Asia.
               </p>
             </div>
           </div>
@@ -101,11 +101,10 @@ export default function GuideOverviewSection() {
           <div className="border-t border-[#dedbd5] mt-5 pt-4">
             <p className="text-[12px] sm:text-[13px] text-gray-600 leading-relaxed font-light">
               <strong className="font-medium text-[#2c2c2c]">
-                Travel context:
+                A note for your trip:
               </strong>{" "}
-              These heritage sites are spread across different coastal regions
-              of India. Plan separate regional visits rather than treating
-              them as one connected short-distance route.
+              These old spots lie in corners of Indias coast. I would suggest you plan a trip to each 
+              region instead of trying to cover them all in one short journey.
             </p>
           </div>
         </div>

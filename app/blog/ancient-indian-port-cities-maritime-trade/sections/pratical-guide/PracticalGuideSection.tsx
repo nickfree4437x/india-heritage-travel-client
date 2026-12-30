@@ -38,7 +38,7 @@ export default function IntroSection() {
 
         {/* How to Reach */}
         <h3 className="text-[14px] md:text-[16px] font-semibold text-[#2c2c2c] tracking-wide">
-          How to Reach
+          How to Get There
         </h3>
 
         <div className="text-gray-700">
@@ -47,64 +47,56 @@ export default function IntroSection() {
             <li className="leading-relaxed text-[12px] sm:text-[13px] md:text-[14.5px] font-light text-justify list-none">
               <span>•</span>{" "}
               <strong className="font-medium">Lothal:</strong>{" "}
-              Reach Ahmedabad by air, train or road, then arrange
-              a road transfer to the archaeological site.
-              Explore
+              You can fly, take a train or drive to Ahmedabad first. Then you will need to hire a car or arrange some kind of road ride to the site. Look up
               <a
                 href="https://www.gujarattourism.com/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="hover:underline font-normal text-[#7C5C38] underline"
               >
-                {" "}Gujarat tourism information
+                {" "}Gujarat tourism for details.
               </a>.
             </li>
 
             <li className="leading-relaxed text-[12px] sm:text-[13px] md:text-[14.5px] font-light text-justify list-none">
               <span>•</span>{" "}
               <strong className="font-medium">Pattanam (Muziris):</strong>{" "}
-              Travel via Kochi and arrange local road transport
-              to Pattanam and nearby heritage sites.
-              Refer to
+              Go through Kochi. From there, set up a road ride to Pattanam and the heritage 
+              spots around it. The 
               <a
                 href="https://www.keralatourism.org/muziris"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="hover:underline font-normal text-[#7C5C38] underline"
               >
-                {" "}Kerala's Muziris Heritage Project
+                {" "}Muziris Heritage Project in Kerala has info.
               </a>.
             </li>
 
             <li className="leading-relaxed text-[12px] sm:text-[13px] md:text-[14.5px] font-light text-justify list-none">
               <span>•</span>{" "}
               <strong className="font-medium">Arikamedu:</strong>{" "}
-              Reach Puducherry and arrange a local taxi or
-              transport to the archaeological site.
-              Check
+              Get to Puducherry, then grab a taxi or some transport to the ruins. Check 
               <a
                 href="https://tourism.py.gov.in/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="hover:underline font-normal text-[#7C5C38] underline"
               >
-                {" "}Puducherry tourism information
+                {" "}Puducherry tourism for what you need.
               </a>.
             </li>
 
             <li className="leading-relaxed text-[12px] sm:text-[13px] md:text-[14.5px] font-light text-justify list-none">
               <span>•</span>{" "}
               <strong className="font-medium">Tamluk:</strong>{" "}
-              Travel via the nearby railway and road network,
-              arranging local transport in advance.
+              Use the railway and roads near the town. It is smart to sort out your ride ahead of time.
             </li>
 
             <li className="leading-relaxed text-[12px] sm:text-[13px] md:text-[14.5px] font-light text-justify list-none">
               <span>•</span>{" "}
               <strong className="font-medium">Bharuch and Sopara:</strong>{" "}
-              Plan road and rail connections through nearby
-              regional cities, followed by local transport
-              to the historical locations.
+              Bharuch and Sopara: Plan your road and rail trip through the cities close by. After that, find local transport to reach these places.
             </li>
 
           </ul>
@@ -117,12 +109,10 @@ export default function IntroSection() {
 
         <div className="text-gray-700">
           <p className="leading-relaxed text-[12px] sm:text-[13px] md:text-[14.5px] font-light text-justify mb-2 md:mb-3">
-            Not all ancient archaeological sites operate like
-            conventional tourist attractions with ticket counters
-            and fixed visiting hours. Entry fees, access rules
-            and visitor facilities vary, and some locations may
-            have restricted access. Before visiting, check with
-            the
+            Not every old archaeological site works like a tourist spot with a ticket booth and 
+            set opening hours. The cost to enter, the rules about where you can go and the services 
+            that visitors get can be different. Some places may even be off‑limits. Before you go, 
+            make sure you ask the
             <a
               href="https://asi.nic.in/"
               target="_blank"
@@ -131,27 +121,23 @@ export default function IntroSection() {
             >
               {" "}Archaeological Survey of India
             </a>
-            {" "}or the relevant state archaeology department,
-            tourism authority or site management.
+            {" "}or the state archaeology office, the tourism office or whoever runs the site.
           </p>
         </div>
 
         {/* Indicative Travel Costs */}
         <h3 className="text-[14px] md:text-[16px] font-semibold text-[#2c2c2c] tracking-wide">
-          Indicative Travel Costs
+          Rough Travel Costs
         </h3>
 
         <div className="text-gray-700">
           <p className="leading-relaxed text-[12px] sm:text-[13px] md:text-[14.5px] font-light text-justify mb-2 md:mb-3">
-            Indicative costs per person may range from ₹2,000–6,000
-            for a half-day guided visit, ₹5,000–14,000 for a
-            one-day private heritage outing and ₹15,000–45,000+
-            for a two-day premium trip with boutique accommodation
-            and personalised experiences. Actual costs depend on
-            the season, group size, hotel category, travel distance
-            and included services. Flights and intercity transfers
-            may add significantly to the overall budget. Confirm
-            current prices with local operators before booking.
+            A day guided tour might cost one person somewhere between ₹2,000 and ₹6,000. A full day 
+            out on a heritage trip could run from ₹5,000 to ₹14,000.. A two-day premium journey with 
+            boutique stays and personal touches can go from ₹15,000 to ₹45,000 or more. What you 
+            actually pay depends on the season, how many people are in your group, the type of hotel, 
+            how far you travel and what is included. Flights and transfers between cities can add a 
+            lot to your budget. Check the prices with local operators before you book.
           </p>
         </div>
 
@@ -162,17 +148,15 @@ export default function IntroSection() {
 
         <div className="text-gray-700">
           <p className="leading-relaxed text-[12px] sm:text-[13px] md:text-[14.5px] font-light text-justify mb-2 md:mb-3">
-            Wear comfortable clothing and walking shoes, and
-            carry drinking water, sunscreen and a hat during
-            outdoor visits. Keep essential medication with you,
-            follow local safety guidelines and avoid touching
-            archaeological remains or entering restricted areas.
+            Wear clothing and walking shoes and carry drinking water, sunscreen and a hat during outdoor 
+            visits. It is important to keep medication with you, to follow local safety guidelines and 
+            to avoid touching archaeological remains or entering restricted areas.
           </p>
         </div>
 
         {/* Internal Link */}
         <p className="text-[12px] sm:text-[13px] md:text-[14px] text-gray-700 font-light leading-relaxed">
-          Explore more
+          Explore
           <a
             href="https://indiaheritagetravel.com/blog/indian-traveller-guide"
             className="hover:underline font-normal text-[#7C5C38] underline"

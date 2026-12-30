@@ -90,22 +90,20 @@ export default function FAQSection() {
         {/* CTA */}
         <div className="mt-10 bg-[#faf8f5] rounded-md p-6 sm:p-8">
           <h3 className="text-[14px] sm:text-[16px] font-semibold text-[#2c2c2c] mb-2">
-            Plan Your Ancient Indian Port Cities Heritage Tour
+            Plan Your Trip to Old Indian Port Cities
           </h3>
 
           <p className="leading-relaxed text-[12px] sm:text-[13px] md:text-[13px] text-gray-700 font-light text-justify mb-3 md:mb-4">
-            Discover India's maritime heritage through a personalised journey
-            to historic port sites such as Lothal, Pattanam, Arikamedu and
-            Tamralipta. Explore their history alongside the cultural
-            attractions of Ahmedabad, Kochi, Puducherry and Bengal with a
-            thoughtfully planned private itinerary.
+            See Indias sea history through a trip made for you to old port spots like Lothal, 
+            Pattanam, Arikamedu and Tamralipta. Learn their stories. Also enjoy the culture of 
+            Ahmedabad, Kochi, Puducherry and Bengal with a private plan made with care.
           </p>
 
           <Link
             href="/contact"
             className="inline-flex items-center justify-center rounded-md bg-[#AF956C] px-6 py-2 md:py-2.5 text-[12px] sm:text-[13px] font-light text-white transition-colors duration-300 hover:bg-[#9d8157]"
           >
-            Plan Your Heritage Journey
+            Plan Your History Trip
           </Link>
         </div>
       </div>

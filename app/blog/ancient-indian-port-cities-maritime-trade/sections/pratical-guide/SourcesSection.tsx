@@ -74,11 +74,9 @@ export default function SourcesSection() {
           <p className="text-[12px] sm:text-[13px] md:text-[14.5px] text-gray-700 font-light mb-5">
             <strong>Last reviewed:</strong>{" "}
             <time dateTime="2026-12-29">29 December 2026</time>.
-            Historical interpretations, archaeological findings and
-            site identifications may evolve as new research becomes
-            available. Visitor access, facilities, opening hours and
-            travel arrangements should be confirmed with the relevant
-            local authorities before planning a visit.
+             How we understand the past, what archaeologists dig up. Which site is which can all 
+             change as new studies come out. So before you plan a trip, check with the authorities 
+             about entry, facilities, opening times and how to get there.
           </p>
 
           <ul className="space-y-1.5 text-[12px] sm:text-[13px] md:text-[14.5px] text-gray-700 font-light list-disc list-inside">

@@ -1,44 +1,44 @@
 
 export const faqs = [
   {
-    question: "What were the most important ancient ports in India?",
+    question: "Which old harbors in India mattered the most?",
     answer:
-      "Some important ancient Indian ports and trading centres included Lothal, Muziris, Arikamedu, Kaveripattinam (Puhar), Tamralipta, Bharuch and Sopara. Their importance varied across historical periods, and some archaeological identifications remain subjects of research.",
+      "A few key old Indian ports and trade hubs were Lothal, Muziris, Arikamedu, Kaveripattinam (Puhar), Tamralipta, Bharuch and Sopara. How much they mattered changed over time.. Some of the archaeological findings are still being studied.",
   },
   {
-    question: "What did India trade through ancient seaports?",
+    question: "What did India trade through seaports?",
     answer:
-      "Ancient Indian maritime trade included pepper and other spices, cotton textiles, beads, gemstones, ivory and aromatic products. Indian ports also received imported goods such as ceramics, glassware and metals, connecting India with trading regions across the Indian Ocean.",
+      "Old Indian sea trade brought pepper and other spices, cotton cloth, beads, gemstones, ivory and fragrant goods. Indian ports also took in goods from elsewhere, like ceramics, glass and metals. This linked India with trading areas around the Indian Ocean.",
   },
   {
-    question: "Was Muziris a real ancient port?",
+    question: "Was Muziris an ancient port?",
     answer:
-      "Muziris is mentioned in classical accounts and early Tamil literature as an important ancient port on the Malabar Coast. Archaeological discoveries at Pattanam indicate a major early historic settlement often associated with Muziris, although the exact identification is still debated by researchers.",
+      "I think Muziris appears in histories and early Tamil writings. Muziris was described as a port on the Malabar Coast. Recent finds at Pattanam show an early settlement. Many scholars link that settlement to Muziris.. There is still debate about whether that settlement is truly Muziris.",
   },
   {
     question: "Can tourists visit Lothal?",
     answer:
-      "Yes, Lothal is an important Harappan archaeological site in Gujarat. Visitor access, facilities and entry arrangements may change, so check the latest information with official archaeological or Gujarat tourism authorities before planning your visit.",
+      "Lothal is a Harappan archaeological site in Gujarat. Lothal access for visitors, Lothal facilities and Lothal entry rules can change. Therefore, before planning your trip, check the information from official archaeological or Gujarat tourism authorities.",
   },
   {
     question: "Is Lothal a UNESCO World Heritage Site?",
     answer:
-      "Lothal is included on India's UNESCO World Heritage Tentative List. It is not currently an inscribed UNESCO World Heritage Site, so these two designations should not be confused.",
+      "Lothal is on India’s UNESCO World Heritage Tentative List. Lothal is not yet an inscribed UNESCO World Heritage Site, so Lothal’s two designations should not be confused.",
   },
   {
-    question: "What is the best time to visit India's ancient port sites?",
+    question: "When is the best time to visit India’s port sites? Timing matters for a trip to India’s port sites.",
     answer:
-      "November to February is generally a comfortable period for visiting many ancient port sites in India, especially for outdoor sightseeing. Weather varies across coastal regions, so check local conditions and site access before travelling.",
+      "November through February tends to be a stretch for exploring old port towns in India. The weather stays easy on you, which helps if you plan to walk around. Still, the coast is not the same. Look up the forecast and confirm the site is open before you set out.",
   },
 
   {
-    question: "How did monsoon winds influence ancient Indian maritime trade?",
+    question: "What role did monsoon winds play in shaping trade during ancient India?",
     answer:
-      "Monsoon winds helped ancient sailors plan sea journeys across the Arabian Sea and Indian Ocean. Their seasonal patterns supported trade between Indian ports and regions such as Arabia, East Africa and Southeast Asia, making maritime travel more predictable.",
+      "Monsoon winds guided sailors as they planned sea journeys across the Arabian Sea and Indian Ocean. Monsoon winds’ seasonal patterns supported trade between ports and regions such as Arabia, East Africa and Southeast Asia. Monsoon winds made maritime travel more predictable.",
   },
   {
-    question: "Which ancient Indian port sites can you explore on a heritage tour?",
+    question: "Which port sites in India can you see on a heritage trip?",
     answer:
-      "You can explore archaeological and heritage sites associated with India's maritime history, including Lothal in Gujarat, Pattanam in Kerala, Arikamedu near Puducherry and Mahabalipuram in Tamil Nadu. Check local access and visitor arrangements before planning your journey.",
+      "You can visit places tied to Indias sea trade past. These include Lothal in Gujarat, Pattanam in Kerala, Arikamedu near Puducherry and Mahabalipuram in Tamil Nadu. Do check entry rules and visitor setup before you set out.",
   },
 ];

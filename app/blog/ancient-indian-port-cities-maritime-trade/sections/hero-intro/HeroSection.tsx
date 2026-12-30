@@ -71,8 +71,8 @@ export default function HeroSection() {
               font-light
             "
           >
-            Explore ancient Indian port cities and maritime trade, from Lothal and Muziris to
-            Arikamedu, Puhar, Tamralipta, Bharuch and Sopara.
+            Take a look at port towns in India and the sea trade they carried on, 
+            from Lothal and Muziris to Arikamedu, Puhar, Tamralipta, Bharuch and Sopara.
           </p>
 
           {/* Divider Line */}

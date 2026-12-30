@@ -6,75 +6,75 @@ const ticketData = [
     site: "Day 1 – Morning",
     plan: (
       <>
-        Begin at{" "}
+        Start at{" "}
         <a
           href="https://www.keralatourism.org/muziris/historical-sites/pattanam"
           target="_blank"
           rel="noopener noreferrer"
           className="hover:underline font-normal text-[#7C5C38] underline"
         >
-          Pattanam archaeological site
+          the Pattanam site
         </a>{" "}
-        with a pre-arranged local guide or heritage expert.
+        with a local guide or heritage expert you have set up ahead of time.
       </>
     ),
-    why: "Understand the archaeological discoveries and the possible connection between Pattanam and ancient Muziris.",
+    why: "Get a feel for what has been dug up and how Pattanam might link to the old port of Muziris.",
   },
   {
     site: "Day 1 – Afternoon",
     plan: (
       <>
-        Explore selected{" "}
+        I recommend exploring the selected sites of the{" "}
         <a
           href="https://www.keralatourism.org/muziris"
           target="_blank"
           rel="noopener noreferrer"
           className="hover:underline font-normal text-[#7C5C38] underline"
         >
-          Muziris Heritage Project sites
+          Muziris Heritage Project
         </a>
-        , depending on opening hours and visitor access.
+        , according to the opening hours.
       </>
     ),
-    why: "Discover the region's wider maritime history, heritage monuments and cultural connections.",
+    why: "Discover the maritime history of the region, its heritage monuments and the cultural connections that tie it together.",
   },
   {
     site: "Day 1 – Evening",
-    plan: "Stay at a heritage boutique hotel in the Kochi region and enjoy traditional Kerala cuisine.",
-    why: "Relax after a day of exploring and experience the region's local food culture.",
+    plan: "Stay at a heritage boutique hotel in the Kochi region. Enjoy traditional Kerala cuisine, which is truly unforgettable.",
+    why: "After a day of exploring,. Experience the regions local food culture, which will leave you satisfied.",
   },
   {
     site: "Day 2 – Morning",
     plan: (
       <>
-        Explore{" "}
+        Walk around{" "}
         <a
           href="https://www.indiaheritagetravel.com/blog/fort-kochi-boutique-hotels"
           className="hover:underline font-normal text-[#7C5C38] underline"
         >
           Fort Kochi
         </a>{" "}
-        with a local guide, focusing on its maritime history and cultural influences.
+        with a guide who lives there. Learn about the sea trade and the mix of cultures that shaped the place.
       </>
     ),
-    why: "Understand how Kochi's trading networks and cultural identity developed over time.",
+    why: "See how Kochis trade routes grew and how its culture took shape over the years.",
   },
   {
     site: "Day 2 – Afternoon",
-    plan: "Enjoy a backwater or waterfront experience with a responsible local operator, or visit a regional museum.",
-    why: "Connect the region's historical maritime landscape with its present-day coastal life.",
+    plan: "You will enjoy an waterfront visit with a responsible local operator or visit a regional museum.",
+    why: "You can connect the regions maritime landscape with its present‑day coastal life.",
   },
 ];
 
 export default function TicketPricesSection() {
   return (
-    <section className="bg-white py-2 sm:py-3 scroll-mt-20" id="suggested-itinerary">
+    <section className="bg-white py-2 sm:py-4 scroll-mt-20" id="suggested-itinerary">
       <div className="max-w-6xl mx-auto px-4 md:px-7">
 
         {/* Heading */}
         <div className="max-w-6xl mb-1 md:mb-2">
           <h2 className="text-[16px] sm:text-[20px] md:text-[22px] font-semibold text-[#2c2c2c] tracking-wide mb-1">
-            Suggested Itinerary: Two Days Around Kerala's Maritime Heritage
+            Suggested Plan: Two Days Exploring Keralas Sea History
           </h2>
         </div>
 
@@ -143,12 +143,12 @@ export default function TicketPricesSection() {
 
         {/* Additional Internal Link */}
         <p className="text-[12px] sm:text-[13px] md:text-[14px] text-gray-700 font-light leading-relaxed">
-          For more travel inspiration, explore our{" "}
+          For travel inspiration, explore our{" "}
           <a
             href="https://indiaheritagetravel.com/blog/indian-traveller-guide"
             className="hover:underline font-normal text-[#7C5C38] underline"
           >
-            India heritage travel guides
+            India heritage travel guides.
           </a>.
         </p>
 
