@@ -4,12 +4,12 @@ import Image from "next/image";
 
 export default function HistorySection() {
   return (
-    <section className="w-full bg-white py-3 sm:py-2">
+    <section className="w-full bg-white py-3 sm:py-2 scroll-mt-20" id="goa">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Heading */}
         <div className="mb-2 md:mb-3">
           <h2 className="text-[16px] sm:text-[20px] md:text-[22px] font-semibold text-[#2c2c2c] tracking-wide">
-            Goa: Beaches, Ease and Effortless Solo Travel
+            Goa - Beaches, ease and effortless solo travel.
           </h2>
         </div>
 
@@ -32,19 +32,20 @@ export default function HistorySection() {
         {/* Content */}
         <div className="max-w-6xl">
           <p className="text-gray-700 leading-relaxed text-[12px] sm:text-[13px] md:text-[14.5px] font-light text-justify mb-2">
-            Goa still ends up being one of the easiest places in India for a woman to travel, basically on her own 
-            terms-easy going dress norms, a tight cluster of well-reviewed boutique stays, and this social walkable 
-            beach-town rhythm that makes meeting other travellers feel effortless, almost.
+            Goa still seems to be one of the easier places in India for a woman to travel to, pretty 
+            much on her own terms - easy going dress code, nice little clusters of great boutique 
+            style accommodation and that easy meet-the-traveller vibe in a walkable beach town type 
+            environment.
           </p>
           <p className="text-gray-700 leading-relaxed text-[12px] sm:text-[13px] md:text-[14.5px] font-light text-justify mb-2">
-            Why this works for women travellers South Goa, in particular, is usually associated with calmer 
-            beaches and boutique resort pockets, with security that runs round the clock which makes it a 
-            comfortable base for travellers who want proper beach time but also don’t want to give up on 
-            safety infrastructure, you know.
+            This works for women travellers as South Goa is usually associated with calmer beaches and 
+            some boutique resort pockets with round the clock security. This makes it a good base for 
+            those wanting some proper beach time but do not want to give up on the safety factor, you 
+            know.
           </p>
           <p className="text-gray-700 leading-relaxed text-[12px] sm:text-[13px] md:text-[14.5px] font-light text-justify">
-            Best For People looking for a relaxed wind-down at the end of a longer India itinerary, or 
-            simply a self-contained beach and wellness escape. 
+            This is best for people who are looking for a nice relaxing end to their longer India 
+            trip, or just want a beach and wellness break.
           </p>
         </div>
         

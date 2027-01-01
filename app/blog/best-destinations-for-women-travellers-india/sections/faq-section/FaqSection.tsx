@@ -10,7 +10,7 @@ export default function FAQSection() {
   const [openIndex, setOpenIndex] = useState<number | null>(0);
 
   return (
-    <section className="w-full bg-white py-1 md:py-3 pb-10 md:pb-12">
+    <section className="w-full bg-white py-1 md:py-3 pb-10 md:pb-12 scroll-mt-20" id="faqs">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header */}
         <div className="mb-2 md:mb-3">
@@ -67,19 +67,20 @@ export default function FAQSection() {
         {/* CTA */}
         <div className="mt-10 bg-[#faf8f5] rounded-md p-6 sm:p-8">
           <h3 className="text-[14px] sm:text-[16px] font-semibold text-[#2c2c2c] mb-2">
-            Planning a Women-Only Heritage Tour in India?
+            Planning a Women Only Heritage Tour in India?
           </h3>
 
           <p className="leading-relaxed text-[12px] sm:text-[13px] md:text-[13px] text-gray-700 font-light text-justify mb-3 md:mb-4">
-            India Heritage Travel creates safe, enriching women-only heritage journeys across India's iconic landmarks, 
-            royal palaces, and spiritual sites, guided by expert female tour leaders for a truly comfortable experience.
+            India Heritage Travel provides a wonderful opportunity to travel safely amongst women 
+            through India’s history, culture and spirituality at its many famous sites and palaces 
+            under the guidance of a professional female tour leader.
           </p>
 
           <Link
             href="/contact"
             className="inline-flex items-center justify-center rounded-md bg-[#AF956C] px-6 py-2 md:py-2.5 text-[12px] sm:text-[13px] font-light text-white transition-colors duration-300 hover:bg-[#9d8157]"
           >
-             Plan My Women-Only Heritage Tour
+            Plan My Women-Only Heritage Tour
           </Link>
         </div>
       </div>

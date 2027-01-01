@@ -33,70 +33,54 @@ const blogs = [
 
 export default function MoreFoodSection() {
   return (
-    <section className="w-full bg-white pb-14 border-t border-[#ddd4ca]">
-      <div className="max-w-6xl mx-auto px-5 sm:px-6 lg:px-10">
-        {/* Related Posts Title */}
-        <div className="mb-12 sm:mb-14">
-        </div>
+    <section
+      id="related-guides"
+      className="w-full bg-white py-8 sm:py-10 border-t border-[#ddd4ca]"
+    >
+      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 className="text-[20px] sm:text-[22px] md:text-[24px] font-semibold text-[#2c2c2c] tracking-wide mb-6">
+          More Travel Guides for Women Travellers
+        </h2>
 
-        {/* Blog Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-x-8 gap-y-14">
-          {blogs.map((blog, index) => (
+        <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-x-8 gap-y-10">
+          {blogs.map((blog) => (
             <Link
-              key={index}
-              href={`/blog/${blog.slug}`}
+              key={blog.slug}
+              href={`https://indiaheritagetravel.com/blog/${blog.slug}`}
               className="group block"
             >
-              {/* Blog Image */}
-              <div className="relative overflow-hidden rounded-sm">
-                <Image
-                  src={blog.image}
-                  alt={blog.title}
-                  width={700}
-                  height={500}
-                  className="
-                    w-full
-                    h-[260px] sm:h-[300px]
-                    object-cover
-                    transition-transform duration-700
-                    group-hover:scale-[1.03]
-                  "
-                />
+              <div className="relative overflow-hidden rounded-sm h-[240px] sm:h-[260px] bg-[#faf8f5] border border-[#ece7de]">
+                {blog.image ? (
+                  <Image
+                    src={blog.image}
+                    alt={blog.title}
+                    fill
+                    sizes="(max-width: 768px) 100vw, (max-width: 1280px) 50vw, 33vw"
+                    quality={80}
+                    className="object-cover object-center transition-transform duration-700 group-hover:scale-[1.03]"
+                  />
+                ) : (
+                  <div className="flex h-full w-full flex-col items-center justify-center p-6 text-center">
+                    <span className="text-[12px] uppercase tracking-widest text-[#8B6F47] mb-2">
+                      UNESCO Heritage
+                    </span>
+                    <span className="text-[17px] font-medium text-[#2c2c2c]">
+                      Konark Sun Temple
+                    </span>
+                  </div>
+                )}
 
-                {/* Image Overlay */}
-                <div className="
-                  absolute inset-0
-                  bg-black/0 group-hover:bg-black/10
-                  transition-all duration-500
-                " />
+                <div className="absolute inset-0 bg-black/0 group-hover:bg-black/10 transition-all duration-500" />
               </div>
 
-              {/* Content */}
-              <div className="pt-7">
-                {/* Title */}
-                <h3 className="
-                  text-[18px] md:text-[20px]
-                  leading-[1.22]
-                  font-normal
-                  tracking-normal
-                  text-[#111]
-                  break-words
-                  transition-colors duration-300
-                  group-hover:text-[#7C5C38]
-                ">
+              <div className="pt-5">
+                <h3 className="text-[17px] md:text-[18px] leading-snug font-medium text-[#111] break-words transition-colors duration-300 group-hover:text-[#7C5C38]">
                   {blog.title}
                 </h3>
 
-                {/* Meta Info */}
-                <div className="
-                  flex items-center gap-5
-                  mt-5
-                  text-[#5f5f5f]
-                  text-[14px]
-                  font-light
-                ">
+                <div className="flex items-center gap-5 mt-3 text-[#5f5f5f] text-[14px] font-light">
                   <div className="flex items-center gap-2">
-                    <MessageCircle size={16} strokeWidth={1.8} />
+                    <MessageCircle size={15} strokeWidth={1.8} aria-hidden="true" />
                     <span>0</span>
                   </div>
                   <span>{blog.date}</span>

@@ -48,7 +48,7 @@ export const articleSchema = {
   "@type": "Article",
 
   headline:
-    "Best Destinations for Women Travellers in India (2026) | Complete Travel Guide",
+    "Best Destinations for Women Travellers in India (2026)",
 
   description:
     "Discover the best destinations for women travellers in India including Rajasthan, Kerala, Rishikesh, Goa, Himachal Pradesh and the Golden Triangle with expert travel tips and itinerary ideas.",

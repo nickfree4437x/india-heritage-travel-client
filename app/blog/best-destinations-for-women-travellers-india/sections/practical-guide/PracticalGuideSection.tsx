@@ -23,15 +23,15 @@ export default function IntroSection() {
           text-[#2c2c2c]
           tracking-wide
         ">
-          Best Time to Visit
+          Best Time To Visit
         </h2>
 
         {/* Content */}
         <div className="space-y-4 text-gray-700">
           <p className="leading-relaxed text-[12px] sm:text-[13px] md:text-[14.5px] font-light text-justify mb-3">
-            From October to March you’ll catch Rajasthan, Delhi, and the Golden Triangle at their best, honestly 
-            it just feels right. Kerala is usually more comfortable a little later, kind of in spring, while the 
-            Himalayan hill stations are most enjoyable from March through June, and also again during autumn.
+            From Oct-March you will see Rajasthan, Delhi and The Golden Triangle at its best. Honestly 
+            it just feels right. Kerala is better a bit later in the year kinda spring time. The 
+            Himalayan Hill Stations are good from March-June and then again in Autumn.
           </p>
         </div>
       </div>
@@ -44,15 +44,15 @@ export default function IntroSection() {
           text-[#2c2c2c]
           tracking-wide
         ">
-          How to Reach
+          How To Reach
         </h2>
 
         {/* Content */}
         <div className="space-y-4 text-gray-700">
           <p className="leading-relaxed text-[12px] sm:text-[13px] md:text-[14.5px] font-light text-justify mb-3">
-            You can fly into the international airports in Delhi Mumbai, Bengaluru and Kochi, then connect from 
-            there to each region. In most cases it’s a short domestic flight, or if you like a more unhurried 
-            route, there are scenic rail journeys that work out quite nicely too.
+            Fly into the International Airports in Delhi, Mumbai, Bengaluru and Kochi and then make 
+            your way to the different regions. It is usually just a short hop but if you prefer, 
+            there are some great scenic train journeys which work out well.
           </p>
         </div>
       </div>
@@ -65,15 +65,15 @@ export default function IntroSection() {
           text-[#2c2c2c]
           tracking-wide
         ">
-          Entry and Ticket Details
+          Entry and Ticket details
         </h2>
 
         {/* Content */}
         <div className="space-y-4 text-gray-700">
           <p className="leading-relaxed text-[12px] sm:text-[13px] md:text-[14.5px] font-light text-justify mb-3">
-            For most nationalities, an e-Visa needs to be arranged before you go. At the same time, major 
-            monuments and heritage sites often ask for a separate entry charge, so online booking is 
-            recommended, this way you avoid the usual queues and delays. 
+            An e-Visa will need to be organised prior to your visit for most nationalities. Also there 
+            is usually a separate charge for entry into the main monuments and heritage sites. It’s 
+            best therefore to book online to avoid the queues. 
           </p>
         </div>
       </div>
@@ -92,8 +92,8 @@ export default function IntroSection() {
         {/* Content */}
         <div className="space-y-4 text-gray-700">
           <p className="leading-relaxed text-[12px] sm:text-[13px] md:text-[14.5px] font-light text-justify mb-3">
-            If it’s just one region, like Rajasthan or Kerala only, then 6–8 days usually feels quite comfortable; 
-            if you’re mixing two regions, plan more like 10–14 days, since it gives you that extra breathing room
+            If it is only one area like Rajasthan or Kerala then 6 - 8 days is good. If you are doing 
+            two areas allow for 10 - 14 days which gives you some extra time.
           </p>
         </div>
       </div>
@@ -112,9 +112,9 @@ export default function IntroSection() {
         {/* Content */}
         <div className="space-y-4 text-gray-700">
           <p className="leading-relaxed text-[12px] sm:text-[13px] md:text-[14.5px] font-light text-justify mb-3">
-            For luxury heritage travel you might see boutique stays, palace hotels, and the whole private 
-            chauffeur plus local guide setup too . Pricing is per itinerary , so we put together a full 
-            quote for your exact route and your preferred rhythm
+            For luxury heritage travel you may see boutique style stays, palaces and the whole private 
+            chauffeur and local guide thing. We price on an itinerary basis so we will put together a 
+            full quote based on what your route and pace are.
           </p>
         </div>
       </div>
@@ -133,9 +133,9 @@ export default function IntroSection() {
         {/* Content */}
         <div className="space-y-4 text-gray-700">
           <p className="leading-relaxed text-[12px] sm:text-[13px] md:text-[14.5px] font-light text-justify mb-3">
-            Mostly, the right formula is private transport, accommodation that’s been verified, moving 
-            during daylight between cities, and having a local guide with you. That covers the overwhelming 
-            majority of situations across every region mentioned here
+            Generally the correct answer would be some form of private transport, verified accommodation, 
+            moving between cities during the day and having a local guide. This pretty much covers the 
+            vast majority of scenarios in all the regions mentioned.
           </p>
         </div>
       </div>
@@ -154,8 +154,9 @@ export default function IntroSection() {
         {/* Content */}
         <div className="space-y-4 text-gray-700">
           <p className="leading-relaxed text-[12px] sm:text-[13px] md:text-[14.5px] font-light text-justify mb-3">
-            Bring breathable layers for the plains, a warm layer for hill stations and those Himalayan 
-            evenings, plus a scarf for temple visits , and comfortable shoes, whether it’s cobbled heritage lanes or forest trails. 
+            Bring some breathable layers for the plains, something warm for the hills and those cool 
+            Himalayan evenings and a scarf for temples. Comfortable shoes for the cobbled lanes or forest 
+            paths.
           </p>
         </div>
       </div>
@@ -174,8 +175,8 @@ export default function IntroSection() {
         {/* Content */}
         <div className="space-y-4 text-gray-700">
           <p className="leading-relaxed text-[12px] sm:text-[13px] md:text-[14.5px] font-light text-justify mb-3">
-            Early morning light is the best-kept secret across every destination on this list, avoiding 
-            both the midday heat and the crowds at the most photographed sites.
+            The early morning light is the best kept secret for all the destinations listed below 
+            avoiding the heat and the crowds at the most photographed places.
           </p>
         </div>
       </div>

@@ -1,4 +1,7 @@
+
 "use client";
+
+import Link from "next/link";
 
 export default function IntroSection() {
   return (
@@ -12,20 +15,38 @@ export default function IntroSection() {
           tracking-wide
           mb-1
         ">
-          Why Choose India Heritage Travel
+          Why Choose India Heritage Travel?
         </h2>
 
         {/* Content */}
         <div className="space-y-4 text-gray-700">
           <p className="leading-relaxed text-[12px] sm:text-[13px] md:text-[14.5px] font-light text-justify">
-            Most of the safety advice in this guide, is already baked in to the way India Heritage Travel 
-            puts together each itinerary: private, vetted chauffeur transport for the whole duration of every 
-            trip, plus fully customised days that are built around your personal comfort level and the kind of 
-            things you like to see. We also choose curated luxury and heritage stays, each one hand-inspected 
-            for safety and service, and we make sure you have expert local guides on the ground ,including 
-            female guides for women-only and solo female itineraries. There s also a dedicated women-safe 
-            travel planning approach, from the route logistics to evenings and activities, not just a general 
-            plan.
+            When planning a trip to India, having the journey planned around what interests you, 
+            your comfort and your travel style makes it much easier. At India Heritage Travel we 
+            put together a tailor-made itinerary which includes the route, transport and accommodation 
+            for you. We make sure that the trip is enjoyable and well organised whether you are 
+            visiting some of India’s great cities or travelling independently or on a holiday 
+            with family and friends. Also for ladies travelling we plan interesting sightseeing 
+            and have all the details sorted out for their convenience.
+          </p>
+
+          <p className="leading-relaxed text-[12px] sm:text-[13px] md:text-[14.5px] font-light text-justify">
+            We aim to make all aspects of your holiday easy from destination choice, local guides, 
+            transport and accommodation. Please have a look at our{" "}
+            <Link
+              href="/solo-women-travel"
+              className="text-[#7C5C38] underline underline-offset-2 hover:text-[#5f452b] transition-colors"
+            >
+              personal journeys for the solo woman traveller
+            </Link>{" "}
+            to see what we do or {" "}
+            <Link
+              href="/contact"
+              className="text-[#7C5C38] underline underline-offset-2 hover:text-[#5f452b] transition-colors"
+            >
+              contact us via
+            </Link>{" "}
+            our contact page to discuss your plans.
           </p>
         </div>
       </div>

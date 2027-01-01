@@ -33,12 +33,15 @@ import PracticalGuideSection from "./sections/practical-guide/PracticalGuideSect
 import ItinerarySection from "./sections/practical-guide/ItinerarySection";
 import WhyChooseSection from "../is-india-safe-for-female-travellers/sections/practical-guide/WhyChooseSection";
 import FAQSection from "./sections/faq-section/FaqSection";
+
 import MoreBlogs from "./sections/practical-guide/MoreBlogSection";
 
 // ============================================
 // COMMON COMPONENTS
 // ============================================
 import Footer from "@/src/sections/footer/Footer";
+import SourcesSection from "./sections/practical-guide/SourcesSection";
+import GuideOverviewSection from "./sections/hero-intro/GuideOverviewSection";
 
 // ============================================
 // PAGE METADATA
@@ -93,6 +96,7 @@ export default function BestDestinationsWomenTravellersPage() {
       <HeroSection />
 
       <main>
+        <GuideOverviewSection/>
         <BestDestinationSection />
         <WhatMakesGreatSection />
         <RajasthanSection />
@@ -107,6 +111,7 @@ export default function BestDestinationsWomenTravellersPage() {
         <ItinerarySection />
         <WhyChooseSection />
         <FAQSection />
+        <SourcesSection/>
         <MoreBlogs />
       </main>
 

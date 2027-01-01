@@ -44,9 +44,9 @@ export default function HeroSection() {
             max-w-6xl
             mx-auto
           ">
-            Best Destinations for Women
+            Best Places for Women
             <br/>
-            Travellers in India (2026 Guide)
+            to Travel in India (2026 Guide)
           </h1>
 
           {/* Description */}
@@ -59,8 +59,8 @@ export default function HeroSection() {
             mx-auto
             font-light
           ">
-            India’s best destinations for women travellers sorta blend strong travel infrastructure with 
-            friendly locals, and then you get all sorts of experiences
+            India has plenty of wonderful destinations for women travellers, offering a mix of 
+            welcoming locals, good travel facilities and memorable experiences.
           </p>
 
           {/* Divider Line */}
@@ -73,18 +73,27 @@ export default function HeroSection() {
             sm:flex-row sm:items-center sm:justify-between
           ">
             {/* Left Side - Author Info */}
-            <div className="flex items-center gap-5 text-[#6a6a6a] justify-center sm:justify-start">
+            {/* Author Info */}
+            <div className="flex flex-wrap items-center gap-x-5 gap-y-2 text-[#5f5f5f] justify-center sm:justify-start">
               <div className="flex items-center gap-2">
-                <MessageCircle size={15} strokeWidth={1.7} />
-                <span className="text-[12px] md:text-[13px] font-light">0</span>
+                <MessageCircle size={15} strokeWidth={1.7} aria-hidden="true" />
+                <span className="text-[13px] font-light">0</span>
               </div>
 
-              <span className="text-[12px] md:text-[13px] font-light">
-                27 July
+              <time
+                dateTime="2026-07-09"
+                className="text-[13px] font-light"
+              >
+              27 July 2026
+              </time>
+
+              <span className="text-[13px] md:text-[14px] font-light text-[#7C5C38]">
+                Last reviewed:{" "}
+                <time dateTime="2026-12-03">01 January 2027</time>
               </span>
 
-              <div className="flex items-center justify-center gap-1.5 xs:gap-2 text-xs xs:text-sm font-[350] text-gray-600">
-                <UserPen className="h-3.5 w-3.5 xs:h-4 xs:w-4 text-gray-600" />
+              <div className="flex items-center justify-center gap-1.5 text-[13px] font-light text-gray-700">
+                <UserPen className="h-4 w-4 text-gray-600" aria-hidden="true" />
                 <span className="whitespace-nowrap">
                   By Isha, India Heritage Travel
                 </span>
